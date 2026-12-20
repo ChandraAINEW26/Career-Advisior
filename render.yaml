@@ -1,7 +1,7 @@
 # Render Blueprint – one web service serving the API and the built SPA.
 services:
   - type: web
-    name: career-advisior
+    name: career-advice-accelerator
     runtime: node
     plan: free
     buildCommand: npm install --include=dev && npm run build
