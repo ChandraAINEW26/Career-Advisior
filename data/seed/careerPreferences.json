@@ -1,0 +1,345 @@
+[
+  {
+    "id": "cp_001",
+    "userId": "u_001",
+    "locations": [
+      "Bengaluru",
+      "Hyderabad",
+      "Chennai"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer"
+    ],
+    "salaryMin": 1200000,
+    "salaryMax": 3000000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": true,
+    "autoApply": {
+      "enabled": true,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_002",
+    "userId": "u_002",
+    "locations": [
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Product Designer (UX)"
+    ],
+    "salaryMin": 900000,
+    "salaryMax": 1900000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": false,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_003",
+    "userId": "u_003",
+    "locations": [
+      "Bengaluru",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Frontend Developer"
+    ],
+    "salaryMin": 1000000,
+    "salaryMax": 2000000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": false,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_004",
+    "userId": "u_004",
+    "locations": [
+      "Ahmedabad",
+      "Bengaluru"
+    ],
+    "roles": [
+      "UI/UX Designer"
+    ],
+    "salaryMin": 1100000,
+    "salaryMax": 2100000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": true,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_005",
+    "userId": "u_005",
+    "locations": [
+      "Delhi",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Software Engineer"
+    ],
+    "salaryMin": 1200000,
+    "salaryMax": 2200000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": false,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_006",
+    "userId": "u_006",
+    "locations": [
+      "Chennai",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Data Analyst"
+    ],
+    "salaryMin": 1300000,
+    "salaryMax": 2300000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": false,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_007",
+    "userId": "u_007",
+    "locations": [
+      "Kochi",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Backend Developer"
+    ],
+    "salaryMin": 1400000,
+    "salaryMax": 2400000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": true,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_008",
+    "userId": "u_008",
+    "locations": [
+      "Pune",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Data Scientist"
+    ],
+    "salaryMin": 1500000,
+    "salaryMax": 2500000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": false,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_009",
+    "userId": "u_009",
+    "locations": [
+      "Hyderabad",
+      "Bengaluru"
+    ],
+    "roles": [
+      "DevOps Engineer"
+    ],
+    "salaryMin": 1600000,
+    "salaryMax": 2600000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": false,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cp_010",
+    "userId": "u_010",
+    "locations": [
+      "Mumbai",
+      "Bengaluru"
+    ],
+    "roles": [
+      "Product Manager"
+    ],
+    "salaryMin": 1700000,
+    "salaryMax": 2700000,
+    "jobTypes": [
+      "Full-time"
+    ],
+    "workModes": [
+      "Hybrid",
+      "On-site",
+      "Remote"
+    ],
+    "experienceLevel": "Fresher",
+    "industries": [
+      "Software",
+      "FinTech",
+      "SaaS"
+    ],
+    "openToAbroad": true,
+    "autoApply": {
+      "enabled": false,
+      "weeklyLimit": 20,
+      "minMatchScore": 85
+    },
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  }
+]

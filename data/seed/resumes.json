@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "res_001",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Arjun_Reddy_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_001",
+    "title": "Arjun_Reddy_Resume",
+    "targetRole": "Software Engineer",
+    "sections": {
+      "personal": {
+        "fullName": "Arjun Reddy",
+        "headline": "Aspiring Software Engineer",
+        "email": "arjun.reddy@example.com",
+        "phone": "+91 9879742281",
+        "location": "Hyderabad, India",
+        "linkedin": "linkedin.com/in/arjunreddy",
+        "github": "github.com/arjun-reddy",
+        "portfolio": "arjun.dev"
+      },
+      "summary": "Final-year B.Tech CSE student with hands-on experience building full-stack web applications using React, Node.js and Java. Delivered a campus event platform used by 1,200+ students and improved dashboard performance by 35% during an internship at Quest Global. Strong foundation in data structures, algorithms and databases; eager to contribute as a Software Engineer.",
+      "experience": [
+        {
+          "id": "in1",
+          "title": "Software Engineering Intern",
+          "company": "Quest Global",
+          "location": "Bengaluru, India",
+          "start": "May 2025",
+          "end": "Jul 2025",
+          "current": false,
+          "bullets": [
+            "Built internal dashboards in React; improved page load time by 35%.",
+            "Collaborated with a team of 5 engineers using Agile and Git-based workflows.",
+            "Wrote unit tests that raised coverage on assigned modules to 80%."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Computer Science (CSE)",
+          "institution": "JNTU Hyderabad",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8.2"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "SQL",
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git",
+        "OOP",
+        "DBMS",
+        "Operating Systems",
+        "Node.js",
+        "Problem Solving",
+        "Communication",
+        "MySQL"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "CampusConnect – Student Event Portal",
+          "description": "Full-stack web app for discovering and registering for campus events; 1,200+ student users.",
+          "tech": [
+            "React",
+            "Node.js",
+            "MySQL"
+          ],
+          "link": "github.com/arjun-reddy/campusconnect"
+        },
+        {
+          "id": "pr2",
+          "name": "SmartAttend – Face Recognition Attendance",
+          "description": "Python + OpenCV system that marks attendance with 94% accuracy, reducing manual effort by 80%.",
+          "tech": [
+            "Python",
+            "OpenCV"
+          ],
+          "link": "github.com/arjun-reddy/smartattend"
+        },
+        {
+          "id": "pr3",
+          "name": "Expense Tracker API",
+          "description": "REST API with JWT auth and analytics endpoints built with Spring Boot.",
+          "tech": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+          ],
+          "link": "github.com/arjun-reddy/expense-api"
+        }
+      ],
+      "internships": [],
+      "certifications": [
+        {
+          "id": "ce1",
+          "name": "AWS Cloud Practitioner (in progress)",
+          "issuer": "Amazon Web Services",
+          "year": "2026"
+        },
+        {
+          "id": "ce2",
+          "name": "Python for Everybody",
+          "issuer": "Coursera",
+          "year": "2024"
+        }
+      ],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 82,
+    "updatedAt": "2026-12-17T04:54:00.000Z",
+    "createdAt": "2026-10-21T04:30:00.000Z"
+  },
+  {
+    "id": "res_002",
+    "template": "modern",
+    "isPrimary": false,
+    "type": "built",
+    "fileName": "Arjun_Reddy_Backend_Resume.pdf",
+    "tailoredFor": {
+      "jobId": "job_003"
+    },
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_001",
+    "title": "Arjun_Reddy_Backend_Resume",
+    "targetRole": "Backend Developer",
+    "sections": {
+      "personal": {
+        "fullName": "Arjun Reddy",
+        "headline": "Aspiring Software Engineer",
+        "email": "arjun.reddy@example.com",
+        "phone": "+91 9879742281",
+        "location": "Hyderabad, India",
+        "linkedin": "linkedin.com/in/arjunreddy",
+        "github": "github.com/arjun-reddy",
+        "portfolio": "arjun.dev"
+      },
+      "summary": "Backend-focused CS student skilled in Java, Spring Boot and SQL with a REST API project serving authenticated analytics endpoints. Passionate about clean architecture, testing and scalable systems.",
+      "experience": [
+        {
+          "id": "in1",
+          "title": "Software Engineering Intern",
+          "company": "Quest Global",
+          "location": "Bengaluru, India",
+          "start": "May 2025",
+          "end": "Jul 2025",
+          "current": false,
+          "bullets": [
+            "Built internal dashboards in React; improved page load time by 35%.",
+            "Collaborated with a team of 5 engineers using Agile and Git-based workflows.",
+            "Wrote unit tests that raised coverage on assigned modules to 80%."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Computer Science (CSE)",
+          "institution": "JNTU Hyderabad",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8.2"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "SQL",
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git",
+        "OOP",
+        "DBMS",
+        "Operating Systems",
+        "Node.js",
+        "Problem Solving",
+        "Communication",
+        "MySQL"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "CampusConnect – Student Event Portal",
+          "description": "Full-stack web app for discovering and registering for campus events; 1,200+ student users.",
+          "tech": [
+            "React",
+            "Node.js",
+            "MySQL"
+          ],
+          "link": "github.com/arjun-reddy/campusconnect"
+        },
+        {
+          "id": "pr2",
+          "name": "SmartAttend – Face Recognition Attendance",
+          "description": "Python + OpenCV system that marks attendance with 94% accuracy, reducing manual effort by 80%.",
+          "tech": [
+            "Python",
+            "OpenCV"
+          ],
+          "link": "github.com/arjun-reddy/smartattend"
+        },
+        {
+          "id": "pr3",
+          "name": "Expense Tracker API",
+          "description": "REST API with JWT auth and analytics endpoints built with Spring Boot.",
+          "tech": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+          ],
+          "link": "github.com/arjun-reddy/expense-api"
+        }
+      ],
+      "internships": [],
+      "certifications": [
+        {
+          "id": "ce1",
+          "name": "AWS Cloud Practitioner (in progress)",
+          "issuer": "Amazon Web Services",
+          "year": "2026"
+        },
+        {
+          "id": "ce2",
+          "name": "Python for Everybody",
+          "issuer": "Coursera",
+          "year": "2024"
+        }
+      ],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 76,
+    "updatedAt": "2026-12-08T04:30:00.000Z",
+    "createdAt": "2026-11-10T04:30:00.000Z"
+  },
+  {
+    "id": "res_003",
+    "template": "modern",
+    "isPrimary": false,
+    "type": "uploaded",
+    "fileName": "Arjun_Reddy_Resume_Draft_v1.docx",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_001",
+    "title": "Arjun_Reddy_Resume_Draft_v1",
+    "targetRole": "Software Engineer",
+    "sections": {
+      "personal": {
+        "fullName": "Arjun Reddy",
+        "headline": "Aspiring Software Engineer",
+        "email": "arjun.reddy@example.com",
+        "phone": "+91 9879742281",
+        "location": "Hyderabad, India",
+        "linkedin": "linkedin.com/in/arjunreddy",
+        "github": "github.com/arjun-reddy",
+        "portfolio": "arjun.dev"
+      },
+      "summary": "",
+      "experience": [
+        {
+          "id": "in1",
+          "title": "Software Engineering Intern",
+          "company": "Quest Global",
+          "location": "Bengaluru, India",
+          "start": "May 2025",
+          "end": "Jul 2025",
+          "current": false,
+          "bullets": [
+            "Built internal dashboards in React; improved page load time by 35%.",
+            "Collaborated with a team of 5 engineers using Agile and Git-based workflows.",
+            "Wrote unit tests that raised coverage on assigned modules to 80%."
+          ]
+        }
+      ],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Computer Science (CSE)",
+          "institution": "JNTU Hyderabad",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8.2"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Python",
+        "Java",
+        "Data Structures",
+        "Algorithms",
+        "SQL",
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Git",
+        "OOP",
+        "DBMS",
+        "Operating Systems",
+        "Node.js",
+        "Problem Solving",
+        "Communication",
+        "MySQL"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "CampusConnect – Student Event Portal",
+          "description": "Full-stack web app for discovering and registering for campus events; 1,200+ student users.",
+          "tech": [
+            "React",
+            "Node.js",
+            "MySQL"
+          ],
+          "link": "github.com/arjun-reddy/campusconnect"
+        },
+        {
+          "id": "pr2",
+          "name": "SmartAttend – Face Recognition Attendance",
+          "description": "Python + OpenCV system that marks attendance with 94% accuracy, reducing manual effort by 80%.",
+          "tech": [
+            "Python",
+            "OpenCV"
+          ],
+          "link": "github.com/arjun-reddy/smartattend"
+        },
+        {
+          "id": "pr3",
+          "name": "Expense Tracker API",
+          "description": "REST API with JWT auth and analytics endpoints built with Spring Boot.",
+          "tech": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+          ],
+          "link": "github.com/arjun-reddy/expense-api"
+        }
+      ],
+      "internships": [],
+      "certifications": [
+        {
+          "id": "ce1",
+          "name": "AWS Cloud Practitioner (in progress)",
+          "issuer": "Amazon Web Services",
+          "year": "2026"
+        },
+        {
+          "id": "ce2",
+          "name": "Python for Everybody",
+          "issuer": "Coursera",
+          "year": "2024"
+        }
+      ],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "rawText": "Arjun Reddy – B.Tech CSE – Python, Java, React – CampusConnect, SmartAttend",
+    "atsScore": 58,
+    "updatedAt": "2026-10-11T04:30:00.000Z",
+    "createdAt": "2026-10-11T04:30:00.000Z"
+  },
+  {
+    "id": "res_004",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Divya_Sharma_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_002",
+    "title": "Divya_Sharma_Resume",
+    "targetRole": "Product Designer (UX)",
+    "sections": {
+      "personal": {
+        "fullName": "Divya Sharma",
+        "headline": "Aspiring Product Designer (UX)",
+        "email": "divya.sharma@example.com",
+        "phone": "+91 9836388673",
+        "location": "Hyderabad, India",
+        "linkedin": "linkedin.com/in/divyasharma",
+        "github": "github.com/divya-sharma",
+        "portfolio": "divya.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting Product Designer (UX) roles. Skilled in Figma, User Research, Wireframing, Prototyping with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Information Technology",
+          "institution": "IIIT Hyderabad",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Figma",
+        "User Research",
+        "Wireframing",
+        "Prototyping",
+        "Design Thinking",
+        "Adobe XD",
+        "HTML",
+        "CSS",
+        "Communication"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "Product Designer (UX) Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "Figma",
+            "User Research",
+            "Wireframing"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 89,
+    "updatedAt": "2026-12-05T04:30:00.000Z",
+    "createdAt": "2026-11-06T04:30:00.000Z"
+  },
+  {
+    "id": "res_005",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Rahul_Mehta_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_003",
+    "title": "Rahul_Mehta_Resume",
+    "targetRole": "Frontend Developer",
+    "sections": {
+      "personal": {
+        "fullName": "Rahul Mehta",
+        "headline": "Aspiring Frontend Developer",
+        "email": "rahul.mehta@example.com",
+        "phone": "+91 9841975657",
+        "location": "Bengaluru, India",
+        "linkedin": "linkedin.com/in/rahulmehta",
+        "github": "github.com/rahul-mehta",
+        "portfolio": "rahul.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting Frontend Developer roles. Skilled in JavaScript, React, TypeScript, HTML with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Electronics & Communication",
+          "institution": "VIT Vellore",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "JavaScript",
+        "React",
+        "TypeScript",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "Redux",
+        "Git",
+        "REST APIs"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "Frontend Developer Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "JavaScript",
+            "React",
+            "TypeScript"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 78,
+    "updatedAt": "2026-12-10T04:30:00.000Z",
+    "createdAt": "2026-10-11T04:30:00.000Z"
+  },
+  {
+    "id": "res_006",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Neha_Patel_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_004",
+    "title": "Neha_Patel_Resume",
+    "targetRole": "UI/UX Designer",
+    "sections": {
+      "personal": {
+        "fullName": "Neha Patel",
+        "headline": "Aspiring UI/UX Designer",
+        "email": "neha.patel@example.com",
+        "phone": "+91 9886850880",
+        "location": "Ahmedabad, India",
+        "linkedin": "linkedin.com/in/nehapatel",
+        "github": "github.com/neha-patel",
+        "portfolio": "neha.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting UI/UX Designer roles. Skilled in Figma, Interaction Design, User Research, Prototyping with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Computer Science (AI & ML)",
+          "institution": "NIT Warangal",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Figma",
+        "Interaction Design",
+        "User Research",
+        "Prototyping",
+        "UX Writing",
+        "Design Thinking",
+        "HTML"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "UI/UX Designer Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "Figma",
+            "Interaction Design",
+            "User Research"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 69,
+    "updatedAt": "2026-11-25T04:30:00.000Z",
+    "createdAt": "2026-10-05T04:30:00.000Z"
+  },
+  {
+    "id": "res_007",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Vishal_Kumar_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_005",
+    "title": "Vishal_Kumar_Resume",
+    "targetRole": "Software Engineer",
+    "sections": {
+      "personal": {
+        "fullName": "Vishal Kumar",
+        "headline": "Aspiring Software Engineer",
+        "email": "vishal.kumar@example.com",
+        "phone": "+91 9842659487",
+        "location": "Delhi, India",
+        "linkedin": "linkedin.com/in/vishalkumar",
+        "github": "github.com/vishal-kumar",
+        "portfolio": "vishal.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting Software Engineer roles. Skilled in Java, Spring Boot, SQL, Data Structures with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Computer Science (CSE)",
+          "institution": "BITS Hyderabad",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "SQL",
+        "Data Structures",
+        "Algorithms",
+        "Git",
+        "MySQL",
+        "OOP"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "Software Engineer Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "Java",
+            "Spring Boot",
+            "SQL"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 89,
+    "updatedAt": "2026-12-08T04:30:00.000Z",
+    "createdAt": "2026-09-29T04:30:00.000Z"
+  },
+  {
+    "id": "res_008",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Ananya_Iyer_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_006",
+    "title": "Ananya_Iyer_Resume",
+    "targetRole": "Data Analyst",
+    "sections": {
+      "personal": {
+        "fullName": "Ananya Iyer",
+        "headline": "Aspiring Data Analyst",
+        "email": "ananya.iyer@example.com",
+        "phone": "+91 9869667950",
+        "location": "Chennai, India",
+        "linkedin": "linkedin.com/in/ananyaiyer",
+        "github": "github.com/ananya-iyer",
+        "portfolio": "ananya.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting Data Analyst roles. Skilled in Python, SQL, Excel, Pandas with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Information Technology",
+          "institution": "Anna University",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Pandas",
+        "Data Visualization",
+        "Tableau",
+        "Statistics",
+        "Power BI"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "Data Analyst Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "Python",
+            "SQL",
+            "Excel"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 61,
+    "updatedAt": "2026-11-28T04:30:00.000Z",
+    "createdAt": "2026-10-22T04:30:00.000Z"
+  },
+  {
+    "id": "res_009",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Karthik_Nair_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_007",
+    "title": "Karthik_Nair_Resume",
+    "targetRole": "Backend Developer",
+    "sections": {
+      "personal": {
+        "fullName": "Karthik Nair",
+        "headline": "Aspiring Backend Developer",
+        "email": "karthik.nair@example.com",
+        "phone": "+91 9884076718",
+        "location": "Kochi, India",
+        "linkedin": "linkedin.com/in/karthiknair",
+        "github": "github.com/karthik-nair",
+        "portfolio": "karthik.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting Backend Developer roles. Skilled in Node.js, Express, MongoDB, JavaScript with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Computer Science (CSE)",
+          "institution": "SRM Chennai",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Node.js",
+        "Express",
+        "MongoDB",
+        "JavaScript",
+        "REST APIs",
+        "PostgreSQL",
+        "Docker",
+        "Git"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "Backend Developer Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "Node.js",
+            "Express",
+            "MongoDB"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 82,
+    "updatedAt": "2026-12-09T04:30:00.000Z",
+    "createdAt": "2026-10-03T04:30:00.000Z"
+  },
+  {
+    "id": "res_010",
+    "template": "modern",
+    "isPrimary": true,
+    "type": "built",
+    "fileName": "Priya_Singh_Resume.pdf",
+    "tailoredFor": null,
+    "sectionOrder": [
+      "Header",
+      "Professional Summary",
+      "Work Experience",
+      "Education",
+      "Key Skills",
+      "Projects",
+      "Internships",
+      "Certifications",
+      "Website & Social Media",
+      "Languages"
+    ],
+    "userId": "u_008",
+    "title": "Priya_Singh_Resume",
+    "targetRole": "Data Scientist",
+    "sections": {
+      "personal": {
+        "fullName": "Priya Singh",
+        "headline": "Aspiring Data Scientist",
+        "email": "priya.singh@example.com",
+        "phone": "+91 9808621924",
+        "location": "Pune, India",
+        "linkedin": "linkedin.com/in/priyasingh",
+        "github": "github.com/priya-singh",
+        "portfolio": "priya.dev"
+      },
+      "summary": "Motivated final-year student with project experience targeting Data Scientist roles. Skilled in Python, Machine Learning, NumPy, Pandas with a record of delivering academic projects end-to-end.",
+      "experience": [],
+      "education": [
+        {
+          "id": "ed1",
+          "degree": "B.Tech – Data Science",
+          "institution": "Osmania University",
+          "start": "2022",
+          "end": "2026",
+          "grade": "CGPA 8"
+        },
+        {
+          "id": "ed2",
+          "degree": "Intermediate (MPC)",
+          "institution": "Narayana Junior College",
+          "start": "2020",
+          "end": "2022",
+          "grade": "94%"
+        }
+      ],
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "NumPy",
+        "Pandas",
+        "TensorFlow",
+        "Statistics",
+        "SQL",
+        "Deep Learning"
+      ],
+      "projects": [
+        {
+          "id": "pr1",
+          "name": "Data Scientist Capstone Project",
+          "description": "Capstone project demonstrating end-to-end delivery.",
+          "tech": [
+            "Python",
+            "Machine Learning",
+            "NumPy"
+          ],
+          "link": ""
+        }
+      ],
+      "internships": [],
+      "certifications": [],
+      "languages": [
+        {
+          "name": "English",
+          "level": "Professional"
+        },
+        {
+          "name": "Telugu",
+          "level": "Native"
+        },
+        {
+          "name": "Hindi",
+          "level": "Conversational"
+        }
+      ],
+      "links": []
+    },
+    "atsScore": 80,
+    "updatedAt": "2026-11-11T04:30:00.000Z",
+    "createdAt": "2026-10-22T04:30:00.000Z"
+  }
+]

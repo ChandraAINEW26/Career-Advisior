@@ -1,0 +1,564 @@
+[
+  {
+    "id": "cr_001",
+    "userId": "u_001",
+    "sessionId": "ct_001",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "score": 86,
+    "grade": "A (Excellent)",
+    "durationSec": 2940,
+    "totalProblems": 2,
+    "correct": 1,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 12,
+    "testCasesTotal": 14,
+    "problems": [
+      {
+        "problemId": "cp_001",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 6,
+        "total": 6,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      {
+        "problemId": "cp_002",
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 6,
+        "total": 8,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 89,
+      "Code Quality": 84,
+      "Efficiency & Optimization": 84
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-12-19T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_002",
+    "userId": "u_001",
+    "sessionId": "ct_002",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "score": 87,
+    "grade": "A (Excellent)",
+    "durationSec": 3360,
+    "totalProblems": 3,
+    "correct": 2,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 13,
+    "testCasesTotal": 15,
+    "problems": [
+      {
+        "problemId": "cp_006",
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      {
+        "problemId": "cp_011",
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(min(n, m))"
+      },
+      {
+        "problemId": "cp_012",
+        "title": "Binary Search",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(log n)",
+        "spaceComplexity": "O(1)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 90,
+      "Code Quality": 85,
+      "Efficiency & Optimization": 85
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-12-11T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_003",
+    "userId": "u_001",
+    "sessionId": "ct_003",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "score": 91,
+    "grade": "A (Excellent)",
+    "durationSec": 2640,
+    "totalProblems": 2,
+    "correct": 1,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 10,
+    "testCasesTotal": 11,
+    "problems": [
+      {
+        "problemId": "cp_008",
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      {
+        "problemId": "cp_013",
+        "title": "Climbing Stairs",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 5,
+        "total": 6,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 94,
+      "Code Quality": 89,
+      "Efficiency & Optimization": 89
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-12-05T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_004",
+    "userId": "u_001",
+    "sessionId": "ct_004",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year",
+    "score": 93,
+    "grade": "A (Excellent)",
+    "durationSec": 2460,
+    "totalProblems": 3,
+    "correct": 2,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 14,
+    "testCasesTotal": 15,
+    "problems": [
+      {
+        "problemId": "cp_003",
+        "title": "Reverse String",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      {
+        "problemId": "cp_004",
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      {
+        "problemId": "cp_005",
+        "title": "Fizz Buzz",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 4,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 96,
+      "Code Quality": 91,
+      "Efficiency & Optimization": 91
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-11-28T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_005",
+    "userId": "u_002",
+    "sessionId": "ct_005",
+    "role": "Product Designer (UX)",
+    "experience": "0 – 1 Year",
+    "score": 70,
+    "grade": "B (Good)",
+    "durationSec": 2100,
+    "totalProblems": 2,
+    "correct": 0,
+    "partial": 2,
+    "incorrect": 0,
+    "testCasesPassed": 7,
+    "testCasesTotal": 10,
+    "problems": [
+      {
+        "problemId": "cp_012",
+        "title": "Binary Search",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 4,
+        "total": 5,
+        "timeComplexity": "O(log n)",
+        "spaceComplexity": "O(1)"
+      },
+      {
+        "problemId": "cp_005",
+        "title": "Fizz Buzz",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 73,
+      "Code Quality": 68,
+      "Efficiency & Optimization": 68
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-12-13T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_006",
+    "userId": "u_003",
+    "sessionId": "ct_006",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year",
+    "score": 80,
+    "grade": "B (Good)",
+    "durationSec": 2700,
+    "totalProblems": 2,
+    "correct": 1,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 8,
+    "testCasesTotal": 10,
+    "problems": [
+      {
+        "problemId": "cp_006",
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      {
+        "problemId": "cp_016",
+        "title": "Rotate Array",
+        "difficulty": "Medium",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 83,
+      "Code Quality": 78,
+      "Efficiency & Optimization": 78
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-11-20T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_007",
+    "userId": "u_004",
+    "sessionId": "ct_007",
+    "role": "UI/UX Designer",
+    "experience": "0 – 1 Year",
+    "score": 60,
+    "grade": "C (Needs Improvement)",
+    "durationSec": 2100,
+    "totalProblems": 2,
+    "correct": 0,
+    "partial": 2,
+    "incorrect": 0,
+    "testCasesPassed": 6,
+    "testCasesTotal": 10,
+    "problems": [
+      {
+        "problemId": "cp_016",
+        "title": "Rotate Array",
+        "difficulty": "Medium",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      {
+        "problemId": "cp_005",
+        "title": "Fizz Buzz",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 63,
+      "Code Quality": 58,
+      "Efficiency & Optimization": 58
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-12-14T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_008",
+    "userId": "u_005",
+    "sessionId": "ct_008",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "score": 90,
+    "grade": "A (Excellent)",
+    "durationSec": 3060,
+    "totalProblems": 2,
+    "correct": 1,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 9,
+    "testCasesTotal": 10,
+    "problems": [
+      {
+        "problemId": "cp_017",
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 5,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n)"
+      },
+      {
+        "problemId": "cp_020",
+        "title": "First Unique Character in a String",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 4,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 93,
+      "Code Quality": 88,
+      "Efficiency & Optimization": 88
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-11-22T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_009",
+    "userId": "u_006",
+    "sessionId": "ct_009",
+    "role": "Data Analyst",
+    "experience": "0 – 1 Year",
+    "score": 67,
+    "grade": "C (Needs Improvement)",
+    "durationSec": 2040,
+    "totalProblems": 2,
+    "correct": 0,
+    "partial": 2,
+    "incorrect": 0,
+    "testCasesPassed": 6,
+    "testCasesTotal": 9,
+    "problems": [
+      {
+        "problemId": "cp_010",
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n log n)",
+        "spaceComplexity": "O(n)"
+      },
+      {
+        "problemId": "cp_026",
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 4,
+        "timeComplexity": "O(m·n)",
+        "spaceComplexity": "O(m·n)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 70,
+      "Code Quality": 65,
+      "Efficiency & Optimization": 65
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-11-26T10:45:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "cr_010",
+    "userId": "u_007",
+    "sessionId": "ct_010",
+    "role": "Backend Developer",
+    "experience": "0 – 1 Year",
+    "score": 82,
+    "grade": "B (Good)",
+    "durationSec": 2880,
+    "totalProblems": 2,
+    "correct": 1,
+    "partial": 1,
+    "incorrect": 0,
+    "testCasesPassed": 9,
+    "testCasesTotal": 11,
+    "problems": [
+      {
+        "problemId": "cp_019",
+        "title": "Missing Number",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Partially Correct",
+        "passed": 3,
+        "total": 5,
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      {
+        "problemId": "cp_030",
+        "title": "Power of Two",
+        "difficulty": "Easy",
+        "language": "python",
+        "status": "Correct",
+        "passed": 6,
+        "total": 6,
+        "timeComplexity": "O(1)",
+        "spaceComplexity": "O(1)"
+      }
+    ],
+    "evaluation": {
+      "Problem Solving": 85,
+      "Code Quality": 80,
+      "Efficiency & Optimization": 80
+    },
+    "feedback": "Good problem-solving and implementation. Review edge cases and add input validation to make solutions more robust.",
+    "nextSteps": [
+      "Review detailed solutions",
+      "Practise similar problems",
+      "Retake the test"
+    ],
+    "executionMode": "simulated",
+    "createdAt": "2026-12-04T10:45:00.000Z",
+    "source": "mock"
+  }
+]

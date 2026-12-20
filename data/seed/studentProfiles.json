@@ -1,0 +1,1337 @@
+[
+  {
+    "id": "sp_001",
+    "userId": "u_001",
+    "fullName": "Arjun Reddy",
+    "headline": "Final-year B.Tech CSE student | Aspiring Software Engineer",
+    "persona": "The Career Explorer",
+    "degree": "B.Tech",
+    "branch": "Computer Science (CSE)",
+    "college": "JNTU Hyderabad",
+    "graduationYear": 2026,
+    "cgpa": 8.2,
+    "age": 22,
+    "location": "Hyderabad, India",
+    "phone": "+91 9879742281",
+    "email": "arjun.reddy@example.com",
+    "linkedin": "linkedin.com/in/arjunreddy",
+    "github": "github.com/arjun-reddy",
+    "portfolio": "arjun.dev",
+    "about": "Arjun is a final-year engineering student preparing to graduate. He has academic knowledge, a few projects, and basic programming skills but is unsure how to translate his education into a successful career.",
+    "quote": "I know I have the skills to start my career, but I don't know which jobs to apply for, how to prepare, or what companies expect from me.",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Software Engineer",
+    "skills": [
+      {
+        "name": "Python",
+        "level": 4
+      },
+      {
+        "name": "Java",
+        "level": 4
+      },
+      {
+        "name": "Data Structures",
+        "level": 4
+      },
+      {
+        "name": "Algorithms",
+        "level": 3
+      },
+      {
+        "name": "SQL",
+        "level": 3
+      },
+      {
+        "name": "React",
+        "level": 3
+      },
+      {
+        "name": "JavaScript",
+        "level": 3
+      },
+      {
+        "name": "HTML",
+        "level": 4
+      },
+      {
+        "name": "CSS",
+        "level": 3
+      },
+      {
+        "name": "Git",
+        "level": 3
+      },
+      {
+        "name": "OOP",
+        "level": 4
+      },
+      {
+        "name": "DBMS",
+        "level": 3
+      },
+      {
+        "name": "Operating Systems",
+        "level": 3
+      },
+      {
+        "name": "Node.js",
+        "level": 2
+      },
+      {
+        "name": "Problem Solving",
+        "level": 4
+      },
+      {
+        "name": "Communication",
+        "level": 3
+      },
+      {
+        "name": "MySQL",
+        "level": 3
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Computer Science (CSE)",
+        "institution": "JNTU Hyderabad",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8.2"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "CampusConnect – Student Event Portal",
+        "description": "Full-stack web app for discovering and registering for campus events; 1,200+ student users.",
+        "tech": [
+          "React",
+          "Node.js",
+          "MySQL"
+        ],
+        "link": "github.com/arjun-reddy/campusconnect"
+      },
+      {
+        "id": "pr2",
+        "name": "SmartAttend – Face Recognition Attendance",
+        "description": "Python + OpenCV system that marks attendance with 94% accuracy, reducing manual effort by 80%.",
+        "tech": [
+          "Python",
+          "OpenCV"
+        ],
+        "link": "github.com/arjun-reddy/smartattend"
+      },
+      {
+        "id": "pr3",
+        "name": "Expense Tracker API",
+        "description": "REST API with JWT auth and analytics endpoints built with Spring Boot.",
+        "tech": [
+          "Java",
+          "Spring Boot",
+          "SQL"
+        ],
+        "link": "github.com/arjun-reddy/expense-api"
+      }
+    ],
+    "internships": [
+      {
+        "id": "in1",
+        "role": "Software Engineering Intern",
+        "company": "Quest Global",
+        "startDate": "May 2025",
+        "endDate": "Jul 2025",
+        "description": "Built internal dashboards in React; improved page load time by 35%."
+      }
+    ],
+    "certifications": [
+      {
+        "id": "ce1",
+        "name": "AWS Cloud Practitioner (in progress)",
+        "issuer": "Amazon Web Services",
+        "year": 2026
+      },
+      {
+        "id": "ce2",
+        "name": "Python for Everybody",
+        "issuer": "Coursera",
+        "year": 2024
+      }
+    ],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 75,
+      "Academic projects": 70,
+      "Resume readiness": 45,
+      "Interview confidence": 35,
+      "Professional networking": 30,
+      "Industry exposure": 25
+    },
+    "profileCompletion": 85,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_002",
+    "userId": "u_002",
+    "fullName": "Divya Sharma",
+    "headline": "Final-year Information Technology student | Aspiring Product Designer (UX)",
+    "persona": "The Career Switcher",
+    "degree": "B.Tech",
+    "branch": "Information Technology",
+    "college": "IIIT Hyderabad",
+    "graduationYear": 2026,
+    "cgpa": 8.3,
+    "age": 22,
+    "location": "Hyderabad, India",
+    "phone": "+91 9836388673",
+    "email": "divya.sharma@example.com",
+    "linkedin": "linkedin.com/in/divyasharma",
+    "github": "github.com/divya-sharma",
+    "portfolio": "divya.dev",
+    "about": "Divya Sharma is a final-year student building job-ready skills for a Product Designer (UX) role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Product Designer (UX)",
+    "skills": [
+      {
+        "name": "Figma",
+        "level": 4
+      },
+      {
+        "name": "User Research",
+        "level": 3
+      },
+      {
+        "name": "Wireframing",
+        "level": 4
+      },
+      {
+        "name": "Prototyping",
+        "level": 4
+      },
+      {
+        "name": "Design Thinking",
+        "level": 4
+      },
+      {
+        "name": "Adobe XD",
+        "level": 3
+      },
+      {
+        "name": "HTML",
+        "level": 3
+      },
+      {
+        "name": "CSS",
+        "level": 3
+      },
+      {
+        "name": "Communication",
+        "level": 4
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Information Technology",
+        "institution": "IIIT Hyderabad",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Product Designer (UX) Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Figma",
+          "User Research",
+          "Wireframing"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 59,
+      "Academic projects": 62,
+      "Resume readiness": 50,
+      "Interview confidence": 62,
+      "Professional networking": 21,
+      "Industry exposure": 43
+    },
+    "profileCompletion": 59,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_003",
+    "userId": "u_003",
+    "fullName": "Rahul Mehta",
+    "headline": "Final-year Electronics & Communication student | Aspiring Frontend Developer",
+    "persona": "The Skill Builder",
+    "degree": "B.Tech",
+    "branch": "Electronics & Communication",
+    "college": "VIT Vellore",
+    "graduationYear": 2026,
+    "cgpa": 7.4,
+    "age": 23,
+    "location": "Bengaluru, India",
+    "phone": "+91 9841975657",
+    "email": "rahul.mehta@example.com",
+    "linkedin": "linkedin.com/in/rahulmehta",
+    "github": "github.com/rahul-mehta",
+    "portfolio": "rahul.dev",
+    "about": "Rahul Mehta is a final-year student building job-ready skills for a Frontend Developer role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Frontend Developer",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "level": 4
+      },
+      {
+        "name": "React",
+        "level": 4
+      },
+      {
+        "name": "TypeScript",
+        "level": 3
+      },
+      {
+        "name": "HTML",
+        "level": 5
+      },
+      {
+        "name": "CSS",
+        "level": 4
+      },
+      {
+        "name": "Tailwind CSS",
+        "level": 3
+      },
+      {
+        "name": "Redux",
+        "level": 3
+      },
+      {
+        "name": "Git",
+        "level": 3
+      },
+      {
+        "name": "REST APIs",
+        "level": 3
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Electronics & Communication",
+        "institution": "VIT Vellore",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Frontend Developer Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "JavaScript",
+          "React",
+          "TypeScript"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 72,
+      "Academic projects": 50,
+      "Resume readiness": 65,
+      "Interview confidence": 36,
+      "Professional networking": 29,
+      "Industry exposure": 39
+    },
+    "profileCompletion": 55,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_004",
+    "userId": "u_004",
+    "fullName": "Neha Patel",
+    "headline": "Final-year Computer Science student | Aspiring UI/UX Designer",
+    "persona": "The Career Switcher",
+    "degree": "B.Tech",
+    "branch": "Computer Science (AI & ML)",
+    "college": "NIT Warangal",
+    "graduationYear": 2026,
+    "cgpa": 8.5,
+    "age": 21,
+    "location": "Ahmedabad, India",
+    "phone": "+91 9886850880",
+    "email": "neha.patel@example.com",
+    "linkedin": "linkedin.com/in/nehapatel",
+    "github": "github.com/neha-patel",
+    "portfolio": "neha.dev",
+    "about": "Neha Patel is a final-year student building job-ready skills for a UI/UX Designer role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "UI/UX Designer",
+    "skills": [
+      {
+        "name": "Figma",
+        "level": 5
+      },
+      {
+        "name": "Interaction Design",
+        "level": 4
+      },
+      {
+        "name": "User Research",
+        "level": 4
+      },
+      {
+        "name": "Prototyping",
+        "level": 4
+      },
+      {
+        "name": "UX Writing",
+        "level": 3
+      },
+      {
+        "name": "Design Thinking",
+        "level": 4
+      },
+      {
+        "name": "HTML",
+        "level": 3
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Computer Science (AI & ML)",
+        "institution": "NIT Warangal",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "UI/UX Designer Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Figma",
+          "Interaction Design",
+          "User Research"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 77,
+      "Academic projects": 50,
+      "Resume readiness": 35,
+      "Interview confidence": 49,
+      "Professional networking": 41,
+      "Industry exposure": 19
+    },
+    "profileCompletion": 85,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_005",
+    "userId": "u_005",
+    "fullName": "Vishal Kumar",
+    "headline": "Final-year Computer Science student | Aspiring Software Engineer",
+    "persona": "The First-Time Job Seeker",
+    "degree": "B.Tech",
+    "branch": "Computer Science (CSE)",
+    "college": "BITS Hyderabad",
+    "graduationYear": 2026,
+    "cgpa": 8.1,
+    "age": 22,
+    "location": "Delhi, India",
+    "phone": "+91 9842659487",
+    "email": "vishal.kumar@example.com",
+    "linkedin": "linkedin.com/in/vishalkumar",
+    "github": "github.com/vishal-kumar",
+    "portfolio": "vishal.dev",
+    "about": "Vishal Kumar is a final-year student building job-ready skills for a Software Engineer role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Software Engineer",
+    "skills": [
+      {
+        "name": "Java",
+        "level": 4
+      },
+      {
+        "name": "Spring Boot",
+        "level": 3
+      },
+      {
+        "name": "SQL",
+        "level": 4
+      },
+      {
+        "name": "Data Structures",
+        "level": 4
+      },
+      {
+        "name": "Algorithms",
+        "level": 4
+      },
+      {
+        "name": "Git",
+        "level": 3
+      },
+      {
+        "name": "MySQL",
+        "level": 4
+      },
+      {
+        "name": "OOP",
+        "level": 4
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Computer Science (CSE)",
+        "institution": "BITS Hyderabad",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Software Engineer Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Java",
+          "Spring Boot",
+          "SQL"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 61,
+      "Academic projects": 42,
+      "Resume readiness": 48,
+      "Interview confidence": 69,
+      "Professional networking": 33,
+      "Industry exposure": 42
+    },
+    "profileCompletion": 71,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_006",
+    "userId": "u_006",
+    "fullName": "Ananya Iyer",
+    "headline": "Final-year Information Technology student | Aspiring Data Analyst",
+    "persona": "The Career Switcher",
+    "degree": "B.Tech",
+    "branch": "Information Technology",
+    "college": "Anna University",
+    "graduationYear": 2027,
+    "cgpa": 8.5,
+    "age": 23,
+    "location": "Chennai, India",
+    "phone": "+91 9869667950",
+    "email": "ananya.iyer@example.com",
+    "linkedin": "linkedin.com/in/ananyaiyer",
+    "github": "github.com/ananya-iyer",
+    "portfolio": "ananya.dev",
+    "about": "Ananya Iyer is a final-year student building job-ready skills for a Data Analyst role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Data Analyst",
+    "skills": [
+      {
+        "name": "Python",
+        "level": 4
+      },
+      {
+        "name": "SQL",
+        "level": 4
+      },
+      {
+        "name": "Excel",
+        "level": 4
+      },
+      {
+        "name": "Pandas",
+        "level": 4
+      },
+      {
+        "name": "Data Visualization",
+        "level": 4
+      },
+      {
+        "name": "Tableau",
+        "level": 3
+      },
+      {
+        "name": "Statistics",
+        "level": 3
+      },
+      {
+        "name": "Power BI",
+        "level": 3
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Information Technology",
+        "institution": "Anna University",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Data Analyst Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Python",
+          "SQL",
+          "Excel"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 71,
+      "Academic projects": 56,
+      "Resume readiness": 61,
+      "Interview confidence": 20,
+      "Professional networking": 50,
+      "Industry exposure": 39
+    },
+    "profileCompletion": 62,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_007",
+    "userId": "u_007",
+    "fullName": "Karthik Nair",
+    "headline": "Final-year Computer Science student | Aspiring Backend Developer",
+    "persona": "The First-Time Job Seeker",
+    "degree": "B.Tech",
+    "branch": "Computer Science (CSE)",
+    "college": "SRM Chennai",
+    "graduationYear": 2026,
+    "cgpa": 8.2,
+    "age": 21,
+    "location": "Kochi, India",
+    "phone": "+91 9884076718",
+    "email": "karthik.nair@example.com",
+    "linkedin": "linkedin.com/in/karthiknair",
+    "github": "github.com/karthik-nair",
+    "portfolio": "karthik.dev",
+    "about": "Karthik Nair is a final-year student building job-ready skills for a Backend Developer role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Backend Developer",
+    "skills": [
+      {
+        "name": "Node.js",
+        "level": 4
+      },
+      {
+        "name": "Express",
+        "level": 4
+      },
+      {
+        "name": "MongoDB",
+        "level": 3
+      },
+      {
+        "name": "JavaScript",
+        "level": 4
+      },
+      {
+        "name": "REST APIs",
+        "level": 4
+      },
+      {
+        "name": "PostgreSQL",
+        "level": 3
+      },
+      {
+        "name": "Docker",
+        "level": 2
+      },
+      {
+        "name": "Git",
+        "level": 3
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Computer Science (CSE)",
+        "institution": "SRM Chennai",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Backend Developer Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Node.js",
+          "Express",
+          "MongoDB"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 84,
+      "Academic projects": 47,
+      "Resume readiness": 41,
+      "Interview confidence": 36,
+      "Professional networking": 37,
+      "Industry exposure": 21
+    },
+    "profileCompletion": 56,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_008",
+    "userId": "u_008",
+    "fullName": "Priya Singh",
+    "headline": "Final-year Data Science student | Aspiring Data Scientist",
+    "persona": "The Career Switcher",
+    "degree": "B.Tech",
+    "branch": "Data Science",
+    "college": "Osmania University",
+    "graduationYear": 2027,
+    "cgpa": 7.1,
+    "age": 22,
+    "location": "Pune, India",
+    "phone": "+91 9808621924",
+    "email": "priya.singh@example.com",
+    "linkedin": "linkedin.com/in/priyasingh",
+    "github": "github.com/priya-singh",
+    "portfolio": "priya.dev",
+    "about": "Priya Singh is a final-year student building job-ready skills for a Data Scientist role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Data Scientist",
+    "skills": [
+      {
+        "name": "Python",
+        "level": 5
+      },
+      {
+        "name": "Machine Learning",
+        "level": 4
+      },
+      {
+        "name": "NumPy",
+        "level": 4
+      },
+      {
+        "name": "Pandas",
+        "level": 4
+      },
+      {
+        "name": "TensorFlow",
+        "level": 3
+      },
+      {
+        "name": "Statistics",
+        "level": 4
+      },
+      {
+        "name": "SQL",
+        "level": 3
+      },
+      {
+        "name": "Deep Learning",
+        "level": 3
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Data Science",
+        "institution": "Osmania University",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Data Scientist Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Python",
+          "Machine Learning",
+          "NumPy"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 72,
+      "Academic projects": 47,
+      "Resume readiness": 55,
+      "Interview confidence": 31,
+      "Professional networking": 54,
+      "Industry exposure": 17
+    },
+    "profileCompletion": 69,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_009",
+    "userId": "u_009",
+    "fullName": "Siddharth Rao",
+    "headline": "Final-year Computer Science student | Aspiring DevOps Engineer",
+    "persona": "The Global Job Seeker",
+    "degree": "B.Tech",
+    "branch": "Computer Science (CSE)",
+    "college": "Manipal Institute of Technology",
+    "graduationYear": 2026,
+    "cgpa": 8.4,
+    "age": 23,
+    "location": "Hyderabad, India",
+    "phone": "+91 9872631547",
+    "email": "siddharth.rao@example.com",
+    "linkedin": "linkedin.com/in/siddharthrao",
+    "github": "github.com/siddharth-rao",
+    "portfolio": "siddharth.dev",
+    "about": "Siddharth Rao is a final-year student building job-ready skills for a DevOps Engineer role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "DevOps Engineer",
+    "skills": [
+      {
+        "name": "Linux",
+        "level": 4
+      },
+      {
+        "name": "Docker",
+        "level": 3
+      },
+      {
+        "name": "AWS",
+        "level": 3
+      },
+      {
+        "name": "CI/CD",
+        "level": 3
+      },
+      {
+        "name": "Git",
+        "level": 4
+      },
+      {
+        "name": "Jenkins",
+        "level": 2
+      },
+      {
+        "name": "Python",
+        "level": 3
+      },
+      {
+        "name": "Terraform",
+        "level": 2
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Computer Science (CSE)",
+        "institution": "Manipal Institute of Technology",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "DevOps Engineer Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Linux",
+          "Docker",
+          "AWS"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 80,
+      "Academic projects": 53,
+      "Resume readiness": 79,
+      "Interview confidence": 24,
+      "Professional networking": 49,
+      "Industry exposure": 19
+    },
+    "profileCompletion": 79,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_010",
+    "userId": "u_010",
+    "fullName": "Meera Joshi",
+    "headline": "Final-year Design & Computing student | Aspiring Product Manager",
+    "persona": "The Global Job Seeker",
+    "degree": "B.Tech",
+    "branch": "Design & Computing",
+    "college": "PES University",
+    "graduationYear": 2027,
+    "cgpa": 8.6,
+    "age": 21,
+    "location": "Mumbai, India",
+    "phone": "+91 9806596911",
+    "email": "meera.joshi@example.com",
+    "linkedin": "linkedin.com/in/meerajoshi",
+    "github": "github.com/meera-joshi",
+    "portfolio": "meera.dev",
+    "about": "Meera Joshi is a final-year student building job-ready skills for a Product Manager role.",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Product Manager",
+    "skills": [
+      {
+        "name": "Product Management",
+        "level": 3
+      },
+      {
+        "name": "Agile",
+        "level": 4
+      },
+      {
+        "name": "Product Analytics",
+        "level": 3
+      },
+      {
+        "name": "Communication",
+        "level": 5
+      },
+      {
+        "name": "Stakeholder Management",
+        "level": 3
+      },
+      {
+        "name": "Jira",
+        "level": 3
+      },
+      {
+        "name": "Roadmapping",
+        "level": 3
+      },
+      {
+        "name": "A/B Testing",
+        "level": 2
+      }
+    ],
+    "education": [
+      {
+        "id": "ed1",
+        "degree": "B.Tech – Design & Computing",
+        "institution": "PES University",
+        "startYear": 2022,
+        "endYear": 2026,
+        "grade": "CGPA 8"
+      },
+      {
+        "id": "ed2",
+        "degree": "Intermediate (MPC)",
+        "institution": "Narayana Junior College",
+        "startYear": 2020,
+        "endYear": 2022,
+        "grade": "94%"
+      }
+    ],
+    "projects": [
+      {
+        "id": "pr1",
+        "name": "Product Manager Capstone Project",
+        "description": "Capstone project demonstrating end-to-end delivery.",
+        "tech": [
+          "Product Management",
+          "Agile",
+          "Product Analytics"
+        ],
+        "link": ""
+      }
+    ],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      },
+      {
+        "name": "Telugu",
+        "level": "Native"
+      },
+      {
+        "name": "Hindi",
+        "level": "Conversational"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 84,
+      "Academic projects": 67,
+      "Resume readiness": 80,
+      "Interview confidence": 25,
+      "Professional networking": 24,
+      "Industry exposure": 47
+    },
+    "profileCompletion": 85,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "sp_242f44a1e6",
+    "userId": "u_c64ac3176f",
+    "fullName": "Pavan",
+    "headline": "B.Tech student | Aspiring Software Engineer",
+    "persona": "The Career Explorer",
+    "degree": "B.Tech",
+    "branch": "Computer Science (CSE)",
+    "college": "JNTU Hyderabad",
+    "graduationYear": 2027,
+    "cgpa": 0,
+    "age": 21,
+    "location": "",
+    "phone": "",
+    "email": "pavan@example.com",
+    "linkedin": "",
+    "github": "",
+    "portfolio": "",
+    "about": "",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Software Engineer",
+    "skills": [],
+    "education": [],
+    "projects": [],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 0,
+      "Academic projects": 0,
+      "Resume readiness": 0,
+      "Interview confidence": 0,
+      "Professional networking": 0,
+      "Industry exposure": 0
+    },
+    "profileCompletion": 10,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-20T14:21:32.144Z"
+  },
+  {
+    "id": "sp_53f6537dc0",
+    "userId": "u_3f36715b3b",
+    "fullName": "Chandra",
+    "headline": "M.C.A student | Aspiring Full Stack Developer",
+    "persona": "The Career Explorer",
+    "degree": "M.C.A",
+    "branch": "Computer Applications",
+    "college": "Osmania University",
+    "graduationYear": 2027,
+    "cgpa": 0,
+    "age": 21,
+    "location": "",
+    "phone": "",
+    "email": "chandra@example.com",
+    "linkedin": "",
+    "github": "",
+    "portfolio": "",
+    "about": "",
+    "quote": "",
+    "experienceLevel": "0 – 1 Year Experience",
+    "targetRole": "Full Stack Developer",
+    "skills": [],
+    "education": [],
+    "projects": [],
+    "internships": [],
+    "certifications": [],
+    "languages": [
+      {
+        "name": "English",
+        "level": "Professional"
+      }
+    ],
+    "careerReadiness": {
+      "Programming fundamentals": 0,
+      "Academic projects": 0,
+      "Resume readiness": 0,
+      "Interview confidence": 0,
+      "Professional networking": 0,
+      "Industry exposure": 0
+    },
+    "profileCompletion": 10,
+    "weeklyApplyLimit": 20,
+    "careerAssessmentDone": false,
+    "updatedAt": "2026-12-20T14:21:32.210Z"
+  }
+]

@@ -1,0 +1,318 @@
+[
+  {
+    "id": "ats_001",
+    "resumeId": "res_001",
+    "userId": "u_001",
+    "score": 82,
+    "grade": "Good Match",
+    "breakdown": {
+      "keywords": 90,
+      "formatting": 89,
+      "structure": 67,
+      "impact": 57,
+      "length": 70
+    },
+    "found": [
+      "Python",
+      "Java",
+      "Data Structures",
+      "Algorithms",
+      "SQL",
+      "React"
+    ],
+    "missing": [
+      "Docker",
+      "System Design",
+      "AWS"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-12-17T04:54:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_002",
+    "resumeId": "res_002",
+    "userId": "u_001",
+    "score": 76,
+    "grade": "Fair",
+    "breakdown": {
+      "keywords": 72,
+      "formatting": 94,
+      "structure": 80,
+      "impact": 71,
+      "length": 81
+    },
+    "found": [
+      "Python",
+      "Java",
+      "Data Structures",
+      "Algorithms",
+      "SQL",
+      "React"
+    ],
+    "missing": [
+      "Docker",
+      "System Design",
+      "AWS"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-12-08T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_003",
+    "resumeId": "res_003",
+    "userId": "u_001",
+    "score": 58,
+    "grade": "Needs Work",
+    "breakdown": {
+      "keywords": 84,
+      "formatting": 74,
+      "structure": 89,
+      "impact": 74,
+      "length": 74
+    },
+    "found": [
+      "Python",
+      "Java",
+      "Data Structures",
+      "Algorithms",
+      "SQL",
+      "React"
+    ],
+    "missing": [
+      "Docker",
+      "System Design"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-10-11T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_004",
+    "resumeId": "res_004",
+    "userId": "u_002",
+    "score": 89,
+    "grade": "Good Match",
+    "breakdown": {
+      "keywords": 95,
+      "formatting": 77,
+      "structure": 81,
+      "impact": 52,
+      "length": 83
+    },
+    "found": [
+      "Figma",
+      "User Research",
+      "Wireframing",
+      "Prototyping",
+      "Design Thinking",
+      "Adobe XD"
+    ],
+    "missing": [
+      "Docker",
+      "System Design"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-12-05T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_005",
+    "resumeId": "res_005",
+    "userId": "u_003",
+    "score": 78,
+    "grade": "Fair",
+    "breakdown": {
+      "keywords": 84,
+      "formatting": 95,
+      "structure": 73,
+      "impact": 90,
+      "length": 96
+    },
+    "found": [
+      "JavaScript",
+      "React",
+      "TypeScript",
+      "HTML",
+      "CSS",
+      "Tailwind CSS"
+    ],
+    "missing": [
+      "Docker"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-12-10T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_006",
+    "resumeId": "res_006",
+    "userId": "u_004",
+    "score": 69,
+    "grade": "Fair",
+    "breakdown": {
+      "keywords": 83,
+      "formatting": 97,
+      "structure": 69,
+      "impact": 55,
+      "length": 84
+    },
+    "found": [
+      "Figma",
+      "Interaction Design",
+      "User Research",
+      "Prototyping",
+      "UX Writing",
+      "Design Thinking"
+    ],
+    "missing": [
+      "Docker"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-11-25T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_007",
+    "resumeId": "res_007",
+    "userId": "u_005",
+    "score": 89,
+    "grade": "Good Match",
+    "breakdown": {
+      "keywords": 75,
+      "formatting": 71,
+      "structure": 93,
+      "impact": 66,
+      "length": 91
+    },
+    "found": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "Data Structures",
+      "Algorithms",
+      "Git"
+    ],
+    "missing": [
+      "Docker"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-12-08T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_008",
+    "resumeId": "res_008",
+    "userId": "u_006",
+    "score": 61,
+    "grade": "Needs Work",
+    "breakdown": {
+      "keywords": 82,
+      "formatting": 93,
+      "structure": 93,
+      "impact": 85,
+      "length": 92
+    },
+    "found": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Pandas",
+      "Data Visualization",
+      "Tableau"
+    ],
+    "missing": [
+      "Docker"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-11-28T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_009",
+    "resumeId": "res_009",
+    "userId": "u_007",
+    "score": 82,
+    "grade": "Good Match",
+    "breakdown": {
+      "keywords": 79,
+      "formatting": 87,
+      "structure": 88,
+      "impact": 57,
+      "length": 99
+    },
+    "found": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "JavaScript",
+      "REST APIs",
+      "PostgreSQL"
+    ],
+    "missing": [
+      "Docker"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-12-09T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "ats_010",
+    "resumeId": "res_010",
+    "userId": "u_008",
+    "score": 80,
+    "grade": "Good Match",
+    "breakdown": {
+      "keywords": 94,
+      "formatting": 96,
+      "structure": 93,
+      "impact": 59,
+      "length": 83
+    },
+    "found": [
+      "Python",
+      "Machine Learning",
+      "NumPy",
+      "Pandas",
+      "TensorFlow",
+      "Statistics"
+    ],
+    "missing": [
+      "Docker"
+    ],
+    "issues": [
+      "Add quantified achievements to experience bullets",
+      "Include a links section (GitHub / LinkedIn)"
+    ],
+    "analyzedAt": "2026-11-11T04:30:00.000Z",
+    "source": "mock"
+  }
+]

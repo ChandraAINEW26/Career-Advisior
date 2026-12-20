@@ -1,0 +1,2593 @@
+[
+  {
+    "id": "tc_0001",
+    "problemId": "cp_001",
+    "label": "Case 1",
+    "input": [
+      [
+        2,
+        7,
+        11,
+        15
+      ],
+      9
+    ],
+    "inputDisplay": "[2,7,11,15], 9",
+    "expected": [
+      0,
+      1
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0002",
+    "problemId": "cp_001",
+    "label": "Case 2",
+    "input": [
+      [
+        3,
+        2,
+        4
+      ],
+      6
+    ],
+    "inputDisplay": "[3,2,4], 6",
+    "expected": [
+      1,
+      2
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0003",
+    "problemId": "cp_001",
+    "label": "Case 3",
+    "input": [
+      [
+        3,
+        3
+      ],
+      6
+    ],
+    "inputDisplay": "[3,3], 6",
+    "expected": [
+      0,
+      1
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0004",
+    "problemId": "cp_001",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        5,
+        3,
+        7,
+        9
+      ],
+      12
+    ],
+    "inputDisplay": "[1,5,3,7,9], 12",
+    "expected": [
+      1,
+      3
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0005",
+    "problemId": "cp_001",
+    "label": "Case 5",
+    "input": [
+      [
+        -1,
+        -2,
+        -3,
+        -4,
+        -5
+      ],
+      -8
+    ],
+    "inputDisplay": "[-1,-2,-3,-4,-5], -8",
+    "expected": [
+      2,
+      4
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0006",
+    "problemId": "cp_001",
+    "label": "Case 6",
+    "input": [
+      [
+        0,
+        4,
+        3,
+        0
+      ],
+      0
+    ],
+    "inputDisplay": "[0,4,3,0], 0",
+    "expected": [
+      0,
+      3
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0007",
+    "problemId": "cp_002",
+    "label": "Case 1",
+    "input": [
+      "()"
+    ],
+    "inputDisplay": "\"()\"",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0008",
+    "problemId": "cp_002",
+    "label": "Case 2",
+    "input": [
+      "()[]{}"
+    ],
+    "inputDisplay": "\"()[]{}\"",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0009",
+    "problemId": "cp_002",
+    "label": "Case 3",
+    "input": [
+      "(]"
+    ],
+    "inputDisplay": "\"(]\"",
+    "expected": false,
+    "hidden": false
+  },
+  {
+    "id": "tc_0010",
+    "problemId": "cp_002",
+    "label": "Case 4",
+    "input": [
+      "([)]"
+    ],
+    "inputDisplay": "\"([)]\"",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0011",
+    "problemId": "cp_002",
+    "label": "Case 5",
+    "input": [
+      "{[]}"
+    ],
+    "inputDisplay": "\"{[]}\"",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0012",
+    "problemId": "cp_002",
+    "label": "Case 6",
+    "input": [
+      "(((())))"
+    ],
+    "inputDisplay": "\"(((())))\"",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0013",
+    "problemId": "cp_002",
+    "label": "Case 7",
+    "input": [
+      "(("
+    ],
+    "inputDisplay": "\"((\"",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0014",
+    "problemId": "cp_002",
+    "label": "Case 8",
+    "input": [
+      ""
+    ],
+    "inputDisplay": "\"\"",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0015",
+    "problemId": "cp_003",
+    "label": "Case 1",
+    "input": [
+      "hello"
+    ],
+    "inputDisplay": "\"hello\"",
+    "expected": "olleh",
+    "hidden": false
+  },
+  {
+    "id": "tc_0016",
+    "problemId": "cp_003",
+    "label": "Case 2",
+    "input": [
+      "Hannah"
+    ],
+    "inputDisplay": "\"Hannah\"",
+    "expected": "hannaH",
+    "hidden": false
+  },
+  {
+    "id": "tc_0017",
+    "problemId": "cp_003",
+    "label": "Case 3",
+    "input": [
+      ""
+    ],
+    "inputDisplay": "\"\"",
+    "expected": "",
+    "hidden": false
+  },
+  {
+    "id": "tc_0018",
+    "problemId": "cp_003",
+    "label": "Case 4",
+    "input": [
+      "a"
+    ],
+    "inputDisplay": "\"a\"",
+    "expected": "a",
+    "hidden": true
+  },
+  {
+    "id": "tc_0019",
+    "problemId": "cp_003",
+    "label": "Case 5",
+    "input": [
+      "AI Career Accelerator"
+    ],
+    "inputDisplay": "\"AI Career Accelerator\"",
+    "expected": "rotareleccA reeraC IA",
+    "hidden": true
+  },
+  {
+    "id": "tc_0020",
+    "problemId": "cp_004",
+    "label": "Case 1",
+    "input": [
+      "A man, a plan, a canal: Panama"
+    ],
+    "inputDisplay": "\"A man, a plan, a canal: Panama\"",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0021",
+    "problemId": "cp_004",
+    "label": "Case 2",
+    "input": [
+      "race a car"
+    ],
+    "inputDisplay": "\"race a car\"",
+    "expected": false,
+    "hidden": false
+  },
+  {
+    "id": "tc_0022",
+    "problemId": "cp_004",
+    "label": "Case 3",
+    "input": [
+      " "
+    ],
+    "inputDisplay": "\" \"",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0023",
+    "problemId": "cp_004",
+    "label": "Case 4",
+    "input": [
+      "0P"
+    ],
+    "inputDisplay": "\"0P\"",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0024",
+    "problemId": "cp_004",
+    "label": "Case 5",
+    "input": [
+      "No lemon, no melon"
+    ],
+    "inputDisplay": "\"No lemon, no melon\"",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0025",
+    "problemId": "cp_005",
+    "label": "Case 1",
+    "input": [
+      1
+    ],
+    "inputDisplay": "1",
+    "expected": [
+      "1"
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0026",
+    "problemId": "cp_005",
+    "label": "Case 2",
+    "input": [
+      3
+    ],
+    "inputDisplay": "3",
+    "expected": [
+      "1",
+      "2",
+      "Fizz"
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0027",
+    "problemId": "cp_005",
+    "label": "Case 3",
+    "input": [
+      5
+    ],
+    "inputDisplay": "5",
+    "expected": [
+      "1",
+      "2",
+      "Fizz",
+      "4",
+      "Buzz"
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0028",
+    "problemId": "cp_005",
+    "label": "Case 4",
+    "input": [
+      15
+    ],
+    "inputDisplay": "15",
+    "expected": [
+      "1",
+      "2",
+      "Fizz",
+      "4",
+      "Buzz",
+      "Fizz",
+      "7",
+      "8",
+      "Fizz",
+      "Buzz",
+      "11",
+      "Fizz",
+      "13",
+      "14",
+      "FizzBuzz"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0029",
+    "problemId": "cp_005",
+    "label": "Case 5",
+    "input": [
+      20
+    ],
+    "inputDisplay": "20",
+    "expected": [
+      "1",
+      "2",
+      "Fizz",
+      "4",
+      "Buzz",
+      "Fizz",
+      "7",
+      "8",
+      "Fizz",
+      "Buzz",
+      "11",
+      "Fizz",
+      "13",
+      "14",
+      "FizzBuzz",
+      "16",
+      "17",
+      "Fizz",
+      "19",
+      "Buzz"
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0030",
+    "problemId": "cp_006",
+    "label": "Case 1",
+    "input": [
+      [
+        -2,
+        1,
+        -3,
+        4,
+        -1,
+        2,
+        1,
+        -5,
+        4
+      ]
+    ],
+    "inputDisplay": "[-2,1,-3,4,-1,2,1,-5,4]",
+    "expected": 6,
+    "hidden": false
+  },
+  {
+    "id": "tc_0031",
+    "problemId": "cp_006",
+    "label": "Case 2",
+    "input": [
+      [
+        1
+      ]
+    ],
+    "inputDisplay": "[1]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0032",
+    "problemId": "cp_006",
+    "label": "Case 3",
+    "input": [
+      [
+        5,
+        4,
+        -1,
+        7,
+        8
+      ]
+    ],
+    "inputDisplay": "[5,4,-1,7,8]",
+    "expected": 23,
+    "hidden": false
+  },
+  {
+    "id": "tc_0033",
+    "problemId": "cp_006",
+    "label": "Case 4",
+    "input": [
+      [
+        -3,
+        -1,
+        -2
+      ]
+    ],
+    "inputDisplay": "[-3,-1,-2]",
+    "expected": -1,
+    "hidden": true
+  },
+  {
+    "id": "tc_0034",
+    "problemId": "cp_006",
+    "label": "Case 5",
+    "input": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "inputDisplay": "[0,0,0]",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0035",
+    "problemId": "cp_007",
+    "label": "Case 1",
+    "input": [
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          15,
+          18
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,3],[2,6],[8,10],[15,18]]",
+    "expected": [
+      [
+        1,
+        6
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        15,
+        18
+      ]
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0036",
+    "problemId": "cp_007",
+    "label": "Case 2",
+    "input": [
+      [
+        [
+          1,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,4],[4,5]]",
+    "expected": [
+      [
+        1,
+        5
+      ]
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0037",
+    "problemId": "cp_007",
+    "label": "Case 3",
+    "input": [
+      [
+        [
+          1,
+          4
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,4],[0,4]]",
+    "expected": [
+      [
+        0,
+        4
+      ]
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0038",
+    "problemId": "cp_007",
+    "label": "Case 4",
+    "input": [
+      [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,4],[2,3]]",
+    "expected": [
+      [
+        1,
+        4
+      ]
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0039",
+    "problemId": "cp_007",
+    "label": "Case 5",
+    "input": [
+      [
+        [
+          5,
+          6
+        ]
+      ]
+    ],
+    "inputDisplay": "[[5,6]]",
+    "expected": [
+      [
+        5,
+        6
+      ]
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0040",
+    "problemId": "cp_008",
+    "label": "Case 1",
+    "input": [
+      [
+        7,
+        1,
+        5,
+        3,
+        6,
+        4
+      ]
+    ],
+    "inputDisplay": "[7,1,5,3,6,4]",
+    "expected": 5,
+    "hidden": false
+  },
+  {
+    "id": "tc_0041",
+    "problemId": "cp_008",
+    "label": "Case 2",
+    "input": [
+      [
+        7,
+        6,
+        4,
+        3,
+        1
+      ]
+    ],
+    "inputDisplay": "[7,6,4,3,1]",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0042",
+    "problemId": "cp_008",
+    "label": "Case 3",
+    "input": [
+      [
+        1,
+        2
+      ]
+    ],
+    "inputDisplay": "[1,2]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0043",
+    "problemId": "cp_008",
+    "label": "Case 4",
+    "input": [
+      [
+        2,
+        4,
+        1
+      ]
+    ],
+    "inputDisplay": "[2,4,1]",
+    "expected": 2,
+    "hidden": true
+  },
+  {
+    "id": "tc_0044",
+    "problemId": "cp_008",
+    "label": "Case 5",
+    "input": [
+      [
+        3,
+        3,
+        3
+      ]
+    ],
+    "inputDisplay": "[3,3,3]",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0045",
+    "problemId": "cp_009",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        2,
+        3,
+        1
+      ]
+    ],
+    "inputDisplay": "[1,2,3,1]",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0046",
+    "problemId": "cp_009",
+    "label": "Case 2",
+    "input": [
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "inputDisplay": "[1,2,3,4]",
+    "expected": false,
+    "hidden": false
+  },
+  {
+    "id": "tc_0047",
+    "problemId": "cp_009",
+    "label": "Case 3",
+    "input": [
+      [
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        3,
+        2,
+        4,
+        2
+      ]
+    ],
+    "inputDisplay": "[1,1,1,3,3,4,3,2,4,2]",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0048",
+    "problemId": "cp_009",
+    "label": "Case 4",
+    "input": [
+      [
+        7
+      ]
+    ],
+    "inputDisplay": "[7]",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0049",
+    "problemId": "cp_009",
+    "label": "Case 5",
+    "input": [
+      [
+        -1,
+        -1
+      ]
+    ],
+    "inputDisplay": "[-1,-1]",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0050",
+    "problemId": "cp_010",
+    "label": "Case 1",
+    "input": [
+      "anagram",
+      "nagaram"
+    ],
+    "inputDisplay": "\"anagram\", \"nagaram\"",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0051",
+    "problemId": "cp_010",
+    "label": "Case 2",
+    "input": [
+      "rat",
+      "car"
+    ],
+    "inputDisplay": "\"rat\", \"car\"",
+    "expected": false,
+    "hidden": false
+  },
+  {
+    "id": "tc_0052",
+    "problemId": "cp_010",
+    "label": "Case 3",
+    "input": [
+      "a",
+      "a"
+    ],
+    "inputDisplay": "\"a\", \"a\"",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0053",
+    "problemId": "cp_010",
+    "label": "Case 4",
+    "input": [
+      "ab",
+      "a"
+    ],
+    "inputDisplay": "\"ab\", \"a\"",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0054",
+    "problemId": "cp_010",
+    "label": "Case 5",
+    "input": [
+      "listen",
+      "silent"
+    ],
+    "inputDisplay": "\"listen\", \"silent\"",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0055",
+    "problemId": "cp_011",
+    "label": "Case 1",
+    "input": [
+      "abcabcbb"
+    ],
+    "inputDisplay": "\"abcabcbb\"",
+    "expected": 3,
+    "hidden": false
+  },
+  {
+    "id": "tc_0056",
+    "problemId": "cp_011",
+    "label": "Case 2",
+    "input": [
+      "bbbbb"
+    ],
+    "inputDisplay": "\"bbbbb\"",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0057",
+    "problemId": "cp_011",
+    "label": "Case 3",
+    "input": [
+      "pwwkew"
+    ],
+    "inputDisplay": "\"pwwkew\"",
+    "expected": 3,
+    "hidden": false
+  },
+  {
+    "id": "tc_0058",
+    "problemId": "cp_011",
+    "label": "Case 4",
+    "input": [
+      ""
+    ],
+    "inputDisplay": "\"\"",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0059",
+    "problemId": "cp_011",
+    "label": "Case 5",
+    "input": [
+      "dvdf"
+    ],
+    "inputDisplay": "\"dvdf\"",
+    "expected": 3,
+    "hidden": true
+  },
+  {
+    "id": "tc_0060",
+    "problemId": "cp_012",
+    "label": "Case 1",
+    "input": [
+      [
+        -1,
+        0,
+        3,
+        5,
+        9,
+        12
+      ],
+      9
+    ],
+    "inputDisplay": "[-1,0,3,5,9,12], 9",
+    "expected": 4,
+    "hidden": false
+  },
+  {
+    "id": "tc_0061",
+    "problemId": "cp_012",
+    "label": "Case 2",
+    "input": [
+      [
+        -1,
+        0,
+        3,
+        5,
+        9,
+        12
+      ],
+      2
+    ],
+    "inputDisplay": "[-1,0,3,5,9,12], 2",
+    "expected": -1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0062",
+    "problemId": "cp_012",
+    "label": "Case 3",
+    "input": [
+      [
+        5
+      ],
+      5
+    ],
+    "inputDisplay": "[5], 5",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0063",
+    "problemId": "cp_012",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        3,
+        5,
+        7
+      ],
+      1
+    ],
+    "inputDisplay": "[1,3,5,7], 1",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0064",
+    "problemId": "cp_012",
+    "label": "Case 5",
+    "input": [
+      [
+        1,
+        3,
+        5,
+        7
+      ],
+      7
+    ],
+    "inputDisplay": "[1,3,5,7], 7",
+    "expected": 3,
+    "hidden": true
+  },
+  {
+    "id": "tc_0065",
+    "problemId": "cp_013",
+    "label": "Case 1",
+    "input": [
+      1
+    ],
+    "inputDisplay": "1",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0066",
+    "problemId": "cp_013",
+    "label": "Case 2",
+    "input": [
+      2
+    ],
+    "inputDisplay": "2",
+    "expected": 2,
+    "hidden": false
+  },
+  {
+    "id": "tc_0067",
+    "problemId": "cp_013",
+    "label": "Case 3",
+    "input": [
+      3
+    ],
+    "inputDisplay": "3",
+    "expected": 3,
+    "hidden": false
+  },
+  {
+    "id": "tc_0068",
+    "problemId": "cp_013",
+    "label": "Case 4",
+    "input": [
+      5
+    ],
+    "inputDisplay": "5",
+    "expected": 8,
+    "hidden": true
+  },
+  {
+    "id": "tc_0069",
+    "problemId": "cp_013",
+    "label": "Case 5",
+    "input": [
+      10
+    ],
+    "inputDisplay": "10",
+    "expected": 89,
+    "hidden": true
+  },
+  {
+    "id": "tc_0070",
+    "problemId": "cp_013",
+    "label": "Case 6",
+    "input": [
+      30
+    ],
+    "inputDisplay": "30",
+    "expected": 1346269,
+    "hidden": true
+  },
+  {
+    "id": "tc_0071",
+    "problemId": "cp_014",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        2,
+        3,
+        4
+      ]
+    ],
+    "inputDisplay": "[1,2,3,4]",
+    "expected": [
+      24,
+      12,
+      8,
+      6
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0072",
+    "problemId": "cp_014",
+    "label": "Case 2",
+    "input": [
+      [
+        -1,
+        1,
+        0,
+        -3,
+        3
+      ]
+    ],
+    "inputDisplay": "[-1,1,0,-3,3]",
+    "expected": [
+      0,
+      0,
+      9,
+      0,
+      0
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0073",
+    "problemId": "cp_014",
+    "label": "Case 3",
+    "input": [
+      [
+        2,
+        3
+      ]
+    ],
+    "inputDisplay": "[2,3]",
+    "expected": [
+      3,
+      2
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0074",
+    "problemId": "cp_014",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "inputDisplay": "[1,1,1]",
+    "expected": [
+      1,
+      1,
+      1
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0075",
+    "problemId": "cp_014",
+    "label": "Case 5",
+    "input": [
+      [
+        5,
+        0,
+        2
+      ]
+    ],
+    "inputDisplay": "[5,0,2]",
+    "expected": [
+      0,
+      10,
+      0
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0076",
+    "problemId": "cp_015",
+    "label": "Case 1",
+    "input": [
+      [
+        "eat",
+        "tea",
+        "tan",
+        "ate",
+        "nat",
+        "bat"
+      ]
+    ],
+    "inputDisplay": "[\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+    "expected": [
+      [
+        "ate",
+        "eat",
+        "tea"
+      ],
+      [
+        "bat"
+      ],
+      [
+        "nat",
+        "tan"
+      ]
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0077",
+    "problemId": "cp_015",
+    "label": "Case 2",
+    "input": [
+      [
+        ""
+      ]
+    ],
+    "inputDisplay": "[\"\"]",
+    "expected": [
+      [
+        ""
+      ]
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0078",
+    "problemId": "cp_015",
+    "label": "Case 3",
+    "input": [
+      [
+        "a"
+      ]
+    ],
+    "inputDisplay": "[\"a\"]",
+    "expected": [
+      [
+        "a"
+      ]
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0079",
+    "problemId": "cp_015",
+    "label": "Case 4",
+    "input": [
+      [
+        "abc",
+        "bca",
+        "xyz",
+        "zyx",
+        "cab"
+      ]
+    ],
+    "inputDisplay": "[\"abc\",\"bca\",\"xyz\",\"zyx\",\"cab\"]",
+    "expected": [
+      [
+        "abc",
+        "bca",
+        "cab"
+      ],
+      [
+        "xyz",
+        "zyx"
+      ]
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0080",
+    "problemId": "cp_016",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      3
+    ],
+    "inputDisplay": "[1,2,3,4,5,6,7], 3",
+    "expected": [
+      5,
+      6,
+      7,
+      1,
+      2,
+      3,
+      4
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0081",
+    "problemId": "cp_016",
+    "label": "Case 2",
+    "input": [
+      [
+        -1,
+        -100,
+        3,
+        99
+      ],
+      2
+    ],
+    "inputDisplay": "[-1,-100,3,99], 2",
+    "expected": [
+      3,
+      99,
+      -1,
+      -100
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0082",
+    "problemId": "cp_016",
+    "label": "Case 3",
+    "input": [
+      [
+        1
+      ],
+      5
+    ],
+    "inputDisplay": "[1], 5",
+    "expected": [
+      1
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0083",
+    "problemId": "cp_016",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        2
+      ],
+      0
+    ],
+    "inputDisplay": "[1,2], 0",
+    "expected": [
+      1,
+      2
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0084",
+    "problemId": "cp_016",
+    "label": "Case 5",
+    "input": [
+      [
+        1,
+        2,
+        3
+      ],
+      3
+    ],
+    "inputDisplay": "[1,2,3], 3",
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0085",
+    "problemId": "cp_017",
+    "label": "Case 1",
+    "input": [
+      [
+        0,
+        1,
+        0,
+        3,
+        12
+      ]
+    ],
+    "inputDisplay": "[0,1,0,3,12]",
+    "expected": [
+      1,
+      3,
+      12,
+      0,
+      0
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0086",
+    "problemId": "cp_017",
+    "label": "Case 2",
+    "input": [
+      [
+        0
+      ]
+    ],
+    "inputDisplay": "[0]",
+    "expected": [
+      0
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0087",
+    "problemId": "cp_017",
+    "label": "Case 3",
+    "input": [
+      [
+        1,
+        2,
+        3
+      ]
+    ],
+    "inputDisplay": "[1,2,3]",
+    "expected": [
+      1,
+      2,
+      3
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0088",
+    "problemId": "cp_017",
+    "label": "Case 4",
+    "input": [
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "inputDisplay": "[0,0,1]",
+    "expected": [
+      1,
+      0,
+      0
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0089",
+    "problemId": "cp_017",
+    "label": "Case 5",
+    "input": [
+      [
+        4,
+        0,
+        5,
+        0,
+        6
+      ]
+    ],
+    "inputDisplay": "[4,0,5,0,6]",
+    "expected": [
+      4,
+      5,
+      6,
+      0,
+      0
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0090",
+    "problemId": "cp_018",
+    "label": "Case 1",
+    "input": [
+      [
+        3,
+        2,
+        3
+      ]
+    ],
+    "inputDisplay": "[3,2,3]",
+    "expected": 3,
+    "hidden": false
+  },
+  {
+    "id": "tc_0091",
+    "problemId": "cp_018",
+    "label": "Case 2",
+    "input": [
+      [
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    ],
+    "inputDisplay": "[2,2,1,1,1,2,2]",
+    "expected": 2,
+    "hidden": false
+  },
+  {
+    "id": "tc_0092",
+    "problemId": "cp_018",
+    "label": "Case 3",
+    "input": [
+      [
+        1
+      ]
+    ],
+    "inputDisplay": "[1]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0093",
+    "problemId": "cp_018",
+    "label": "Case 4",
+    "input": [
+      [
+        5,
+        5,
+        5,
+        1,
+        2
+      ]
+    ],
+    "inputDisplay": "[5,5,5,1,2]",
+    "expected": 5,
+    "hidden": true
+  },
+  {
+    "id": "tc_0094",
+    "problemId": "cp_018",
+    "label": "Case 5",
+    "input": [
+      [
+        6,
+        6,
+        6,
+        7,
+        7
+      ]
+    ],
+    "inputDisplay": "[6,6,6,7,7]",
+    "expected": 6,
+    "hidden": true
+  },
+  {
+    "id": "tc_0095",
+    "problemId": "cp_019",
+    "label": "Case 1",
+    "input": [
+      [
+        3,
+        0,
+        1
+      ]
+    ],
+    "inputDisplay": "[3,0,1]",
+    "expected": 2,
+    "hidden": false
+  },
+  {
+    "id": "tc_0096",
+    "problemId": "cp_019",
+    "label": "Case 2",
+    "input": [
+      [
+        0,
+        1
+      ]
+    ],
+    "inputDisplay": "[0,1]",
+    "expected": 2,
+    "hidden": false
+  },
+  {
+    "id": "tc_0097",
+    "problemId": "cp_019",
+    "label": "Case 3",
+    "input": [
+      [
+        9,
+        6,
+        4,
+        2,
+        3,
+        5,
+        7,
+        0,
+        1
+      ]
+    ],
+    "inputDisplay": "[9,6,4,2,3,5,7,0,1]",
+    "expected": 8,
+    "hidden": false
+  },
+  {
+    "id": "tc_0098",
+    "problemId": "cp_019",
+    "label": "Case 4",
+    "input": [
+      [
+        0
+      ]
+    ],
+    "inputDisplay": "[0]",
+    "expected": 1,
+    "hidden": true
+  },
+  {
+    "id": "tc_0099",
+    "problemId": "cp_019",
+    "label": "Case 5",
+    "input": [
+      [
+        1
+      ]
+    ],
+    "inputDisplay": "[1]",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0100",
+    "problemId": "cp_020",
+    "label": "Case 1",
+    "input": [
+      "leetcode"
+    ],
+    "inputDisplay": "\"leetcode\"",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0101",
+    "problemId": "cp_020",
+    "label": "Case 2",
+    "input": [
+      "loveleetcode"
+    ],
+    "inputDisplay": "\"loveleetcode\"",
+    "expected": 2,
+    "hidden": false
+  },
+  {
+    "id": "tc_0102",
+    "problemId": "cp_020",
+    "label": "Case 3",
+    "input": [
+      "aabb"
+    ],
+    "inputDisplay": "\"aabb\"",
+    "expected": -1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0103",
+    "problemId": "cp_020",
+    "label": "Case 4",
+    "input": [
+      "z"
+    ],
+    "inputDisplay": "\"z\"",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0104",
+    "problemId": "cp_020",
+    "label": "Case 5",
+    "input": [
+      "abcabcd"
+    ],
+    "inputDisplay": "\"abcabcd\"",
+    "expected": 6,
+    "hidden": true
+  },
+  {
+    "id": "tc_0105",
+    "problemId": "cp_021",
+    "label": "Case 1",
+    "input": [
+      "III"
+    ],
+    "inputDisplay": "\"III\"",
+    "expected": 3,
+    "hidden": false
+  },
+  {
+    "id": "tc_0106",
+    "problemId": "cp_021",
+    "label": "Case 2",
+    "input": [
+      "LVIII"
+    ],
+    "inputDisplay": "\"LVIII\"",
+    "expected": 58,
+    "hidden": false
+  },
+  {
+    "id": "tc_0107",
+    "problemId": "cp_021",
+    "label": "Case 3",
+    "input": [
+      "MCMXCIV"
+    ],
+    "inputDisplay": "\"MCMXCIV\"",
+    "expected": 1994,
+    "hidden": false
+  },
+  {
+    "id": "tc_0108",
+    "problemId": "cp_021",
+    "label": "Case 4",
+    "input": [
+      "IV"
+    ],
+    "inputDisplay": "\"IV\"",
+    "expected": 4,
+    "hidden": true
+  },
+  {
+    "id": "tc_0109",
+    "problemId": "cp_021",
+    "label": "Case 5",
+    "input": [
+      "IX"
+    ],
+    "inputDisplay": "\"IX\"",
+    "expected": 9,
+    "hidden": true
+  },
+  {
+    "id": "tc_0110",
+    "problemId": "cp_022",
+    "label": "Case 1",
+    "input": [
+      [
+        "flower",
+        "flow",
+        "flight"
+      ]
+    ],
+    "inputDisplay": "[\"flower\",\"flow\",\"flight\"]",
+    "expected": "fl",
+    "hidden": false
+  },
+  {
+    "id": "tc_0111",
+    "problemId": "cp_022",
+    "label": "Case 2",
+    "input": [
+      [
+        "dog",
+        "racecar",
+        "car"
+      ]
+    ],
+    "inputDisplay": "[\"dog\",\"racecar\",\"car\"]",
+    "expected": "",
+    "hidden": false
+  },
+  {
+    "id": "tc_0112",
+    "problemId": "cp_022",
+    "label": "Case 3",
+    "input": [
+      [
+        "a"
+      ]
+    ],
+    "inputDisplay": "[\"a\"]",
+    "expected": "a",
+    "hidden": false
+  },
+  {
+    "id": "tc_0113",
+    "problemId": "cp_022",
+    "label": "Case 4",
+    "input": [
+      [
+        "ab",
+        "ab",
+        "ab"
+      ]
+    ],
+    "inputDisplay": "[\"ab\",\"ab\",\"ab\"]",
+    "expected": "ab",
+    "hidden": true
+  },
+  {
+    "id": "tc_0114",
+    "problemId": "cp_022",
+    "label": "Case 5",
+    "input": [
+      [
+        "interview",
+        "internet",
+        "internal"
+      ]
+    ],
+    "inputDisplay": "[\"interview\",\"internet\",\"internal\"]",
+    "expected": "inter",
+    "hidden": true
+  },
+  {
+    "id": "tc_0115",
+    "problemId": "cp_023",
+    "label": "Case 1",
+    "input": [
+      10
+    ],
+    "inputDisplay": "10",
+    "expected": 4,
+    "hidden": false
+  },
+  {
+    "id": "tc_0116",
+    "problemId": "cp_023",
+    "label": "Case 2",
+    "input": [
+      0
+    ],
+    "inputDisplay": "0",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0117",
+    "problemId": "cp_023",
+    "label": "Case 3",
+    "input": [
+      1
+    ],
+    "inputDisplay": "1",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0118",
+    "problemId": "cp_023",
+    "label": "Case 4",
+    "input": [
+      2
+    ],
+    "inputDisplay": "2",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0119",
+    "problemId": "cp_023",
+    "label": "Case 5",
+    "input": [
+      100
+    ],
+    "inputDisplay": "100",
+    "expected": 25,
+    "hidden": true
+  },
+  {
+    "id": "tc_0120",
+    "problemId": "cp_023",
+    "label": "Case 6",
+    "input": [
+      1000
+    ],
+    "inputDisplay": "1000",
+    "expected": 168,
+    "hidden": true
+  },
+  {
+    "id": "tc_0121",
+    "problemId": "cp_024",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        2,
+        3,
+        1
+      ]
+    ],
+    "inputDisplay": "[1,2,3,1]",
+    "expected": 4,
+    "hidden": false
+  },
+  {
+    "id": "tc_0122",
+    "problemId": "cp_024",
+    "label": "Case 2",
+    "input": [
+      [
+        2,
+        7,
+        9,
+        3,
+        1
+      ]
+    ],
+    "inputDisplay": "[2,7,9,3,1]",
+    "expected": 12,
+    "hidden": false
+  },
+  {
+    "id": "tc_0123",
+    "problemId": "cp_024",
+    "label": "Case 3",
+    "input": [
+      [
+        5
+      ]
+    ],
+    "inputDisplay": "[5]",
+    "expected": 5,
+    "hidden": false
+  },
+  {
+    "id": "tc_0124",
+    "problemId": "cp_024",
+    "label": "Case 4",
+    "input": [
+      [
+        2,
+        1,
+        1,
+        2
+      ]
+    ],
+    "inputDisplay": "[2,1,1,2]",
+    "expected": 4,
+    "hidden": true
+  },
+  {
+    "id": "tc_0125",
+    "problemId": "cp_024",
+    "label": "Case 5",
+    "input": [
+      [
+        0,
+        0
+      ]
+    ],
+    "inputDisplay": "[0,0]",
+    "expected": 0,
+    "hidden": true
+  },
+  {
+    "id": "tc_0126",
+    "problemId": "cp_025",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        2,
+        5
+      ],
+      11
+    ],
+    "inputDisplay": "[1,2,5], 11",
+    "expected": 3,
+    "hidden": false
+  },
+  {
+    "id": "tc_0127",
+    "problemId": "cp_025",
+    "label": "Case 2",
+    "input": [
+      [
+        2
+      ],
+      3
+    ],
+    "inputDisplay": "[2], 3",
+    "expected": -1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0128",
+    "problemId": "cp_025",
+    "label": "Case 3",
+    "input": [
+      [
+        1
+      ],
+      0
+    ],
+    "inputDisplay": "[1], 0",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0129",
+    "problemId": "cp_025",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        3,
+        4
+      ],
+      6
+    ],
+    "inputDisplay": "[1,3,4], 6",
+    "expected": 2,
+    "hidden": true
+  },
+  {
+    "id": "tc_0130",
+    "problemId": "cp_025",
+    "label": "Case 5",
+    "input": [
+      [
+        5,
+        10
+      ],
+      20
+    ],
+    "inputDisplay": "[5,10], 20",
+    "expected": 2,
+    "hidden": true
+  },
+  {
+    "id": "tc_0131",
+    "problemId": "cp_026",
+    "label": "Case 1",
+    "input": [
+      [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,1,0],[0,1,0],[0,0,1]]",
+    "expected": 2,
+    "hidden": false
+  },
+  {
+    "id": "tc_0132",
+    "problemId": "cp_026",
+    "label": "Case 2",
+    "input": [
+      [
+        [
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,1,1,1,0],[1,1,0,1,0],[1,1,0,0,0],[0,0,0,0,0]]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0133",
+    "problemId": "cp_026",
+    "label": "Case 3",
+    "input": [
+      [
+        [
+          0
+        ]
+      ]
+    ],
+    "inputDisplay": "[[0]]",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0134",
+    "problemId": "cp_026",
+    "label": "Case 4",
+    "input": [
+      [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ]
+    ],
+    "inputDisplay": "[[1,0,1],[0,1,0],[1,0,1]]",
+    "expected": 5,
+    "hidden": true
+  },
+  {
+    "id": "tc_0135",
+    "problemId": "cp_027",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      2
+    ],
+    "inputDisplay": "[1,1,1,2,2,3], 2",
+    "expected": [
+      1,
+      2
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0136",
+    "problemId": "cp_027",
+    "label": "Case 2",
+    "input": [
+      [
+        1
+      ],
+      1
+    ],
+    "inputDisplay": "[1], 1",
+    "expected": [
+      1
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0137",
+    "problemId": "cp_027",
+    "label": "Case 3",
+    "input": [
+      [
+        4,
+        4,
+        5,
+        5,
+        6
+      ],
+      2
+    ],
+    "inputDisplay": "[4,4,5,5,6], 2",
+    "expected": [
+      4,
+      5
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0138",
+    "problemId": "cp_027",
+    "label": "Case 4",
+    "input": [
+      [
+        -1,
+        -1,
+        2,
+        2,
+        2,
+        3
+      ],
+      1
+    ],
+    "inputDisplay": "[-1,-1,2,2,2,3], 1",
+    "expected": [
+      2
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0139",
+    "problemId": "cp_028",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        3,
+        5
+      ],
+      [
+        2,
+        4,
+        6
+      ]
+    ],
+    "inputDisplay": "[1,3,5], [2,4,6]",
+    "expected": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0140",
+    "problemId": "cp_028",
+    "label": "Case 2",
+    "input": [
+      [],
+      [
+        1
+      ]
+    ],
+    "inputDisplay": "[], [1]",
+    "expected": [
+      1
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0141",
+    "problemId": "cp_028",
+    "label": "Case 3",
+    "input": [
+      [
+        1,
+        2
+      ],
+      []
+    ],
+    "inputDisplay": "[1,2], []",
+    "expected": [
+      1,
+      2
+    ],
+    "hidden": false
+  },
+  {
+    "id": "tc_0142",
+    "problemId": "cp_028",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "inputDisplay": "[1,1], [1,1]",
+    "expected": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0143",
+    "problemId": "cp_028",
+    "label": "Case 5",
+    "input": [
+      [
+        -5,
+        0,
+        9
+      ],
+      [
+        -6,
+        2,
+        10
+      ]
+    ],
+    "inputDisplay": "[-5,0,9], [-6,2,10]",
+    "expected": [
+      -6,
+      -5,
+      0,
+      2,
+      9,
+      10
+    ],
+    "hidden": true
+  },
+  {
+    "id": "tc_0144",
+    "problemId": "cp_029",
+    "label": "Case 1",
+    "input": [
+      [
+        2,
+        2,
+        1
+      ]
+    ],
+    "inputDisplay": "[2,2,1]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0145",
+    "problemId": "cp_029",
+    "label": "Case 2",
+    "input": [
+      [
+        4,
+        1,
+        2,
+        1,
+        2
+      ]
+    ],
+    "inputDisplay": "[4,1,2,1,2]",
+    "expected": 4,
+    "hidden": false
+  },
+  {
+    "id": "tc_0146",
+    "problemId": "cp_029",
+    "label": "Case 3",
+    "input": [
+      [
+        1
+      ]
+    ],
+    "inputDisplay": "[1]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0147",
+    "problemId": "cp_029",
+    "label": "Case 4",
+    "input": [
+      [
+        7,
+        3,
+        7
+      ]
+    ],
+    "inputDisplay": "[7,3,7]",
+    "expected": 3,
+    "hidden": true
+  },
+  {
+    "id": "tc_0148",
+    "problemId": "cp_029",
+    "label": "Case 5",
+    "input": [
+      [
+        -1,
+        5,
+        5
+      ]
+    ],
+    "inputDisplay": "[-1,5,5]",
+    "expected": -1,
+    "hidden": true
+  },
+  {
+    "id": "tc_0149",
+    "problemId": "cp_030",
+    "label": "Case 1",
+    "input": [
+      1
+    ],
+    "inputDisplay": "1",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0150",
+    "problemId": "cp_030",
+    "label": "Case 2",
+    "input": [
+      16
+    ],
+    "inputDisplay": "16",
+    "expected": true,
+    "hidden": false
+  },
+  {
+    "id": "tc_0151",
+    "problemId": "cp_030",
+    "label": "Case 3",
+    "input": [
+      3
+    ],
+    "inputDisplay": "3",
+    "expected": false,
+    "hidden": false
+  },
+  {
+    "id": "tc_0152",
+    "problemId": "cp_030",
+    "label": "Case 4",
+    "input": [
+      0
+    ],
+    "inputDisplay": "0",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0153",
+    "problemId": "cp_030",
+    "label": "Case 5",
+    "input": [
+      -8
+    ],
+    "inputDisplay": "-8",
+    "expected": false,
+    "hidden": true
+  },
+  {
+    "id": "tc_0154",
+    "problemId": "cp_030",
+    "label": "Case 6",
+    "input": [
+      1024
+    ],
+    "inputDisplay": "1024",
+    "expected": true,
+    "hidden": true
+  },
+  {
+    "id": "tc_0155",
+    "problemId": "cp_031",
+    "label": "Case 1",
+    "input": [
+      0
+    ],
+    "inputDisplay": "0",
+    "expected": 0,
+    "hidden": false
+  },
+  {
+    "id": "tc_0156",
+    "problemId": "cp_031",
+    "label": "Case 2",
+    "input": [
+      1
+    ],
+    "inputDisplay": "1",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0157",
+    "problemId": "cp_031",
+    "label": "Case 3",
+    "input": [
+      2
+    ],
+    "inputDisplay": "2",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0158",
+    "problemId": "cp_031",
+    "label": "Case 4",
+    "input": [
+      6
+    ],
+    "inputDisplay": "6",
+    "expected": 8,
+    "hidden": true
+  },
+  {
+    "id": "tc_0159",
+    "problemId": "cp_031",
+    "label": "Case 5",
+    "input": [
+      10
+    ],
+    "inputDisplay": "10",
+    "expected": 55,
+    "hidden": true
+  },
+  {
+    "id": "tc_0160",
+    "problemId": "cp_031",
+    "label": "Case 6",
+    "input": [
+      30
+    ],
+    "inputDisplay": "30",
+    "expected": 832040,
+    "hidden": true
+  },
+  {
+    "id": "tc_0161",
+    "problemId": "cp_032",
+    "label": "Case 1",
+    "input": [
+      [
+        1,
+        8,
+        6,
+        2,
+        5,
+        4,
+        8,
+        3,
+        7
+      ]
+    ],
+    "inputDisplay": "[1,8,6,2,5,4,8,3,7]",
+    "expected": 49,
+    "hidden": false
+  },
+  {
+    "id": "tc_0162",
+    "problemId": "cp_032",
+    "label": "Case 2",
+    "input": [
+      [
+        1,
+        1
+      ]
+    ],
+    "inputDisplay": "[1,1]",
+    "expected": 1,
+    "hidden": false
+  },
+  {
+    "id": "tc_0163",
+    "problemId": "cp_032",
+    "label": "Case 3",
+    "input": [
+      [
+        4,
+        3,
+        2,
+        1,
+        4
+      ]
+    ],
+    "inputDisplay": "[4,3,2,1,4]",
+    "expected": 16,
+    "hidden": false
+  },
+  {
+    "id": "tc_0164",
+    "problemId": "cp_032",
+    "label": "Case 4",
+    "input": [
+      [
+        1,
+        2,
+        1
+      ]
+    ],
+    "inputDisplay": "[1,2,1]",
+    "expected": 2,
+    "hidden": true
+  }
+]

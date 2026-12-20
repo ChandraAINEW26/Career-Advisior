@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "is_001",
+    "userId": "u_001",
+    "type": "general",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_004",
+        "text": "Why are you interested in this role?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_023",
+        "text": "Do you have any questions for us?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_010",
+        "text": "Why should we hire you?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_025",
+        "text": "How do you stay updated with industry trends?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_018",
+        "text": "How do you learn new technologies quickly?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_017",
+        "text": "Are you willing to relocate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_002",
+        "text": "What are your key strengths?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_005",
+        "text": "Where do you see yourself in three years?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_020",
+        "text": "How do you work under pressure?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_012",
+        "text": "Tell me about a failure and what you learned.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_006",
+        "text": "Describe a challenge you faced and how you handled it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_021",
+        "text": "What is your proudest achievement?",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_004",
+        "transcript": "The role matches my skills in building web applications and lets me work on real products at scale. I also have some experience related to this from my projects.",
+        "durationSec": 84,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_023",
+        "transcript": "Yes — what does success look like in the first 90 days, how does the team approach mentoring new joiners, and what are the biggest challenges the team is solving this year?. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_010",
+        "transcript": "I combine solid fundamentals, hands-on project and internship experience, and a strong drive to learn. I also have some experience related to this from my projects.",
+        "durationSec": 56,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_025",
+        "transcript": "I follow engineering blogs and newsletters, take online courses, participate in developer communities and build small side projects to try new ideas.. I also have some experience related to this from my projects.",
+        "durationSec": 114,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_018",
+        "transcript": "I start with official documentation, build a small project to apply it and ask for feedback. I also have some experience related to this from my projects.",
+        "durationSec": 62,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_017",
+        "transcript": "Yes, I am open to relocation. I also have some experience related to this from my projects.",
+        "durationSec": 80,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_002",
+        "transcript": "My strongest trait is structured problem solving: I break a problem into small parts and test each. I also have some experience related to this from my projects.",
+        "durationSec": 111,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_005",
+        "transcript": "In three years I see myself as a confident engineer owning features end-to-end, mentoring newer joiners and having deepened my expertise in system design and cloud technologies.. I also have some experience related to this from my projects.",
+        "durationSec": 104,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_020",
+        "transcript": "I stay calm, focus on what is in my control, break the problem down and ask for help early. I also have some experience related to this from my projects.",
+        "durationSec": 81,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_012",
+        "transcript": "I once missed a project milestone because I underestimated integration work. I also have some experience related to this from my projects.",
+        "durationSec": 128,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_006",
+        "transcript": "In my final-year project our face-recognition accuracy was only 70%. I also have some experience related to this from my projects.",
+        "durationSec": 68,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_021",
+        "transcript": "Building CampusConnect from scratch and seeing 1,200 students use it. I also have some experience related to this from my projects.",
+        "durationSec": 59,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1481,
+    "startedAt": "2026-12-19T11:00:00.000Z",
+    "completedAt": "2026-12-19T11:24:00.000Z",
+    "reportId": "ir_001",
+    "source": "mock"
+  },
+  {
+    "id": "is_002",
+    "userId": "u_001",
+    "type": "technical",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_049",
+        "text": "What is the difference between HTTP and HTTPS?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_057",
+        "text": "Explain the JavaScript event loop.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_044",
+        "text": "Explain different types of SQL joins.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_042",
+        "text": "What is normalisation and why is it used?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_068",
+        "text": "What is Docker and how is it different from a virtual machine?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_032",
+        "text": "When would you use recursion instead of iteration?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_065",
+        "text": "Explain the CAP theorem.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_037",
+        "text": "What is a deadlock and how can it be prevented?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_053",
+        "text": "Explain method overloading vs overriding.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_039",
+        "text": "What is the difference between a mutex and a semaphore?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_049",
+        "transcript": "HTTPS is HTTP over TLS: it encrypts traffic, authenticates the server via certificates and protects integrity, using port 443.. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_057",
+        "transcript": "JavaScript is single threaded; the event loop moves callbacks from the task and microtask queues onto the call stack when it is empty, enabling async behaviour.. I also have some experience related to this from my projects.",
+        "durationSec": 110,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_044",
+        "transcript": "INNER returns matching rows; LEFT returns all left rows plus matches; RIGHT the reverse; FULL returns all rows from both; CROSS gives the Cartesian product.. I also have some experience related to this from my projects.",
+        "durationSec": 60,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_042",
+        "transcript": "Normalisation organises tables to reduce redundancy and update anomalies through normal forms (1NF, 2NF, 3NF, BCNF), at the cost of more joins.. I also have some experience related to this from my projects.",
+        "durationSec": 49,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_068",
+        "transcript": "Docker packages apps into containers sharing the host kernel — lighter and faster to start than VMs, which include a full guest OS.. I also have some experience related to this from my projects.",
+        "durationSec": 140,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_032",
+        "transcript": "Recursion fits naturally for trees, graphs and divide-and-conquer problems. I also have some experience related to this from my projects.",
+        "durationSec": 94,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_065",
+        "transcript": "In a distributed system facing network partitions you must choose between consistency and availability; you cannot guarantee all three of CAP simultaneously.. I also have some experience related to this from my projects.",
+        "durationSec": 91,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 47,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_037",
+        "transcript": "Deadlock occurs when processes wait on each other forever. I also have some experience related to this from my projects.",
+        "durationSec": 72,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_053",
+        "transcript": "Overloading: same name, different parameters resolved at compile time. I also have some experience related to this from my projects.",
+        "durationSec": 116,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_039",
+        "transcript": "A mutex is a lock owned by the thread that acquired it; a semaphore is a counter that controls access to multiple resources and can be signalled by any thread.. I also have some experience related to this from my projects.",
+        "durationSec": 78,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 125,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 2215,
+    "startedAt": "2026-12-15T11:00:00.000Z",
+    "completedAt": "2026-12-15T11:36:00.000Z",
+    "reportId": "ir_002",
+    "source": "mock"
+  },
+  {
+    "id": "is_003",
+    "userId": "u_001",
+    "type": "general",
+    "role": "Product Designer (UX)",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_012",
+        "text": "Tell me about a failure and what you learned.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_001",
+        "text": "Tell me about yourself.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_025",
+        "text": "How do you stay updated with industry trends?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_002",
+        "text": "What are your key strengths?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_009",
+        "text": "How do you handle disagreement with a teammate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_003",
+        "text": "What is your biggest weakness?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_021",
+        "text": "What is your proudest achievement?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_014",
+        "text": "How do you respond to criticism?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_024",
+        "text": "Describe your ideal work environment.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_007",
+        "text": "How do you handle tight deadlines?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_004",
+        "text": "Why are you interested in this role?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_020",
+        "text": "How do you work under pressure?",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_012",
+        "transcript": "I once missed a project milestone because I underestimated integration work. I also have some experience related to this from my projects.",
+        "durationSec": 88,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_001",
+        "transcript": "I'm a final-year B.Tech CSE student who enjoys turning ideas into working software. I also have some experience related to this from my projects.",
+        "durationSec": 75,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_025",
+        "transcript": "I follow engineering blogs and newsletters, take online courses, participate in developer communities and build small side projects to try new ideas.. I also have some experience related to this from my projects.",
+        "durationSec": 45,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_002",
+        "transcript": "My strongest trait is structured problem solving: I break a problem into small parts and test each. I also have some experience related to this from my projects.",
+        "durationSec": 136,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_009",
+        "transcript": "I listen first to understand their reasoning, then share mine with data or examples. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_003",
+        "transcript": "I used to over-polish before sharing work, which slowed feedback. I also have some experience related to this from my projects.",
+        "durationSec": 68,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_021",
+        "transcript": "Building CampusConnect from scratch and seeing 1,200 students use it. I also have some experience related to this from my projects.",
+        "durationSec": 140,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_014",
+        "transcript": "I treat feedback as a free lesson. I also have some experience related to this from my projects.",
+        "durationSec": 104,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_024",
+        "transcript": "A collaborative, supportive team that values learning, gives regular feedback and gives engineers ownership of meaningful problems.. I also have some experience related to this from my projects.",
+        "durationSec": 90,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_007",
+        "transcript": "I prioritise by impact, break the work into milestones, communicate early if scope needs trimming and avoid multitasking. I also have some experience related to this from my projects.",
+        "durationSec": 97,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_004",
+        "transcript": "The role matches my skills in building web applications and lets me work on real products at scale. I also have some experience related to this from my projects.",
+        "durationSec": 89,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_020",
+        "transcript": "I stay calm, focus on what is in my control, break the problem down and ask for help early. I also have some experience related to this from my projects.",
+        "durationSec": 118,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1367,
+    "startedAt": "2026-12-12T11:00:00.000Z",
+    "completedAt": "2026-12-12T11:22:00.000Z",
+    "reportId": "ir_003",
+    "source": "mock"
+  },
+  {
+    "id": "is_004",
+    "userId": "u_001",
+    "type": "role",
+    "role": "UX Designer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 131,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 127,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 115,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 107,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 104,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 78,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 131,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 63,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 57,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 57,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 136,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1804,
+    "startedAt": "2026-12-08T11:00:00.000Z",
+    "completedAt": "2026-12-08T11:30:00.000Z",
+    "reportId": "ir_004",
+    "source": "mock"
+  },
+  {
+    "id": "is_005",
+    "userId": "u_001",
+    "type": "general",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_020",
+        "text": "How do you work under pressure?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_001",
+        "text": "Tell me about yourself.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_018",
+        "text": "How do you learn new technologies quickly?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_011",
+        "text": "What motivates you at work?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_024",
+        "text": "Describe your ideal work environment.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_003",
+        "text": "What is your biggest weakness?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_009",
+        "text": "How do you handle disagreement with a teammate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_023",
+        "text": "Do you have any questions for us?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_015",
+        "text": "Why do you want to work for our company?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_005",
+        "text": "Where do you see yourself in three years?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_017",
+        "text": "Are you willing to relocate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_013",
+        "text": "Describe a time you showed leadership.",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_020",
+        "transcript": "I stay calm, focus on what is in my control, break the problem down and ask for help early. I also have some experience related to this from my projects.",
+        "durationSec": 70,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_001",
+        "transcript": "I'm a final-year B.Tech CSE student who enjoys turning ideas into working software. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_018",
+        "transcript": "I start with official documentation, build a small project to apply it and ask for feedback. I also have some experience related to this from my projects.",
+        "durationSec": 125,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_011",
+        "transcript": "I am motivated by building things people actually use, solving challenging problems and continuously learning. I also have some experience related to this from my projects.",
+        "durationSec": 62,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_024",
+        "transcript": "A collaborative, supportive team that values learning, gives regular feedback and gives engineers ownership of meaningful problems.. I also have some experience related to this from my projects.",
+        "durationSec": 97,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_003",
+        "transcript": "I used to over-polish before sharing work, which slowed feedback. I also have some experience related to this from my projects.",
+        "durationSec": 129,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_009",
+        "transcript": "I listen first to understand their reasoning, then share mine with data or examples. I also have some experience related to this from my projects.",
+        "durationSec": 135,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_023",
+        "transcript": "Yes — what does success look like in the first 90 days, how does the team approach mentoring new joiners, and what are the biggest challenges the team is solving this year?. I also have some experience related to this from my projects.",
+        "durationSec": 92,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_015",
+        "transcript": "I admire your products and engineering culture, especially your focus on quality and learning. I also have some experience related to this from my projects.",
+        "durationSec": 91,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_005",
+        "transcript": "In three years I see myself as a confident engineer owning features end-to-end, mentoring newer joiners and having deepened my expertise in system design and cloud technologies.. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_017",
+        "transcript": "Yes, I am open to relocation. I also have some experience related to this from my projects.",
+        "durationSec": 84,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_013",
+        "transcript": "I led our hackathon team by dividing the work by strengths, setting checkpoints and unblocking teammates. I also have some experience related to this from my projects.",
+        "durationSec": 117,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1238,
+    "startedAt": "2026-12-06T11:00:00.000Z",
+    "completedAt": "2026-12-06T11:20:00.000Z",
+    "reportId": "ir_005",
+    "source": "mock"
+  },
+  {
+    "id": "is_006",
+    "userId": "u_001",
+    "type": "technical",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_037",
+        "text": "What is a deadlock and how can it be prevented?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_048",
+        "text": "What happens when you type a URL into a browser?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_035",
+        "text": "What is a heap and where is it used?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_054",
+        "text": "What are the SOLID principles?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_069",
+        "text": "What is the difference between processes synchronous and asynchronous programming?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_066",
+        "text": "Merge vs rebase in Git — what is the difference?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_064",
+        "text": "What is load balancing?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_062",
+        "text": "How would you design a URL shortener?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_059",
+        "text": "What is the difference between state and props?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_065",
+        "text": "Explain the CAP theorem.",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_037",
+        "transcript": "Deadlock occurs when processes wait on each other forever. I also have some experience related to this from my projects.",
+        "durationSec": 140,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_048",
+        "transcript": "The browser resolves DNS, opens a TCP connection (and TLS handshake for HTTPS), sends an HTTP request, receives the response, then parses HTML/CSS/JS and renders the page.. I also have some experience related to this from my projects.",
+        "durationSec": 59,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_035",
+        "transcript": "A heap is a complete binary tree satisfying the heap property. I also have some experience related to this from my projects.",
+        "durationSec": 109,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_054",
+        "transcript": "SRP, Open/Closed, Liskov Substitution, Interface Segregation and Dependency Inversion — guidelines that make object-oriented code maintainable and testable.. I also have some experience related to this from my projects.",
+        "durationSec": 68,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_069",
+        "transcript": "Synchronous code blocks until each task finishes; asynchronous code starts a task and continues, handling the result later via callbacks, promises or async/await.. I also have some experience related to this from my projects.",
+        "durationSec": 95,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_066",
+        "transcript": "Merge joins branches with a merge commit preserving history; rebase replays commits onto another base for a linear history but rewrites commits, so avoid on shared branches.. I also have some experience related to this from my projects.",
+        "durationSec": 45,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_064",
+        "transcript": "A load balancer distributes requests across servers using strategies like round robin or least connections, improving availability and scalability with health checks.. I also have some experience related to this from my projects.",
+        "durationSec": 115,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_062",
+        "transcript": "Generate a unique short key (base62 of an ID/counter), store key→URL in a database, serve redirects via cache for hot keys, handle collisions and scale with sharding and CDNs.. I also have some experience related to this from my projects.",
+        "durationSec": 71,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 95,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_059",
+        "transcript": "Props are read-only inputs passed from a parent; state is internal, mutable data owned by a component whose change triggers a re-render.. I also have some experience related to this from my projects.",
+        "durationSec": 136,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 114,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_065",
+        "transcript": "In a distributed system facing network partitions you must choose between consistency and availability; you cannot guarantee all three of CAP simultaneously.. I also have some experience related to this from my projects.",
+        "durationSec": 94,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1927,
+    "startedAt": "2026-12-03T11:00:00.000Z",
+    "completedAt": "2026-12-03T11:32:00.000Z",
+    "reportId": "ir_006",
+    "source": "mock"
+  },
+  {
+    "id": "is_007",
+    "userId": "u_001",
+    "type": "general",
+    "role": "Product Designer (UX)",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_013",
+        "text": "Describe a time you showed leadership.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_022",
+        "text": "Describe a conflict with a team member and how you resolved it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_017",
+        "text": "Are you willing to relocate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_014",
+        "text": "How do you respond to criticism?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_004",
+        "text": "Why are you interested in this role?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_021",
+        "text": "What is your proudest achievement?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_023",
+        "text": "Do you have any questions for us?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_012",
+        "text": "Tell me about a failure and what you learned.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_009",
+        "text": "How do you handle disagreement with a teammate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_008",
+        "text": "Tell me about a time you worked in a team.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_003",
+        "text": "What is your biggest weakness?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_016",
+        "text": "What are your salary expectations?",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_013",
+        "transcript": "I led our hackathon team by dividing the work by strengths, setting checkpoints and unblocking teammates. I also have some experience related to this from my projects.",
+        "durationSec": 128,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_022",
+        "transcript": "A teammate and I disagreed on the database schema. I also have some experience related to this from my projects.",
+        "durationSec": 74,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_017",
+        "transcript": "Yes, I am open to relocation. I also have some experience related to this from my projects.",
+        "durationSec": 140,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_014",
+        "transcript": "I treat feedback as a free lesson. I also have some experience related to this from my projects.",
+        "durationSec": 123,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_004",
+        "transcript": "The role matches my skills in building web applications and lets me work on real products at scale. I also have some experience related to this from my projects.",
+        "durationSec": 100,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_021",
+        "transcript": "Building CampusConnect from scratch and seeing 1,200 students use it. I also have some experience related to this from my projects.",
+        "durationSec": 96,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_023",
+        "transcript": "Yes — what does success look like in the first 90 days, how does the team approach mentoring new joiners, and what are the biggest challenges the team is solving this year?. I also have some experience related to this from my projects.",
+        "durationSec": 96,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_012",
+        "transcript": "I once missed a project milestone because I underestimated integration work. I also have some experience related to this from my projects.",
+        "durationSec": 66,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_009",
+        "transcript": "I listen first to understand their reasoning, then share mine with data or examples. I also have some experience related to this from my projects.",
+        "durationSec": 83,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_008",
+        "transcript": "In a four-member project team I owned the backend. I also have some experience related to this from my projects.",
+        "durationSec": 89,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_003",
+        "transcript": "I used to over-polish before sharing work, which slowed feedback. I also have some experience related to this from my projects.",
+        "durationSec": 81,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_016",
+        "transcript": "Based on my research of market rates for freshers with my skills, I expect a range aligned with the role, but I am flexible and more interested in learning and growth opportunities.. I also have some experience related to this from my projects.",
+        "durationSec": 119,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1501,
+    "startedAt": "2026-12-01T11:00:00.000Z",
+    "completedAt": "2026-12-01T11:25:00.000Z",
+    "reportId": "ir_007",
+    "source": "mock"
+  },
+  {
+    "id": "is_008",
+    "userId": "u_001",
+    "type": "role",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 108,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 85,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 56,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 70,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 47,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 56,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 64,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 84,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 115,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 117,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 102,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 90,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1722,
+    "startedAt": "2026-11-27T11:00:00.000Z",
+    "completedAt": "2026-11-27T11:28:00.000Z",
+    "reportId": "ir_008",
+    "source": "mock"
+  },
+  {
+    "id": "is_009",
+    "userId": "u_002",
+    "type": "role",
+    "role": "Product Designer (UX)",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 87,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 132,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 111,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 134,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 76,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 117,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 140,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 116,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 60,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 104,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 50,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1919,
+    "startedAt": "2026-12-06T11:00:00.000Z",
+    "completedAt": "2026-12-06T11:31:00.000Z",
+    "reportId": "ir_009",
+    "source": "mock"
+  },
+  {
+    "id": "is_010",
+    "userId": "u_003",
+    "type": "technical",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_040",
+        "text": "Describe common CPU scheduling algorithms.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_066",
+        "text": "Merge vs rebase in Git — what is the difference?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_071",
+        "text": "What is the time complexity of searching in a sorted array?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_045",
+        "text": "SQL vs NoSQL: how do you choose?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_036",
+        "text": "What is the difference between a process and a thread?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_065",
+        "text": "Explain the CAP theorem.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_044",
+        "text": "Explain different types of SQL joins.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_033",
+        "text": "What is dynamic programming?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_046",
+        "text": "What are transaction isolation levels?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_064",
+        "text": "What is load balancing?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_047",
+        "text": "What is the difference between TCP and UDP?",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_040",
+        "transcript": "FCFS is simple but causes convoy effects; SJF minimises average wait; round robin gives fair time slices; priority scheduling risks starvation, mitigated by ageing.. I also have some experience related to this from my projects.",
+        "durationSec": 77,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_066",
+        "transcript": "Merge joins branches with a merge commit preserving history; rebase replays commits onto another base for a linear history but rewrites commits, so avoid on shared branches.. I also have some experience related to this from my projects.",
+        "durationSec": 80,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_071",
+        "transcript": "Binary search takes O(log n) by repeatedly halving the search range using the middle element of the sorted array.. I also have some experience related to this from my projects.",
+        "durationSec": 80,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_045",
+        "transcript": "SQL suits structured data and strong consistency with joins; NoSQL offers flexible schemas and horizontal scaling. I also have some experience related to this from my projects.",
+        "durationSec": 94,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_036",
+        "transcript": "A process has its own address space; threads share a process's memory and are lighter to create and switch, but need synchronisation to avoid races.. I also have some experience related to this from my projects.",
+        "durationSec": 52,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_065",
+        "transcript": "In a distributed system facing network partitions you must choose between consistency and availability; you cannot guarantee all three of CAP simultaneously.. I also have some experience related to this from my projects.",
+        "durationSec": 60,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_044",
+        "transcript": "INNER returns matching rows; LEFT returns all left rows plus matches; RIGHT the reverse; FULL returns all rows from both; CROSS gives the Cartesian product.. I also have some experience related to this from my projects.",
+        "durationSec": 92,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_033",
+        "transcript": "Dynamic programming solves problems with overlapping subproblems and optimal substructure by storing sub-results using memoisation or tabulation, e.g. I also have some experience related to this from my projects.",
+        "durationSec": 114,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_046",
+        "transcript": "They trade consistency vs concurrency: read uncommitted allows dirty reads; read committed prevents them; repeatable read prevents non-repeatable reads; serializable prevents phantoms.. I also have some experience related to this from my projects.",
+        "durationSec": 128,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_064",
+        "transcript": "A load balancer distributes requests across servers using strategies like round robin or least connections, improving availability and scalability with health checks.. I also have some experience related to this from my projects.",
+        "durationSec": 119,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 58,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_047",
+        "transcript": "TCP is connection-oriented, reliable and ordered with congestion control; UDP is connectionless and faster with no guarantees, used for streaming and gaming.. I also have some experience related to this from my projects.",
+        "durationSec": 47,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1540,
+    "startedAt": "2026-11-28T11:00:00.000Z",
+    "completedAt": "2026-11-28T11:25:00.000Z",
+    "reportId": "ir_010",
+    "source": "mock"
+  },
+  {
+    "id": "is_011",
+    "userId": "u_004",
+    "type": "role",
+    "role": "UI/UX Designer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 113,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 56,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 59,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 62,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 59,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 66,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 131,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 89,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 119,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 97,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 92,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 77,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 2075,
+    "startedAt": "2026-12-17T11:00:00.000Z",
+    "completedAt": "2026-12-17T11:34:00.000Z",
+    "reportId": "ir_011",
+    "source": "mock"
+  },
+  {
+    "id": "is_012",
+    "userId": "u_005",
+    "type": "role",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 61,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 105,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 98,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 86,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 111,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 128,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 102,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 129,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 55,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 86,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 114,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 2022,
+    "startedAt": "2026-12-06T11:00:00.000Z",
+    "completedAt": "2026-12-06T11:33:00.000Z",
+    "reportId": "ir_012",
+    "source": "mock"
+  },
+  {
+    "id": "is_013",
+    "userId": "u_006",
+    "type": "role",
+    "role": "Data Analyst",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 128,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 133,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 55,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 76,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 79,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 88,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 80,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 82,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 119,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 83,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1230,
+    "startedAt": "2026-11-20T11:00:00.000Z",
+    "completedAt": "2026-11-20T11:20:00.000Z",
+    "reportId": "ir_013",
+    "source": "mock"
+  },
+  {
+    "id": "is_014",
+    "userId": "u_007",
+    "type": "role",
+    "role": "Backend Developer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 74,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 89,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 66,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 88,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 98,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 100,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 54,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 115,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 103,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 124,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1265,
+    "startedAt": "2026-12-06T11:00:00.000Z",
+    "completedAt": "2026-12-06T11:21:00.000Z",
+    "reportId": "ir_014",
+    "source": "mock"
+  },
+  {
+    "id": "is_015",
+    "userId": "u_008",
+    "type": "general",
+    "role": "Data Scientist",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_022",
+        "text": "Describe a conflict with a team member and how you resolved it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_025",
+        "text": "How do you stay updated with industry trends?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_006",
+        "text": "Describe a challenge you faced and how you handled it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_007",
+        "text": "How do you handle tight deadlines?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_020",
+        "text": "How do you work under pressure?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_023",
+        "text": "Do you have any questions for us?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_024",
+        "text": "Describe your ideal work environment.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_004",
+        "text": "Why are you interested in this role?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_010",
+        "text": "Why should we hire you?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_002",
+        "text": "What are your key strengths?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_012",
+        "text": "Tell me about a failure and what you learned.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_005",
+        "text": "Where do you see yourself in three years?",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_022",
+        "transcript": "A teammate and I disagreed on the database schema. I also have some experience related to this from my projects.",
+        "durationSec": 54,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_025",
+        "transcript": "I follow engineering blogs and newsletters, take online courses, participate in developer communities and build small side projects to try new ideas.. I also have some experience related to this from my projects.",
+        "durationSec": 57,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_006",
+        "transcript": "In my final-year project our face-recognition accuracy was only 70%. I also have some experience related to this from my projects.",
+        "durationSec": 102,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_007",
+        "transcript": "I prioritise by impact, break the work into milestones, communicate early if scope needs trimming and avoid multitasking. I also have some experience related to this from my projects.",
+        "durationSec": 132,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_020",
+        "transcript": "I stay calm, focus on what is in my control, break the problem down and ask for help early. I also have some experience related to this from my projects.",
+        "durationSec": 95,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_023",
+        "transcript": "Yes — what does success look like in the first 90 days, how does the team approach mentoring new joiners, and what are the biggest challenges the team is solving this year?. I also have some experience related to this from my projects.",
+        "durationSec": 97,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_024",
+        "transcript": "A collaborative, supportive team that values learning, gives regular feedback and gives engineers ownership of meaningful problems.. I also have some experience related to this from my projects.",
+        "durationSec": 52,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_004",
+        "transcript": "The role matches my skills in building web applications and lets me work on real products at scale. I also have some experience related to this from my projects.",
+        "durationSec": 112,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_010",
+        "transcript": "I combine solid fundamentals, hands-on project and internship experience, and a strong drive to learn. I also have some experience related to this from my projects.",
+        "durationSec": 114,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_002",
+        "transcript": "My strongest trait is structured problem solving: I break a problem into small parts and test each. I also have some experience related to this from my projects.",
+        "durationSec": 55,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_012",
+        "transcript": "I once missed a project milestone because I underestimated integration work. I also have some experience related to this from my projects.",
+        "durationSec": 53,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_005",
+        "transcript": "In three years I see myself as a confident engineer owning features end-to-end, mentoring newer joiners and having deepened my expertise in system design and cloud technologies.. I also have some experience related to this from my projects.",
+        "durationSec": 98,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1577,
+    "startedAt": "2026-12-03T11:00:00.000Z",
+    "completedAt": "2026-12-03T11:26:00.000Z",
+    "reportId": "ir_015",
+    "source": "mock"
+  },
+  {
+    "id": "is_016",
+    "userId": "u_002",
+    "type": "role",
+    "role": "Product Designer (UX)",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 82,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 45,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 67,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 93,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 50,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 137,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 93,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 63,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 54,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 68,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1159,
+    "startedAt": "2026-12-04T11:00:00.000Z",
+    "completedAt": "2026-12-04T11:19:00.000Z",
+    "reportId": "ir_016",
+    "source": "mock"
+  },
+  {
+    "id": "is_017",
+    "userId": "u_003",
+    "type": "technical",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_038",
+        "text": "Explain virtual memory and paging.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_040",
+        "text": "Describe common CPU scheduling algorithms.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_050",
+        "text": "What is REST and what makes an API RESTful?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_061",
+        "text": "How does authentication with JWT work?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_055",
+        "text": "What is the difference between composition and inheritance?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_051",
+        "text": "Explain the four pillars of OOP.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_072",
+        "text": "Explain garbage collection.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_034",
+        "text": "Explain BFS and DFS and when to use each.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_032",
+        "text": "When would you use recursion instead of iteration?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_069",
+        "text": "What is the difference between processes synchronous and asynchronous programming?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_060",
+        "text": "What is CORS and why does it exist?",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 72,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_038",
+        "transcript": "Virtual memory lets processes use more memory than physically available by mapping virtual pages to frames via page tables; page faults load pages from disk on demand.. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_040",
+        "transcript": "FCFS is simple but causes convoy effects; SJF minimises average wait; round robin gives fair time slices; priority scheduling risks starvation, mitigated by ageing.. I also have some experience related to this from my projects.",
+        "durationSec": 94,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_050",
+        "transcript": "REST models resources with URLs and uses HTTP verbs (GET/POST/PUT/DELETE), statelessness, a uniform interface and standard status codes, typically exchanging JSON.. I also have some experience related to this from my projects.",
+        "durationSec": 70,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_061",
+        "transcript": "After login the server issues a signed token containing claims; the client sends it with each request and the server verifies the signature and expiry without server-side session storage.. I also have some experience related to this from my projects.",
+        "durationSec": 68,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_055",
+        "transcript": "Inheritance models \"is-a\" and couples classes tightly; composition models \"has-a\" and is more flexible. I also have some experience related to this from my projects.",
+        "durationSec": 98,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_051",
+        "transcript": "Encapsulation bundles data and methods; abstraction hides complexity; inheritance reuses behaviour; polymorphism lets one interface have many implementations.. I also have some experience related to this from my projects.",
+        "durationSec": 51,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_072",
+        "transcript": "Garbage collection automatically reclaims memory of objects that are no longer reachable, e.g. I also have some experience related to this from my projects.",
+        "durationSec": 117,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_034",
+        "transcript": "BFS uses a queue and explores level by level, ideal for shortest paths in unweighted graphs; DFS uses a stack/recursion, going deep first, useful for cycle detection and topological sort.. I also have some experience related to this from my projects.",
+        "durationSec": 79,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_032",
+        "transcript": "Recursion fits naturally for trees, graphs and divide-and-conquer problems. I also have some experience related to this from my projects.",
+        "durationSec": 110,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_069",
+        "transcript": "Synchronous code blocks until each task finishes; asynchronous code starts a task and continues, handling the result later via callbacks, promises or async/await.. I also have some experience related to this from my projects.",
+        "durationSec": 136,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_060",
+        "transcript": "CORS is a browser mechanism that restricts cross-origin requests unless the server allows them through headers such as Access-Control-Allow-Origin.. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1689,
+    "startedAt": "2026-11-14T11:00:00.000Z",
+    "completedAt": "2026-11-14T11:28:00.000Z",
+    "reportId": "ir_017",
+    "source": "mock"
+  },
+  {
+    "id": "is_018",
+    "userId": "u_004",
+    "type": "general",
+    "role": "UI/UX Designer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_011",
+        "text": "What motivates you at work?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_018",
+        "text": "How do you learn new technologies quickly?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_012",
+        "text": "Tell me about a failure and what you learned.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_001",
+        "text": "Tell me about yourself.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_022",
+        "text": "Describe a conflict with a team member and how you resolved it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_002",
+        "text": "What are your key strengths?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_006",
+        "text": "Describe a challenge you faced and how you handled it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_025",
+        "text": "How do you stay updated with industry trends?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_013",
+        "text": "Describe a time you showed leadership.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_017",
+        "text": "Are you willing to relocate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_003",
+        "text": "What is your biggest weakness?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_020",
+        "text": "How do you work under pressure?",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_011",
+        "transcript": "I am motivated by building things people actually use, solving challenging problems and continuously learning. I also have some experience related to this from my projects.",
+        "durationSec": 79,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_018",
+        "transcript": "I start with official documentation, build a small project to apply it and ask for feedback. I also have some experience related to this from my projects.",
+        "durationSec": 107,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_012",
+        "transcript": "I once missed a project milestone because I underestimated integration work. I also have some experience related to this from my projects.",
+        "durationSec": 69,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_001",
+        "transcript": "I'm a final-year B.Tech CSE student who enjoys turning ideas into working software. I also have some experience related to this from my projects.",
+        "durationSec": 129,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_022",
+        "transcript": "A teammate and I disagreed on the database schema. I also have some experience related to this from my projects.",
+        "durationSec": 119,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_002",
+        "transcript": "My strongest trait is structured problem solving: I break a problem into small parts and test each. I also have some experience related to this from my projects.",
+        "durationSec": 102,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_006",
+        "transcript": "In my final-year project our face-recognition accuracy was only 70%. I also have some experience related to this from my projects.",
+        "durationSec": 135,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_025",
+        "transcript": "I follow engineering blogs and newsletters, take online courses, participate in developer communities and build small side projects to try new ideas.. I also have some experience related to this from my projects.",
+        "durationSec": 121,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_013",
+        "transcript": "I led our hackathon team by dividing the work by strengths, setting checkpoints and unblocking teammates. I also have some experience related to this from my projects.",
+        "durationSec": 91,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_017",
+        "transcript": "Yes, I am open to relocation. I also have some experience related to this from my projects.",
+        "durationSec": 91,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_003",
+        "transcript": "I used to over-polish before sharing work, which slowed feedback. I also have some experience related to this from my projects.",
+        "durationSec": 100,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_020",
+        "transcript": "I stay calm, focus on what is in my control, break the problem down and ask for help early. I also have some experience related to this from my projects.",
+        "durationSec": 120,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1394,
+    "startedAt": "2026-12-16T11:00:00.000Z",
+    "completedAt": "2026-12-16T11:23:00.000Z",
+    "reportId": "ir_018",
+    "source": "mock"
+  },
+  {
+    "id": "is_019",
+    "userId": "u_005",
+    "type": "role",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_074",
+        "text": "How do you approach debugging a production issue?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_078",
+        "text": "How do you decide between SQL and NoSQL for a new feature?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_077",
+        "text": "Describe a time you optimised the performance of an application.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_029",
+        "text": "What is a binary search tree and what is its time complexity?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_073",
+        "text": "Walk me through a project where you identified a problem and came up with a solution.",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_076",
+        "text": "How would you design a REST API for a to-do application?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_028",
+        "text": "How does a hash map work internally?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_030",
+        "text": "Explain Big-O notation with examples.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_031",
+        "text": "Compare quicksort and mergesort.",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_026",
+        "text": "What is the difference between an array and a linked list?",
+        "category": "technical"
+      },
+      {
+        "questionId": "iq_075",
+        "text": "How do you ensure code quality in your projects?",
+        "category": "role"
+      },
+      {
+        "questionId": "iq_027",
+        "text": "Explain the difference between a stack and a queue.",
+        "category": "technical"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_074",
+        "transcript": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.. I also have some experience related to this from my projects.",
+        "durationSec": 101,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_078",
+        "transcript": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.. I also have some experience related to this from my projects.",
+        "durationSec": 73,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_077",
+        "transcript": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.. I also have some experience related to this from my projects.",
+        "durationSec": 111,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_029",
+        "transcript": "A BST keeps smaller keys in the left subtree and larger in the right. I also have some experience related to this from my projects.",
+        "durationSec": 107,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_073",
+        "transcript": "In CampusConnect, event registrations were slow at peak. I also have some experience related to this from my projects.",
+        "durationSec": 123,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_076",
+        "transcript": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.. I also have some experience related to this from my projects.",
+        "durationSec": 83,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_028",
+        "transcript": "A hash function maps a key to a bucket index. I also have some experience related to this from my projects.",
+        "durationSec": 48,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_030",
+        "transcript": "Big-O describes how runtime or space grows with input size. I also have some experience related to this from my projects.",
+        "durationSec": 89,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_031",
+        "transcript": "Both are divide and conquer with O(n log n) average. I also have some experience related to this from my projects.",
+        "durationSec": 49,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_026",
+        "transcript": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.. I also have some experience related to this from my projects.",
+        "durationSec": 81,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_075",
+        "transcript": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.. I also have some experience related to this from my projects.",
+        "durationSec": 129,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_027",
+        "transcript": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. I also have some experience related to this from my projects.",
+        "durationSec": 137,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 2241,
+    "startedAt": "2026-11-14T11:00:00.000Z",
+    "completedAt": "2026-11-14T11:37:00.000Z",
+    "reportId": "ir_019",
+    "source": "mock"
+  },
+  {
+    "id": "is_020",
+    "userId": "u_006",
+    "type": "general",
+    "role": "Data Analyst",
+    "experience": "0 – 1 Year Experience",
+    "mode": "voice",
+    "status": "completed",
+    "questions": [
+      {
+        "questionId": "iq_024",
+        "text": "Describe your ideal work environment.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_009",
+        "text": "How do you handle disagreement with a teammate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_016",
+        "text": "What are your salary expectations?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_017",
+        "text": "Are you willing to relocate?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_015",
+        "text": "Why do you want to work for our company?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_006",
+        "text": "Describe a challenge you faced and how you handled it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_011",
+        "text": "What motivates you at work?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_008",
+        "text": "Tell me about a time you worked in a team.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_003",
+        "text": "What is your biggest weakness?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_025",
+        "text": "How do you stay updated with industry trends?",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_022",
+        "text": "Describe a conflict with a team member and how you resolved it.",
+        "category": "hr"
+      },
+      {
+        "questionId": "iq_010",
+        "text": "Why should we hire you?",
+        "category": "hr"
+      }
+    ],
+    "answers": [
+      {
+        "questionId": "iq_024",
+        "transcript": "A collaborative, supportive team that values learning, gives regular feedback and gives engineers ownership of meaningful problems.. I also have some experience related to this from my projects.",
+        "durationSec": 136,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_009",
+        "transcript": "I listen first to understand their reasoning, then share mine with data or examples. I also have some experience related to this from my projects.",
+        "durationSec": 73,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_016",
+        "transcript": "Based on my research of market rates for freshers with my skills, I expect a range aligned with the role, but I am flexible and more interested in learning and growth opportunities.. I also have some experience related to this from my projects.",
+        "durationSec": 51,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_017",
+        "transcript": "Yes, I am open to relocation. I also have some experience related to this from my projects.",
+        "durationSec": 92,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_015",
+        "transcript": "I admire your products and engineering culture, especially your focus on quality and learning. I also have some experience related to this from my projects.",
+        "durationSec": 111,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_006",
+        "transcript": "In my final-year project our face-recognition accuracy was only 70%. I also have some experience related to this from my projects.",
+        "durationSec": 91,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_011",
+        "transcript": "I am motivated by building things people actually use, solving challenging problems and continuously learning. I also have some experience related to this from my projects.",
+        "durationSec": 65,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_008",
+        "transcript": "In a four-member project team I owned the backend. I also have some experience related to this from my projects.",
+        "durationSec": 113,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_003",
+        "transcript": "I used to over-polish before sharing work, which slowed feedback. I also have some experience related to this from my projects.",
+        "durationSec": 135,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_025",
+        "transcript": "I follow engineering blogs and newsletters, take online courses, participate in developer communities and build small side projects to try new ideas.. I also have some experience related to this from my projects.",
+        "durationSec": 109,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_022",
+        "transcript": "A teammate and I disagreed on the database schema. I also have some experience related to this from my projects.",
+        "durationSec": 71,
+        "skipped": false
+      },
+      {
+        "questionId": "iq_010",
+        "transcript": "I combine solid fundamentals, hands-on project and internship experience, and a strong drive to learn. I also have some experience related to this from my projects.",
+        "durationSec": 110,
+        "skipped": false
+      }
+    ],
+    "currentIndex": 12,
+    "elapsedSec": 1105,
+    "startedAt": "2026-12-14T11:00:00.000Z",
+    "completedAt": "2026-12-14T11:18:00.000Z",
+    "reportId": "ir_020",
+    "source": "mock"
+  }
+]

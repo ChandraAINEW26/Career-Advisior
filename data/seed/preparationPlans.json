@@ -1,0 +1,246 @@
+[
+  {
+    "id": "pp_001",
+    "userId": "u_001",
+    "targetRole": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "focusAreas": [
+      "DSA",
+      "Problem Solving",
+      "Core CS"
+    ],
+    "basedOn": {
+      "resumeId": "res_001",
+      "reportIds": [
+        "ir_001",
+        "ir_002",
+        "ir_003"
+      ]
+    },
+    "generatedAt": "2026-12-18T04:30:00.000Z",
+    "source": "mock",
+    "weeks": [
+      {
+        "week": 1,
+        "title": "DSA foundations",
+        "goal": "Revisit arrays, strings and hashing",
+        "topics": [
+          "Arrays",
+          "Strings",
+          "Hash maps"
+        ],
+        "resourceIds": [
+          "lr_001",
+          "lr_002",
+          "lr_004"
+        ]
+      },
+      {
+        "week": 2,
+        "title": "Core CS – OS & DBMS",
+        "goal": "Answer common OS/DBMS questions confidently",
+        "topics": [
+          "Processes & threads",
+          "ACID",
+          "Indexes"
+        ],
+        "resourceIds": [
+          "lr_005",
+          "lr_006"
+        ]
+      },
+      {
+        "week": 3,
+        "title": "Problem solving & OOP",
+        "goal": "Solve 15 medium problems; explain OOP pillars",
+        "topics": [
+          "Recursion",
+          "DP basics",
+          "OOP"
+        ],
+        "resourceIds": [
+          "lr_007",
+          "lr_008",
+          "lr_017"
+        ]
+      },
+      {
+        "week": 4,
+        "title": "System design & mocks",
+        "goal": "Complete 3 mock interviews and 1 code test",
+        "topics": [
+          "System design basics",
+          "Caching",
+          "STAR answers"
+        ],
+        "resourceIds": [
+          "lr_003",
+          "lr_010",
+          "lr_019"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pp_002",
+    "userId": "u_002",
+    "targetRole": "Product Designer (UX)",
+    "experience": "0 – 1 Year",
+    "focusAreas": [
+      "DSA",
+      "Problem Solving",
+      "Core CS"
+    ],
+    "basedOn": {
+      "resumeId": "res_004",
+      "reportIds": [
+        "ir_009",
+        "ir_016"
+      ]
+    },
+    "generatedAt": "2026-12-18T04:30:00.000Z",
+    "source": "mock",
+    "weeks": [
+      {
+        "week": 1,
+        "title": "DSA foundations",
+        "goal": "Revisit arrays, strings and hashing",
+        "topics": [
+          "Arrays",
+          "Strings",
+          "Hash maps"
+        ],
+        "resourceIds": [
+          "lr_001",
+          "lr_002",
+          "lr_004"
+        ]
+      },
+      {
+        "week": 2,
+        "title": "Core CS – OS & DBMS",
+        "goal": "Answer common OS/DBMS questions confidently",
+        "topics": [
+          "Processes & threads",
+          "ACID",
+          "Indexes"
+        ],
+        "resourceIds": [
+          "lr_005",
+          "lr_006"
+        ]
+      },
+      {
+        "week": 3,
+        "title": "Problem solving & OOP",
+        "goal": "Solve 15 medium problems; explain OOP pillars",
+        "topics": [
+          "Recursion",
+          "DP basics",
+          "OOP"
+        ],
+        "resourceIds": [
+          "lr_007",
+          "lr_008",
+          "lr_017"
+        ]
+      },
+      {
+        "week": 4,
+        "title": "System design & mocks",
+        "goal": "Complete 3 mock interviews and 1 code test",
+        "topics": [
+          "System design basics",
+          "Caching",
+          "STAR answers"
+        ],
+        "resourceIds": [
+          "lr_003",
+          "lr_010",
+          "lr_019"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pp_003",
+    "userId": "u_003",
+    "targetRole": "Frontend Developer",
+    "experience": "0 – 1 Year",
+    "focusAreas": [
+      "DSA",
+      "Problem Solving",
+      "Core CS"
+    ],
+    "basedOn": {
+      "resumeId": "res_005",
+      "reportIds": [
+        "ir_010",
+        "ir_017"
+      ]
+    },
+    "generatedAt": "2026-12-18T04:30:00.000Z",
+    "source": "mock",
+    "weeks": [
+      {
+        "week": 1,
+        "title": "DSA foundations",
+        "goal": "Revisit arrays, strings and hashing",
+        "topics": [
+          "Arrays",
+          "Strings",
+          "Hash maps"
+        ],
+        "resourceIds": [
+          "lr_001",
+          "lr_002",
+          "lr_004"
+        ]
+      },
+      {
+        "week": 2,
+        "title": "Core CS – OS & DBMS",
+        "goal": "Answer common OS/DBMS questions confidently",
+        "topics": [
+          "Processes & threads",
+          "ACID",
+          "Indexes"
+        ],
+        "resourceIds": [
+          "lr_005",
+          "lr_006"
+        ]
+      },
+      {
+        "week": 3,
+        "title": "Problem solving & OOP",
+        "goal": "Solve 15 medium problems; explain OOP pillars",
+        "topics": [
+          "Recursion",
+          "DP basics",
+          "OOP"
+        ],
+        "resourceIds": [
+          "lr_007",
+          "lr_008",
+          "lr_017"
+        ]
+      },
+      {
+        "week": 4,
+        "title": "System design & mocks",
+        "goal": "Complete 3 mock interviews and 1 code test",
+        "topics": [
+          "System design basics",
+          "Caching",
+          "STAR answers"
+        ],
+        "resourceIds": [
+          "lr_003",
+          "lr_010",
+          "lr_019"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,747 @@
+[
+  {
+    "id": "app_001",
+    "userId": "u_001",
+    "jobId": "job_003",
+    "companyId": "co_019",
+    "resumeId": "res_001",
+    "status": "Interview Scheduled",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-16T08:35:00.000Z",
+    "updatedAt": "2026-12-19T04:30:00.000Z",
+    "nextStep": "Interview on Mon Dec 21 2026 at 04:00 PM",
+    "matchScore": 95,
+    "tailored": true,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-16T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-17T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-18T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Interview Scheduled",
+        "at": "2026-12-19T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_002",
+    "userId": "u_001",
+    "jobId": "job_006",
+    "companyId": "co_018",
+    "resumeId": "res_001",
+    "status": "In Review",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-14T08:35:00.000Z",
+    "updatedAt": "2026-12-15T04:30:00.000Z",
+    "nextStep": "Shortlisting in progress",
+    "matchScore": 85,
+    "tailored": true,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-14T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-15T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_003",
+    "userId": "u_001",
+    "jobId": "job_009",
+    "companyId": "co_012",
+    "resumeId": "res_001",
+    "status": "Assessment Sent",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-12T08:35:00.000Z",
+    "updatedAt": "2026-12-14T04:30:00.000Z",
+    "nextStep": "Complete by Tue Dec 22 2026",
+    "matchScore": 93,
+    "tailored": true,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-12T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-13T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-14T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_004",
+    "userId": "u_001",
+    "jobId": "job_013",
+    "companyId": "co_014",
+    "resumeId": "res_001",
+    "status": "Applied",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-11T08:35:00.000Z",
+    "updatedAt": "2026-12-11T08:35:00.000Z",
+    "nextStep": "Awaiting update",
+    "matchScore": 79,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-11T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_005",
+    "userId": "u_001",
+    "jobId": "job_017",
+    "companyId": "co_019",
+    "resumeId": "res_001",
+    "status": "Not Selected",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-09T08:35:00.000Z",
+    "updatedAt": "2026-12-12T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 96,
+    "tailored": true,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-09T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-12-12T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_006",
+    "userId": "u_001",
+    "jobId": "job_020",
+    "companyId": "co_030",
+    "resumeId": "res_001",
+    "status": "Applied",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-08T08:35:00.000Z",
+    "updatedAt": "2026-12-08T08:35:00.000Z",
+    "nextStep": "Awaiting update",
+    "matchScore": 85,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-08T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_007",
+    "userId": "u_001",
+    "jobId": "job_024",
+    "companyId": "co_004",
+    "resumeId": "res_001",
+    "status": "Withdrawn",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-05T08:35:00.000Z",
+    "updatedAt": "2026-12-08T04:30:00.000Z",
+    "nextStep": "Application withdrawn",
+    "matchScore": 83,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-05T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "Withdrawn",
+        "at": "2026-12-08T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_008",
+    "userId": "u_001",
+    "jobId": "job_027",
+    "companyId": "co_016",
+    "resumeId": "res_001",
+    "status": "Interview Scheduled",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-04T08:35:00.000Z",
+    "updatedAt": "2026-12-07T04:30:00.000Z",
+    "nextStep": "Interview on Wed Dec 09 2026 at 04:00 PM",
+    "matchScore": 96,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-04T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-05T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-06T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Interview Scheduled",
+        "at": "2026-12-07T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_009",
+    "userId": "u_001",
+    "jobId": "job_034",
+    "companyId": "co_025",
+    "resumeId": "res_001",
+    "status": "Applied",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-02T08:35:00.000Z",
+    "updatedAt": "2026-12-02T08:35:00.000Z",
+    "nextStep": "Awaiting update",
+    "matchScore": 78,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-02T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_010",
+    "userId": "u_001",
+    "jobId": "job_038",
+    "companyId": "co_020",
+    "resumeId": "res_001",
+    "status": "Selected",
+    "appliedVia": "manual",
+    "appliedAt": "2026-11-25T08:35:00.000Z",
+    "updatedAt": "2026-11-29T04:30:00.000Z",
+    "nextStep": "Review offer letter",
+    "matchScore": 88,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-11-25T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-11-26T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-11-27T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Interview Scheduled",
+        "at": "2026-11-28T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Selected",
+        "at": "2026-11-29T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_011",
+    "userId": "u_001",
+    "jobId": "job_044",
+    "companyId": "co_009",
+    "resumeId": "res_001",
+    "status": "In Review",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-18T08:35:00.000Z",
+    "updatedAt": "2026-12-19T04:30:00.000Z",
+    "nextStep": "Shortlisting in progress",
+    "matchScore": 93,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-18T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-19T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_012",
+    "userId": "u_001",
+    "jobId": "job_048",
+    "companyId": "co_002",
+    "resumeId": "res_001",
+    "status": "Not Selected",
+    "appliedVia": "auto",
+    "appliedAt": "2026-11-29T08:35:00.000Z",
+    "updatedAt": "2026-12-02T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 84,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-11-29T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-12-02T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_013",
+    "userId": "u_002",
+    "jobId": "job_089",
+    "companyId": "co_023",
+    "resumeId": "res_004",
+    "status": "Not Selected",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-10T08:35:00.000Z",
+    "updatedAt": "2026-12-13T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 88,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-10T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-12-13T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_014",
+    "userId": "u_003",
+    "jobId": "job_018",
+    "companyId": "co_014",
+    "resumeId": "res_005",
+    "status": "Not Selected",
+    "appliedVia": "manual",
+    "appliedAt": "2026-11-26T08:35:00.000Z",
+    "updatedAt": "2026-11-29T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 81,
+    "tailored": true,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-11-26T08:35:00.000Z",
+        "note": "Applied manually"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-11-29T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_015",
+    "userId": "u_004",
+    "jobId": "job_042",
+    "companyId": "co_016",
+    "resumeId": "res_006",
+    "status": "Interview Scheduled",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-04T08:35:00.000Z",
+    "updatedAt": "2026-12-07T04:30:00.000Z",
+    "nextStep": "Interview on Wed Dec 09 2026 at 04:00 PM",
+    "matchScore": 90,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-04T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-05T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-06T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Interview Scheduled",
+        "at": "2026-12-07T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_016",
+    "userId": "u_005",
+    "jobId": "job_104",
+    "companyId": "co_012",
+    "resumeId": "res_007",
+    "status": "Interview Scheduled",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-03T08:35:00.000Z",
+    "updatedAt": "2026-12-06T04:30:00.000Z",
+    "nextStep": "Interview on Tue Dec 08 2026 at 04:00 PM",
+    "matchScore": 93,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-03T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-04T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-05T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Interview Scheduled",
+        "at": "2026-12-06T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_017",
+    "userId": "u_006",
+    "jobId": "job_076",
+    "companyId": "co_002",
+    "resumeId": "res_008",
+    "status": "Not Selected",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-07T08:35:00.000Z",
+    "updatedAt": "2026-12-10T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 92,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-07T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-12-10T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_018",
+    "userId": "u_007",
+    "jobId": "job_028",
+    "companyId": "co_009",
+    "resumeId": "res_009",
+    "status": "In Review",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-13T08:35:00.000Z",
+    "updatedAt": "2026-12-14T04:30:00.000Z",
+    "nextStep": "Shortlisting in progress",
+    "matchScore": 84,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-13T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-14T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_019",
+    "userId": "u_008",
+    "jobId": "job_029",
+    "companyId": "co_002",
+    "resumeId": "res_010",
+    "status": "Applied",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-03T08:35:00.000Z",
+    "updatedAt": "2026-12-03T08:35:00.000Z",
+    "nextStep": "Awaiting update",
+    "matchScore": 90,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-03T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_020",
+    "userId": "u_002",
+    "jobId": "job_110",
+    "companyId": "co_023",
+    "resumeId": "res_004",
+    "status": "Interview Scheduled",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-02T08:35:00.000Z",
+    "updatedAt": "2026-12-05T04:30:00.000Z",
+    "nextStep": "Interview on Mon Dec 07 2026 at 04:00 PM",
+    "matchScore": 85,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-02T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-03T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-04T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Interview Scheduled",
+        "at": "2026-12-05T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_021",
+    "userId": "u_003",
+    "jobId": "job_039",
+    "companyId": "co_022",
+    "resumeId": "res_005",
+    "status": "Assessment Sent",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-09T08:35:00.000Z",
+    "updatedAt": "2026-12-11T04:30:00.000Z",
+    "nextStep": "Complete by Sat Dec 19 2026",
+    "matchScore": 92,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-09T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "In Review",
+        "at": "2026-12-10T04:30:00.000Z",
+        "note": ""
+      },
+      {
+        "status": "Assessment Sent",
+        "at": "2026-12-11T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_022",
+    "userId": "u_004",
+    "jobId": "job_035",
+    "companyId": "co_021",
+    "resumeId": "res_006",
+    "status": "Applied",
+    "appliedVia": "auto",
+    "appliedAt": "2026-11-20T08:35:00.000Z",
+    "updatedAt": "2026-11-20T08:35:00.000Z",
+    "nextStep": "Awaiting update",
+    "matchScore": 86,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-11-20T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_023",
+    "userId": "u_005",
+    "jobId": "job_018",
+    "companyId": "co_014",
+    "resumeId": "res_007",
+    "status": "Not Selected",
+    "appliedVia": "auto",
+    "appliedAt": "2026-12-08T08:35:00.000Z",
+    "updatedAt": "2026-12-11T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 92,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-08T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-12-11T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_024",
+    "userId": "u_006",
+    "jobId": "job_042",
+    "companyId": "co_016",
+    "resumeId": "res_008",
+    "status": "Applied",
+    "appliedVia": "manual",
+    "appliedAt": "2026-12-03T08:35:00.000Z",
+    "updatedAt": "2026-12-03T08:35:00.000Z",
+    "nextStep": "Awaiting update",
+    "matchScore": 88,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-12-03T08:35:00.000Z",
+        "note": "Applied manually"
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  },
+  {
+    "id": "app_025",
+    "userId": "u_007",
+    "jobId": "job_030",
+    "companyId": "co_008",
+    "resumeId": "res_009",
+    "status": "Not Selected",
+    "appliedVia": "auto",
+    "appliedAt": "2026-11-26T08:35:00.000Z",
+    "updatedAt": "2026-11-29T04:30:00.000Z",
+    "nextStep": "–",
+    "matchScore": 84,
+    "tailored": false,
+    "timeline": [
+      {
+        "status": "Applied",
+        "at": "2026-11-26T08:35:00.000Z",
+        "note": "Auto applied using saved preferences"
+      },
+      {
+        "status": "Not Selected",
+        "at": "2026-11-29T04:30:00.000Z",
+        "note": ""
+      }
+    ],
+    "interviewEventId": null,
+    "notes": ""
+  }
+]

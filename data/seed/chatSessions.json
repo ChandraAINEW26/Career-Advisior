@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cs_001",
+    "userId": "u_001",
+    "title": "Tailor resume for Software Engineer",
+    "pinned": true,
+    "createdAt": "2026-12-20T04:54:00.000Z",
+    "updatedAt": "2026-12-20T04:57:00.000Z"
+  },
+  {
+    "id": "cs_002",
+    "userId": "u_001",
+    "title": "Interview questions for backend roles",
+    "pinned": false,
+    "createdAt": "2026-12-20T03:48:00.000Z",
+    "updatedAt": "2026-12-20T03:51:00.000Z"
+  },
+  {
+    "id": "cs_003",
+    "userId": "u_001",
+    "title": "Improve my ATS score",
+    "pinned": false,
+    "createdAt": "2026-12-19T11:30:00.000Z",
+    "updatedAt": "2026-12-19T11:33:00.000Z"
+  },
+  {
+    "id": "cs_004",
+    "userId": "u_001",
+    "title": "Skill plan for next 6 months",
+    "pinned": false,
+    "createdAt": "2026-12-19T05:30:00.000Z",
+    "updatedAt": "2026-12-19T05:33:00.000Z"
+  },
+  {
+    "id": "cs_005",
+    "userId": "u_001",
+    "title": "Review my cover letter",
+    "pinned": false,
+    "createdAt": "2026-12-18T10:30:00.000Z",
+    "updatedAt": "2026-12-18T10:33:00.000Z"
+  },
+  {
+    "id": "cs_006",
+    "userId": "u_001",
+    "title": "Software Engineer career roadmap",
+    "pinned": false,
+    "createdAt": "2026-12-15T06:30:00.000Z",
+    "updatedAt": "2026-12-15T06:33:00.000Z"
+  },
+  {
+    "id": "cs_007",
+    "userId": "u_001",
+    "title": "Find jobs matching my profile",
+    "pinned": false,
+    "createdAt": "2026-12-14T09:30:00.000Z",
+    "updatedAt": "2026-12-14T09:33:00.000Z"
+  },
+  {
+    "id": "cs_008",
+    "userId": "u_001",
+    "title": "Resume feedback and suggestions",
+    "pinned": false,
+    "createdAt": "2026-12-12T04:30:00.000Z",
+    "updatedAt": "2026-12-12T04:33:00.000Z"
+  }
+]

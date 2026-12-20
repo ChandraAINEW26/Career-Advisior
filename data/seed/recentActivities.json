@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ra_001",
+    "userId": "u_001",
+    "type": "application",
+    "title": "Application submitted",
+    "subtitle": "Backend Developer – Amazon",
+    "at": "2026-12-20T08:45:00.000Z",
+    "link": "/applications"
+  },
+  {
+    "id": "ra_002",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview scheduled",
+    "subtitle": "Software Engineer – Revolut",
+    "at": "2026-12-19T11:00:00.000Z",
+    "link": "/calendar"
+  },
+  {
+    "id": "ra_003",
+    "userId": "u_001",
+    "type": "resume",
+    "title": "Resume updated",
+    "subtitle": "Software Developer Resume v3",
+    "at": "2026-12-19T05:50:00.000Z",
+    "link": "/resume-builder"
+  },
+  {
+    "id": "ra_004",
+    "userId": "u_001",
+    "type": "job",
+    "title": "New job matches found",
+    "subtitle": "12 high match jobs for you",
+    "at": "2026-12-19T03:35:00.000Z",
+    "link": "/jobs"
+  },
+  {
+    "id": "ra_005",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Completed mock interview",
+    "subtitle": "Software Engineer – General (86%)",
+    "at": "2026-12-19T11:30:00.000Z",
+    "link": "/reports/interview/ir_001"
+  }
+]

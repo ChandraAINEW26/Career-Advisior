@@ -1,0 +1,20 @@
+[
+  {
+    "id": "cl_001",
+    "userId": "u_001",
+    "resumeId": "res_001",
+    "jobId": "job_001",
+    "title": "Cover Letter – Software Engineer",
+    "content": "Dear Hiring Manager,\n\nI am excited to apply for the Software Engineer role at Revolut. As a final-year B.Tech CSE student who built CampusConnect — a platform used by 1,200+ students — I enjoy turning real problems into reliable software.\n\nDuring my internship at Quest Global I improved dashboard load time by 35% and learned how production teams collaborate through code reviews and CI. I would love to bring the same ownership to your team.\n\nThank you for your consideration.\n\nSincerely,\nArjun Reddy",
+    "updatedAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cl_002",
+    "userId": "u_002",
+    "resumeId": "res_004",
+    "jobId": null,
+    "title": "General Cover Letter",
+    "content": "Dear Hiring Manager,\n\nI am writing to express my interest in design roles at your organisation...",
+    "updatedAt": "2026-12-11T04:30:00.000Z"
+  }
+]

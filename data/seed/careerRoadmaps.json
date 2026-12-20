@@ -1,0 +1,1173 @@
+[
+  {
+    "id": "rm_001",
+    "role": "Software Engineer",
+    "description": "A structured path from fresher to a job-ready Software Engineer.",
+    "avgSalary": "₹6–18 LPA",
+    "requiredSkills": [
+      {
+        "name": "Data Structures",
+        "importance": "high"
+      },
+      {
+        "name": "Algorithms",
+        "importance": "high"
+      },
+      {
+        "name": "OOP",
+        "importance": "high"
+      },
+      {
+        "name": "System Design",
+        "importance": "high"
+      },
+      {
+        "name": "Git",
+        "importance": "medium"
+      },
+      {
+        "name": "SQL",
+        "importance": "medium"
+      },
+      {
+        "name": "REST APIs",
+        "importance": "medium"
+      },
+      {
+        "name": "Docker",
+        "importance": "low"
+      },
+      {
+        "name": "Testing",
+        "importance": "low"
+      },
+      {
+        "name": "Problem Solving",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Data Structures",
+          "Algorithms",
+          "OOP"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "System Design",
+          "Git",
+          "SQL"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "REST APIs",
+          "Docker",
+          "Testing",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_002",
+    "role": "Frontend Developer",
+    "description": "A structured path from fresher to a job-ready Frontend Developer.",
+    "avgSalary": "₹5–16 LPA",
+    "requiredSkills": [
+      {
+        "name": "JavaScript",
+        "importance": "high"
+      },
+      {
+        "name": "TypeScript",
+        "importance": "high"
+      },
+      {
+        "name": "React",
+        "importance": "high"
+      },
+      {
+        "name": "HTML",
+        "importance": "high"
+      },
+      {
+        "name": "CSS",
+        "importance": "medium"
+      },
+      {
+        "name": "Redux",
+        "importance": "medium"
+      },
+      {
+        "name": "Testing",
+        "importance": "medium"
+      },
+      {
+        "name": "Git",
+        "importance": "low"
+      },
+      {
+        "name": "REST APIs",
+        "importance": "low"
+      },
+      {
+        "name": "Tailwind CSS",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "React"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "HTML",
+          "CSS",
+          "Redux"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Testing",
+          "Git",
+          "REST APIs",
+          "Tailwind CSS"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_003",
+    "role": "Backend Developer",
+    "description": "A structured path from fresher to a job-ready Backend Developer.",
+    "avgSalary": "₹6–18 LPA",
+    "requiredSkills": [
+      {
+        "name": "Node.js",
+        "importance": "high"
+      },
+      {
+        "name": "Java",
+        "importance": "high"
+      },
+      {
+        "name": "Spring Boot",
+        "importance": "high"
+      },
+      {
+        "name": "SQL",
+        "importance": "high"
+      },
+      {
+        "name": "PostgreSQL",
+        "importance": "medium"
+      },
+      {
+        "name": "REST APIs",
+        "importance": "medium"
+      },
+      {
+        "name": "Docker",
+        "importance": "medium"
+      },
+      {
+        "name": "System Design",
+        "importance": "low"
+      },
+      {
+        "name": "Redis",
+        "importance": "low"
+      },
+      {
+        "name": "Microservices",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Node.js",
+          "Java",
+          "Spring Boot"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "SQL",
+          "PostgreSQL",
+          "REST APIs"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Docker",
+          "System Design",
+          "Redis",
+          "Microservices"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_004",
+    "role": "Full Stack Developer",
+    "description": "A structured path from fresher to a job-ready Full Stack Developer.",
+    "avgSalary": "₹6–20 LPA",
+    "requiredSkills": [
+      {
+        "name": "JavaScript",
+        "importance": "high"
+      },
+      {
+        "name": "React",
+        "importance": "high"
+      },
+      {
+        "name": "Node.js",
+        "importance": "high"
+      },
+      {
+        "name": "SQL",
+        "importance": "high"
+      },
+      {
+        "name": "MongoDB",
+        "importance": "medium"
+      },
+      {
+        "name": "REST APIs",
+        "importance": "medium"
+      },
+      {
+        "name": "Git",
+        "importance": "medium"
+      },
+      {
+        "name": "Docker",
+        "importance": "low"
+      },
+      {
+        "name": "TypeScript",
+        "importance": "low"
+      },
+      {
+        "name": "CI/CD",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "JavaScript",
+          "React",
+          "Node.js"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "SQL",
+          "MongoDB",
+          "REST APIs"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Git",
+          "Docker",
+          "TypeScript",
+          "CI/CD"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_005",
+    "role": "Data Analyst",
+    "description": "A structured path from fresher to a job-ready Data Analyst.",
+    "avgSalary": "₹4–12 LPA",
+    "requiredSkills": [
+      {
+        "name": "SQL",
+        "importance": "high"
+      },
+      {
+        "name": "Excel",
+        "importance": "high"
+      },
+      {
+        "name": "Python",
+        "importance": "high"
+      },
+      {
+        "name": "Pandas",
+        "importance": "high"
+      },
+      {
+        "name": "Data Visualization",
+        "importance": "medium"
+      },
+      {
+        "name": "Tableau",
+        "importance": "medium"
+      },
+      {
+        "name": "Power BI",
+        "importance": "medium"
+      },
+      {
+        "name": "Statistics",
+        "importance": "low"
+      },
+      {
+        "name": "Communication",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "SQL",
+          "Excel",
+          "Python"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "Pandas",
+          "Data Visualization",
+          "Tableau"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Power BI",
+          "Statistics",
+          "Communication"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_006",
+    "role": "Data Scientist",
+    "description": "A structured path from fresher to a job-ready Data Scientist.",
+    "avgSalary": "₹8–24 LPA",
+    "requiredSkills": [
+      {
+        "name": "Python",
+        "importance": "high"
+      },
+      {
+        "name": "Machine Learning",
+        "importance": "high"
+      },
+      {
+        "name": "Statistics",
+        "importance": "high"
+      },
+      {
+        "name": "Pandas",
+        "importance": "high"
+      },
+      {
+        "name": "NumPy",
+        "importance": "medium"
+      },
+      {
+        "name": "SQL",
+        "importance": "medium"
+      },
+      {
+        "name": "Deep Learning",
+        "importance": "medium"
+      },
+      {
+        "name": "TensorFlow",
+        "importance": "low"
+      },
+      {
+        "name": "NLP",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Python",
+          "Machine Learning",
+          "Statistics"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "Pandas",
+          "NumPy",
+          "SQL"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Deep Learning",
+          "TensorFlow",
+          "NLP"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_007",
+    "role": "DevOps Engineer",
+    "description": "A structured path from fresher to a job-ready DevOps Engineer.",
+    "avgSalary": "₹6–20 LPA",
+    "requiredSkills": [
+      {
+        "name": "Linux",
+        "importance": "high"
+      },
+      {
+        "name": "Docker",
+        "importance": "high"
+      },
+      {
+        "name": "Kubernetes",
+        "importance": "high"
+      },
+      {
+        "name": "AWS",
+        "importance": "high"
+      },
+      {
+        "name": "CI/CD",
+        "importance": "medium"
+      },
+      {
+        "name": "Terraform",
+        "importance": "medium"
+      },
+      {
+        "name": "Jenkins",
+        "importance": "medium"
+      },
+      {
+        "name": "Git",
+        "importance": "low"
+      },
+      {
+        "name": "Python",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Linux",
+          "Docker",
+          "Kubernetes"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "AWS",
+          "CI/CD",
+          "Terraform"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Jenkins",
+          "Git",
+          "Python"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_008",
+    "role": "UI/UX Designer",
+    "description": "A structured path from fresher to a job-ready UI/UX Designer.",
+    "avgSalary": "₹4–14 LPA",
+    "requiredSkills": [
+      {
+        "name": "Figma",
+        "importance": "high"
+      },
+      {
+        "name": "User Research",
+        "importance": "high"
+      },
+      {
+        "name": "Wireframing",
+        "importance": "high"
+      },
+      {
+        "name": "Prototyping",
+        "importance": "high"
+      },
+      {
+        "name": "Design Thinking",
+        "importance": "medium"
+      },
+      {
+        "name": "Interaction Design",
+        "importance": "medium"
+      },
+      {
+        "name": "Adobe XD",
+        "importance": "medium"
+      },
+      {
+        "name": "UX Writing",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Figma",
+          "User Research",
+          "Wireframing"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "Prototyping",
+          "Design Thinking",
+          "Interaction Design"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Adobe XD",
+          "UX Writing"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_009",
+    "role": "Product Designer (UX)",
+    "description": "A structured path from fresher to a job-ready Product Designer (UX).",
+    "avgSalary": "₹6–18 LPA",
+    "requiredSkills": [
+      {
+        "name": "Figma",
+        "importance": "high"
+      },
+      {
+        "name": "Interaction Design",
+        "importance": "high"
+      },
+      {
+        "name": "User Research",
+        "importance": "high"
+      },
+      {
+        "name": "Prototyping",
+        "importance": "high"
+      },
+      {
+        "name": "Design Thinking",
+        "importance": "medium"
+      },
+      {
+        "name": "Product Analytics",
+        "importance": "medium"
+      },
+      {
+        "name": "Communication",
+        "importance": "medium"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Figma",
+          "Interaction Design",
+          "User Research"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "Prototyping",
+          "Design Thinking",
+          "Product Analytics"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Communication"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_010",
+    "role": "Product Manager",
+    "description": "A structured path from fresher to a job-ready Product Manager.",
+    "avgSalary": "₹10–30 LPA",
+    "requiredSkills": [
+      {
+        "name": "Product Management",
+        "importance": "high"
+      },
+      {
+        "name": "Roadmapping",
+        "importance": "high"
+      },
+      {
+        "name": "Agile",
+        "importance": "high"
+      },
+      {
+        "name": "Product Analytics",
+        "importance": "high"
+      },
+      {
+        "name": "A/B Testing",
+        "importance": "medium"
+      },
+      {
+        "name": "Stakeholder Management",
+        "importance": "medium"
+      },
+      {
+        "name": "Communication",
+        "importance": "medium"
+      },
+      {
+        "name": "Go-to-Market",
+        "importance": "low"
+      },
+      {
+        "name": "Jira",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Product Management",
+          "Roadmapping",
+          "Agile"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "Product Analytics",
+          "A/B Testing",
+          "Stakeholder Management"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Communication",
+          "Go-to-Market",
+          "Jira"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_011",
+    "role": "QA Engineer",
+    "description": "A structured path from fresher to a job-ready QA Engineer.",
+    "avgSalary": "₹4–12 LPA",
+    "requiredSkills": [
+      {
+        "name": "Testing",
+        "importance": "high"
+      },
+      {
+        "name": "Selenium",
+        "importance": "high"
+      },
+      {
+        "name": "Test Automation",
+        "importance": "high"
+      },
+      {
+        "name": "JUnit",
+        "importance": "high"
+      },
+      {
+        "name": "Cypress",
+        "importance": "medium"
+      },
+      {
+        "name": "SQL",
+        "importance": "medium"
+      },
+      {
+        "name": "Agile",
+        "importance": "medium"
+      },
+      {
+        "name": "Jira",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "Testing",
+          "Selenium",
+          "Test Automation"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "JUnit",
+          "Cypress",
+          "SQL"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Agile",
+          "Jira"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rm_012",
+    "role": "Cloud Engineer",
+    "description": "A structured path from fresher to a job-ready Cloud Engineer.",
+    "avgSalary": "₹6–20 LPA",
+    "requiredSkills": [
+      {
+        "name": "AWS",
+        "importance": "high"
+      },
+      {
+        "name": "Azure",
+        "importance": "high"
+      },
+      {
+        "name": "Linux",
+        "importance": "high"
+      },
+      {
+        "name": "Docker",
+        "importance": "high"
+      },
+      {
+        "name": "Terraform",
+        "importance": "medium"
+      },
+      {
+        "name": "Computer Networks",
+        "importance": "medium"
+      },
+      {
+        "name": "Python",
+        "importance": "medium"
+      },
+      {
+        "name": "CI/CD",
+        "importance": "low"
+      }
+    ],
+    "stages": [
+      {
+        "title": "Foundation",
+        "duration": "0–2 months",
+        "skills": [
+          "AWS",
+          "Azure",
+          "Linux"
+        ],
+        "milestones": [
+          "Complete fundamentals course",
+          "Solve 50 practice problems / exercises"
+        ]
+      },
+      {
+        "title": "Build",
+        "duration": "2–4 months",
+        "skills": [
+          "Docker",
+          "Terraform",
+          "Computer Networks"
+        ],
+        "milestones": [
+          "Ship 2 portfolio projects",
+          "Publish code on GitHub"
+        ]
+      },
+      {
+        "title": "Specialise",
+        "duration": "4–5 months",
+        "skills": [
+          "Python",
+          "CI/CD"
+        ],
+        "milestones": [
+          "Earn one industry certification",
+          "Contribute to an open-source / team project"
+        ]
+      },
+      {
+        "title": "Get hired",
+        "duration": "5–6 months",
+        "skills": [
+          "Communication",
+          "Problem Solving"
+        ],
+        "milestones": [
+          "ATS-optimised resume ≥ 85",
+          "10 mock interviews",
+          "Apply to 40+ targeted roles"
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "cp_001",
+    "slug": "two-sum",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Hash Table"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an array of integers `nums` and an integer `target`, return the indices of the two numbers such that they add up to `target`. Return the indices in ascending order. You may assume each input has exactly one solution and you may not use the same element twice.",
+    "examples": [
+      {
+        "input": "nums = [2, 7, 11, 15], target = 9",
+        "output": "[0, 1]",
+        "explanation": "Because nums[0] + nums[1] = 2 + 7 = 9."
+      }
+    ],
+    "constraints": [
+      "2 ≤ nums.length ≤ 10⁴",
+      "−10⁹ ≤ nums[i] ≤ 10⁹",
+      "−10⁹ ≤ target ≤ 10⁹",
+      "Exactly one solution exists."
+    ],
+    "functionName": "twoSum",
+    "pythonName": "two_sum",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returnType": "int[]",
+    "starterCode": {
+      "javascript": "/**\n * Two Sum\n * @param {number[]} nums\n * @param {number} target\n * @return {number[]}\n */\nfunction twoSum(nums, target) {\n  // Write your code here\n\n}\n",
+      "python": "def two_sum(nums, target):\n    \"\"\"\n    Two Sum\n    Args:\n        nums (number[]): input\n        target (number): input\n    Returns:\n        number[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[] twoSum(int[] nums, int target) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> twoSum(vector<int>& nums, int target) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function twoSum(nums, target) {\n  const m = new Map();\n  for (let i = 0; i < nums.length; i++) {\n    const j = m.get(target - nums[i]);\n    if (j !== undefined) return [j, i];\n    m.set(nums[i], i);\n  }\n  return [];\n}\n",
+      "python": "def two_sum(nums, target):\n    seen = {}\n    for i, n in enumerate(nums):\n        if target - n in seen:\n            return [seen[target - n], i]\n        seen[n] = i\n    return []",
+      "explanation": "Two Sum: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_002",
+    "slug": "valid-parentheses",
+    "title": "Valid Parentheses",
+    "difficulty": "Easy",
+    "topics": [
+      "Stack",
+      "String"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Given a string `s` containing just the characters `(`, `)`, `{`, `}`, `[` and `]`, determine if the input string is valid. Brackets must close in the correct order and every close bracket must have a matching open bracket.",
+    "examples": [
+      {
+        "input": "s = \"()[]{}\"",
+        "output": "true",
+        "explanation": "Every bracket is closed in order."
+      },
+      {
+        "input": "s = \"(]\"",
+        "output": "false",
+        "explanation": "Mismatched types."
+      }
+    ],
+    "constraints": [
+      "1 ≤ s.length ≤ 10⁴",
+      "s consists only of bracket characters"
+    ],
+    "functionName": "isValid",
+    "pythonName": "is_valid",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returnType": "boolean",
+    "starterCode": {
+      "javascript": "/**\n * Valid Parentheses\n * @param {string} s\n * @return {boolean}\n */\nfunction isValid(s) {\n  // Write your code here\n\n}\n",
+      "python": "def is_valid(s):\n    \"\"\"\n    Valid Parentheses\n    Args:\n        s (string): input\n    Returns:\n        boolean: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public boolean isValid(String s) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isValid(string s) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function isValid(s) {\n  const st = [];\n  const p = {\n    ')':'(', ']':'[', '}':'{'\n  };\n  for (const c of s) {\n    if (p[c]) {\n      if (st.pop() !== p[c]) return false;\n    } else st.push(c);\n  }\n  return st.length === 0;\n}\n",
+      "python": "def is_valid(s):\n    stack, pairs = [], {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in pairs:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n        else:\n            stack.append(ch)\n    return not stack",
+      "explanation": "Valid Parentheses: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_003",
+    "slug": "reverse-string",
+    "title": "Reverse String",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Two Pointers"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Write a function that reverses a string and returns the reversed string.",
+    "examples": [
+      {
+        "input": "s = \"hello\"",
+        "output": "\"olleh\"",
+        "explanation": "Characters are reversed."
+      }
+    ],
+    "constraints": [
+      "0 ≤ s.length ≤ 10⁵"
+    ],
+    "functionName": "reverseString",
+    "pythonName": "reverse_string",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returnType": "string",
+    "starterCode": {
+      "javascript": "/**\n * Reverse String\n * @param {string} s\n * @return {string}\n */\nfunction reverseString(s) {\n  // Write your code here\n\n}\n",
+      "python": "def reverse_string(s):\n    \"\"\"\n    Reverse String\n    Args:\n        s (string): input\n    Returns:\n        string: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public String reverseString(String s) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    string reverseString(string s) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function reverseString(s) {\n  return s.split('').reverse().join('');\n}\n",
+      "python": "def reverse_string(s):\n    return s[::-1]",
+      "explanation": "Reverse String: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_004",
+    "slug": "valid-palindrome",
+    "title": "Valid Palindrome",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Two Pointers"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "A phrase is a palindrome if, after converting all uppercase letters to lowercase and removing all non-alphanumeric characters, it reads the same forward and backward. Given a string `s`, return `true` if it is a palindrome.",
+    "examples": [
+      {
+        "input": "s = \"A man, a plan, a canal: Panama\"",
+        "output": "true",
+        "explanation": "After cleaning: \"amanaplanacanalpanama\"."
+      }
+    ],
+    "constraints": [
+      "1 ≤ s.length ≤ 2·10⁵"
+    ],
+    "functionName": "isPalindrome",
+    "pythonName": "is_palindrome",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returnType": "boolean",
+    "starterCode": {
+      "javascript": "/**\n * Valid Palindrome\n * @param {string} s\n * @return {boolean}\n */\nfunction isPalindrome(s) {\n  // Write your code here\n\n}\n",
+      "python": "def is_palindrome(s):\n    \"\"\"\n    Valid Palindrome\n    Args:\n        s (string): input\n    Returns:\n        boolean: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public boolean isPalindrome(String s) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPalindrome(string s) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function isPalindrome(s) {\n  const t = s.toLowerCase().replace(/[^a-z0-9]/g, '');\n  let i = 0, j = t.length - 1;\n  while (i < j) {\n    if (t[i++] !== t[j--]) return false;\n  }\n  return true;\n}\n",
+      "python": "def is_palindrome(s):\n    t = [c.lower() for c in s if c.isalnum()]\n    return t == t[::-1]",
+      "explanation": "Valid Palindrome: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_005",
+    "slug": "fizz-buzz",
+    "title": "Fizz Buzz",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "String"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer `n`, return an array of strings where for each i from 1 to n: \"FizzBuzz\" if i is divisible by 3 and 5, \"Fizz\" if by 3, \"Buzz\" if by 5, otherwise the number as a string.",
+    "examples": [
+      {
+        "input": "n = 5",
+        "output": "[\"1\",\"2\",\"Fizz\",\"4\",\"Buzz\"]",
+        "explanation": "3 → Fizz, 5 → Buzz."
+      }
+    ],
+    "constraints": [
+      "1 ≤ n ≤ 10⁴"
+    ],
+    "functionName": "fizzBuzz",
+    "pythonName": "fizz_buzz",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returnType": "string[]",
+    "starterCode": {
+      "javascript": "/**\n * Fizz Buzz\n * @param {number} n\n * @return {string[]}\n */\nfunction fizzBuzz(n) {\n  // Write your code here\n\n}\n",
+      "python": "def fizz_buzz(n):\n    \"\"\"\n    Fizz Buzz\n    Args:\n        n (number): input\n    Returns:\n        string[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public String[] fizzBuzz(int n) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<string> fizzBuzz(int n) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function fizzBuzz(n) {\n  const r = [];\n  for (let i = 1; i <= n; i++) r.push(i % 15 === 0 ? 'FizzBuzz' : i % 3 === 0 ? 'Fizz' : i % 5 === 0 ? 'Buzz' : String(i));\n  return r;\n}\n",
+      "python": "def fizz_buzz(n):\n    out = []\n    for i in range(1, n + 1):\n        out.append('FizzBuzz' if i % 15 == 0 else 'Fizz' if i % 3 == 0 else 'Buzz' if i % 5 == 0 else str(i))\n    return out",
+      "explanation": "Fizz Buzz: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_006",
+    "slug": "maximum-subarray",
+    "title": "Maximum Subarray",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer array `nums`, find the contiguous subarray (containing at least one number) with the largest sum and return its sum.",
+    "examples": [
+      {
+        "input": "nums = [-2,1,-3,4,-1,2,1,-5,4]",
+        "output": "6",
+        "explanation": "The subarray [4,-1,2,1] has the largest sum 6."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 10⁵",
+      "−10⁴ ≤ nums[i] ≤ 10⁴"
+    ],
+    "functionName": "maxSubArray",
+    "pythonName": "max_sub_array",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Maximum Subarray\n * @param {number[]} nums\n * @return {number}\n */\nfunction maxSubArray(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def max_sub_array(nums):\n    \"\"\"\n    Maximum Subarray\n    Args:\n        nums (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int maxSubArray(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int maxSubArray(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function maxSubArray(nums) {\n  let best = nums[0], cur = nums[0];\n  for (let i = 1; i < nums.length; i++) {\n    cur = Math.max(nums[i], cur + nums[i]);\n    best = Math.max(best, cur);\n  }\n  return best;\n}\n",
+      "python": "def max_sub_array(nums):\n    best = cur = nums[0]\n    for n in nums[1:]:\n        cur = max(n, cur + n)\n        best = max(best, cur)\n    return best",
+      "explanation": "Maximum Subarray: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_007",
+    "slug": "merge-intervals",
+    "title": "Merge Intervals",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Sorting"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an array of `intervals` where intervals[i] = [start, end], merge all overlapping intervals and return the non-overlapping intervals sorted by start.",
+    "examples": [
+      {
+        "input": "intervals = [[1,3],[2,6],[8,10],[15,18]]",
+        "output": "[[1,6],[8,10],[15,18]]",
+        "explanation": "[1,3] and [2,6] overlap, so merge into [1,6]."
+      }
+    ],
+    "constraints": [
+      "1 ≤ intervals.length ≤ 10⁴",
+      "0 ≤ start ≤ end ≤ 10⁴"
+    ],
+    "functionName": "mergeIntervals",
+    "pythonName": "merge_intervals",
+    "params": [
+      {
+        "name": "intervals",
+        "type": "int[][]"
+      }
+    ],
+    "returnType": "int[][]",
+    "starterCode": {
+      "javascript": "/**\n * Merge Intervals\n * @param {number[][]} intervals\n * @return {number[][]}\n */\nfunction mergeIntervals(intervals) {\n  // Write your code here\n\n}\n",
+      "python": "def merge_intervals(intervals):\n    \"\"\"\n    Merge Intervals\n    Args:\n        intervals (number[][]): input\n    Returns:\n        number[][]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[][] mergeIntervals(int[][] intervals) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<vector<int>> mergeIntervals(vector<vector<int>>& intervals) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function mergeIntervals(iv) {\n  iv = iv.map(x => [...x]).sort((a, b) => a[0] - b[0]);\n  const out = [];\n  for (const x of iv) {\n    if (out.length && x[0] <= out[out.length - 1][1]) out[out.length - 1][1] = Math.max(out[out.length - 1][1], x[1]);\n    else out.push(x);\n  }\n  return out;\n}\n",
+      "python": "def merge_intervals(intervals):\n    out = []\n    for s, e in sorted(intervals):\n        if out and s <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], e)\n        else:\n            out.append([s, e])\n    return out",
+      "explanation": "Merge Intervals: optimal approach runs in O(n log n) time and O(n) space.",
+      "timeComplexity": "O(n log n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_008",
+    "slug": "best-time-to-buy-sell-stock",
+    "title": "Best Time to Buy and Sell Stock",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Greedy"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "You are given an array `prices` where prices[i] is the price of a stock on day i. Return the maximum profit from one buy and one later sell. If no profit is possible, return 0.",
+    "examples": [
+      {
+        "input": "prices = [7,1,5,3,6,4]",
+        "output": "5",
+        "explanation": "Buy at 1, sell at 6."
+      }
+    ],
+    "constraints": [
+      "1 ≤ prices.length ≤ 10⁵",
+      "0 ≤ prices[i] ≤ 10⁴"
+    ],
+    "functionName": "maxProfit",
+    "pythonName": "max_profit",
+    "params": [
+      {
+        "name": "prices",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Best Time to Buy and Sell Stock\n * @param {number[]} prices\n * @return {number}\n */\nfunction maxProfit(prices) {\n  // Write your code here\n\n}\n",
+      "python": "def max_profit(prices):\n    \"\"\"\n    Best Time to Buy and Sell Stock\n    Args:\n        prices (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int maxProfit(int[] prices) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int maxProfit(vector<int>& prices) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function maxProfit(p) {\n  let min = Infinity, best = 0;\n  for (const x of p) {\n    min = Math.min(min, x);\n    best = Math.max(best, x - min);\n  }\n  return best;\n}\n",
+      "python": "def max_profit(prices):\n    low, best = float('inf'), 0\n    for p in prices:\n        low = min(low, p)\n        best = max(best, p - low)\n    return best",
+      "explanation": "Best Time to Buy and Sell Stock: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_009",
+    "slug": "contains-duplicate",
+    "title": "Contains Duplicate",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Hash Table"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer array `nums`, return `true` if any value appears at least twice, and `false` if every element is distinct.",
+    "examples": [
+      {
+        "input": "nums = [1,2,3,1]",
+        "output": "true",
+        "explanation": "1 appears twice."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 10⁵"
+    ],
+    "functionName": "containsDuplicate",
+    "pythonName": "contains_duplicate",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "boolean",
+    "starterCode": {
+      "javascript": "/**\n * Contains Duplicate\n * @param {number[]} nums\n * @return {boolean}\n */\nfunction containsDuplicate(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def contains_duplicate(nums):\n    \"\"\"\n    Contains Duplicate\n    Args:\n        nums (number[]): input\n    Returns:\n        boolean: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public boolean containsDuplicate(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool containsDuplicate(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function containsDuplicate(n) {\n  return new Set(n).size !== n.length;\n}\n",
+      "python": "def contains_duplicate(nums):\n    return len(set(nums)) != len(nums)",
+      "explanation": "Contains Duplicate: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_010",
+    "slug": "valid-anagram",
+    "title": "Valid Anagram",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Hash Table"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Given two strings `s` and `t`, return `true` if `t` is an anagram of `s`, and `false` otherwise.",
+    "examples": [
+      {
+        "input": "s = \"anagram\", t = \"nagaram\"",
+        "output": "true",
+        "explanation": "Same letters, same counts."
+      }
+    ],
+    "constraints": [
+      "1 ≤ s.length, t.length ≤ 5·10⁴"
+    ],
+    "functionName": "isAnagram",
+    "pythonName": "is_anagram",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      },
+      {
+        "name": "t",
+        "type": "string"
+      }
+    ],
+    "returnType": "boolean",
+    "starterCode": {
+      "javascript": "/**\n * Valid Anagram\n * @param {string} s\n * @param {string} t\n * @return {boolean}\n */\nfunction isAnagram(s, t) {\n  // Write your code here\n\n}\n",
+      "python": "def is_anagram(s, t):\n    \"\"\"\n    Valid Anagram\n    Args:\n        s (string): input\n        t (string): input\n    Returns:\n        boolean: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public boolean isAnagram(String s, String t) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isAnagram(string s, string t) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function isAnagram(s, t) {\n  return s.length === t.length && [...s].sort().join('') === [...t].sort().join('');\n}\n",
+      "python": "def is_anagram(s, t):\n    return sorted(s) == sorted(t)",
+      "explanation": "Valid Anagram: optimal approach runs in O(n log n) time and O(n) space.",
+      "timeComplexity": "O(n log n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_011",
+    "slug": "longest-substring-without-repeating",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Sliding Window"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Given a string `s`, find the length of the longest substring without repeating characters.",
+    "examples": [
+      {
+        "input": "s = \"abcabcbb\"",
+        "output": "3",
+        "explanation": "The answer is \"abc\", length 3."
+      }
+    ],
+    "constraints": [
+      "0 ≤ s.length ≤ 5·10⁴"
+    ],
+    "functionName": "lengthOfLongestSubstring",
+    "pythonName": "length_of_longest_substring",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Longest Substring Without Repeating Characters\n * @param {string} s\n * @return {number}\n */\nfunction lengthOfLongestSubstring(s) {\n  // Write your code here\n\n}\n",
+      "python": "def length_of_longest_substring(s):\n    \"\"\"\n    Longest Substring Without Repeating Characters\n    Args:\n        s (string): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int lengthOfLongestSubstring(String s) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int lengthOfLongestSubstring(string s) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function lengthOfLongestSubstring(s) {\n  const m = new Map();\n  let l = 0, best = 0;\n  for (let r = 0; r < s.length; r++) {\n    if (m.has(s[r]) && m.get(s[r]) >= l) l = m.get(s[r]) + 1;\n    m.set(s[r], r);\n    best = Math.max(best, r - l + 1);\n  }\n  return best;\n}\n",
+      "python": "def length_of_longest_substring(s):\n    seen, left, best = {}, 0, 0\n    for r, ch in enumerate(s):\n        if ch in seen and seen[ch] >= left:\n            left = seen[ch] + 1\n        seen[ch] = r\n        best = max(best, r - left + 1)\n    return best",
+      "explanation": "Longest Substring Without Repeating Characters: optimal approach runs in O(n) time and O(min(n, m)) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(min(n, m))"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_012",
+    "slug": "binary-search",
+    "title": "Binary Search",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given a sorted (ascending) array of integers `nums` and an integer `target`, return the index of `target` if it exists, otherwise return -1. You must write an algorithm with O(log n) runtime complexity.",
+    "examples": [
+      {
+        "input": "nums = [-1,0,3,5,9,12], target = 9",
+        "output": "4",
+        "explanation": "9 exists at index 4."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 10⁴",
+      "All values are unique and sorted ascending."
+    ],
+    "functionName": "binarySearch",
+    "pythonName": "binary_search",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "target",
+        "type": "int"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Binary Search\n * @param {number[]} nums\n * @param {number} target\n * @return {number}\n */\nfunction binarySearch(nums, target) {\n  // Write your code here\n\n}\n",
+      "python": "def binary_search(nums, target):\n    \"\"\"\n    Binary Search\n    Args:\n        nums (number[]): input\n        target (number): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int binarySearch(int[] nums, int target) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int binarySearch(vector<int>& nums, int target) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function binarySearch(nums, t) {\n  let l = 0, r = nums.length - 1;\n  while (l <= r) {\n    const m = (l + r) >> 1;\n    if (nums[m] === t) return m;\n    if (nums[m] < t) l = m + 1;\n    else r = m - 1;\n  }\n  return -1;\n}\n",
+      "python": "def binary_search(nums, target):\n    lo, hi = 0, len(nums) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if nums[mid] == target:\n            return mid\n        if nums[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1",
+      "explanation": "Binary Search: optimal approach runs in O(log n) time and O(1) space.",
+      "timeComplexity": "O(log n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_013",
+    "slug": "climbing-stairs",
+    "title": "Climbing Stairs",
+    "difficulty": "Easy",
+    "topics": [
+      "Dynamic Programming",
+      "Math"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "You are climbing a staircase with `n` steps. Each time you can climb 1 or 2 steps. In how many distinct ways can you reach the top?",
+    "examples": [
+      {
+        "input": "n = 3",
+        "output": "3",
+        "explanation": "1+1+1, 1+2, 2+1."
+      }
+    ],
+    "constraints": [
+      "1 ≤ n ≤ 45"
+    ],
+    "functionName": "climbStairs",
+    "pythonName": "climb_stairs",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Climbing Stairs\n * @param {number} n\n * @return {number}\n */\nfunction climbStairs(n) {\n  // Write your code here\n\n}\n",
+      "python": "def climb_stairs(n):\n    \"\"\"\n    Climbing Stairs\n    Args:\n        n (number): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int climbStairs(int n) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int climbStairs(int n) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function climbStairs(n) {\n  let a = 1, b = 1;\n  for (let i = 2; i <= n; i++) [a, b] = [b, a + b];\n  return b;\n}\n",
+      "python": "def climb_stairs(n):\n    a, b = 1, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b",
+      "explanation": "Climbing Stairs: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_014",
+    "slug": "product-of-array-except-self",
+    "title": "Product of Array Except Self",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Prefix Sum"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer array `nums`, return an array `answer` such that answer[i] equals the product of all elements of nums except nums[i]. Solve without using division in O(n).",
+    "examples": [
+      {
+        "input": "nums = [1,2,3,4]",
+        "output": "[24,12,8,6]",
+        "explanation": "Each output is the product of all other elements."
+      }
+    ],
+    "constraints": [
+      "2 ≤ nums.length ≤ 10⁵",
+      "−30 ≤ nums[i] ≤ 30"
+    ],
+    "functionName": "productExceptSelf",
+    "pythonName": "product_except_self",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int[]",
+    "starterCode": {
+      "javascript": "/**\n * Product of Array Except Self\n * @param {number[]} nums\n * @return {number[]}\n */\nfunction productExceptSelf(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def product_except_self(nums):\n    \"\"\"\n    Product of Array Except Self\n    Args:\n        nums (number[]): input\n    Returns:\n        number[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[] productExceptSelf(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> productExceptSelf(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function productExceptSelf(a) {\n  const n = a.length, r = new Array(n).fill(1);\n  let p = 1;\n  for (let i = 0; i < n; i++) {\n    r[i] = p;\n    p *= a[i];\n  }\n  p = 1;\n  for (let i = n - 1; i >= 0; i--) {\n    r[i] *= p;\n    p *= a[i];\n  }\n  return r.map(x => x === 0 ? 0 : x);\n}\n",
+      "python": "def product_except_self(nums):\n    n = len(nums)\n    res = [1] * n\n    p = 1\n    for i in range(n):\n        res[i] = p\n        p *= nums[i]\n    p = 1\n    for i in range(n - 1, -1, -1):\n        res[i] *= p\n        p *= nums[i]\n    return res",
+      "explanation": "Product of Array Except Self: optimal approach runs in O(n) time and O(1) extra space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1) extra"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_015",
+    "slug": "group-anagrams",
+    "title": "Group Anagrams",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Hash Table",
+      "Sorting"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Given an array of strings `strs`, group the anagrams together. Return the groups with the words inside each group sorted alphabetically, and the groups sorted by their first word.",
+    "examples": [
+      {
+        "input": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+        "output": "[[\"ate\",\"eat\",\"tea\"],[\"bat\"],[\"nat\",\"tan\"]]",
+        "explanation": "Words with the same letters are grouped."
+      }
+    ],
+    "constraints": [
+      "1 ≤ strs.length ≤ 10⁴"
+    ],
+    "functionName": "groupAnagrams",
+    "pythonName": "group_anagrams",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "returnType": "string[][]",
+    "starterCode": {
+      "javascript": "/**\n * Group Anagrams\n * @param {string[]} strs\n * @return {string[][]}\n */\nfunction groupAnagrams(strs) {\n  // Write your code here\n\n}\n",
+      "python": "def group_anagrams(strs):\n    \"\"\"\n    Group Anagrams\n    Args:\n        strs (string[]): input\n    Returns:\n        string[][]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public List<List<String>> groupAnagrams(String[] strs) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<vector<string>> groupAnagrams(vector<string>& strs) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function groupAnagrams(strs) {\n  const m = new Map();\n  for (const s of strs) {\n    const k = [...s].sort().join('');\n    if (!m.has(k)) m.set(k, []);\n    m.get(k).push(s);\n  }\n  return [...m.values()].map(g => g.sort()).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);\n}\n",
+      "python": "def group_anagrams(strs):\n    groups = {}\n    for s in strs:\n        groups.setdefault(''.join(sorted(s)), []).append(s)\n    return sorted(sorted(g) for g in groups.values())",
+      "explanation": "Group Anagrams: optimal approach runs in O(n·k log k) time and O(n·k) space.",
+      "timeComplexity": "O(n·k log k)",
+      "spaceComplexity": "O(n·k)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_016",
+    "slug": "rotate-array",
+    "title": "Rotate Array",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer array `nums` and a non-negative integer `k`, return the array rotated to the right by `k` steps.",
+    "examples": [
+      {
+        "input": "nums = [1,2,3,4,5,6,7], k = 3",
+        "output": "[5,6,7,1,2,3,4]",
+        "explanation": "Rotate right 3 times."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 10⁵",
+      "0 ≤ k ≤ 10⁵"
+    ],
+    "functionName": "rotateArray",
+    "pythonName": "rotate_array",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returnType": "int[]",
+    "starterCode": {
+      "javascript": "/**\n * Rotate Array\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nfunction rotateArray(nums, k) {\n  // Write your code here\n\n}\n",
+      "python": "def rotate_array(nums, k):\n    \"\"\"\n    Rotate Array\n    Args:\n        nums (number[]): input\n        k (number): input\n    Returns:\n        number[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[] rotateArray(int[] nums, int k) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> rotateArray(vector<int>& nums, int k) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function rotateArray(a, k) {\n  const n = a.length;\n  k %= n;\n  return [...a.slice(n - k), ...a.slice(0, n - k)];\n}\n",
+      "python": "def rotate_array(nums, k):\n    n = len(nums)\n    k %= n\n    return nums[n - k:] + nums[:n - k]",
+      "explanation": "Rotate Array: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_017",
+    "slug": "move-zeroes",
+    "title": "Move Zeroes",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Two Pointers"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer array `nums`, return an array with all 0s moved to the end while maintaining the relative order of the non-zero elements.",
+    "examples": [
+      {
+        "input": "nums = [0,1,0,3,12]",
+        "output": "[1,3,12,0,0]",
+        "explanation": "Zeros move to the end."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 10⁴"
+    ],
+    "functionName": "moveZeroes",
+    "pythonName": "move_zeroes",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int[]",
+    "starterCode": {
+      "javascript": "/**\n * Move Zeroes\n * @param {number[]} nums\n * @return {number[]}\n */\nfunction moveZeroes(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def move_zeroes(nums):\n    \"\"\"\n    Move Zeroes\n    Args:\n        nums (number[]): input\n    Returns:\n        number[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[] moveZeroes(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> moveZeroes(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function moveZeroes(a) {\n  const nz = a.filter(x => x !== 0);\n  return [...nz, ...new Array(a.length - nz.length).fill(0)];\n}\n",
+      "python": "def move_zeroes(nums):\n    nz = [x for x in nums if x != 0]\n    return nz + [0] * (len(nums) - len(nz))",
+      "explanation": "Move Zeroes: optimal approach runs in O(n) time and O(n) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_018",
+    "slug": "majority-element",
+    "title": "Majority Element",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Hash Table"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an array `nums` of size n, return the majority element — the element that appears more than ⌊n / 2⌋ times. You may assume it always exists.",
+    "examples": [
+      {
+        "input": "nums = [2,2,1,1,1,2,2]",
+        "output": "2",
+        "explanation": "2 appears 4 times out of 7."
+      }
+    ],
+    "constraints": [
+      "1 ≤ n ≤ 5·10⁴"
+    ],
+    "functionName": "majorityElement",
+    "pythonName": "majority_element",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Majority Element\n * @param {number[]} nums\n * @return {number}\n */\nfunction majorityElement(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def majority_element(nums):\n    \"\"\"\n    Majority Element\n    Args:\n        nums (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int majorityElement(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int majorityElement(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function majorityElement(a) {\n  let c = 0, cand = null;\n  for (const x of a) {\n    if (c === 0) cand = x;\n    c += x === cand ? 1 : -1;\n  }\n  return cand;\n}\n",
+      "python": "def majority_element(nums):\n    count, cand = 0, None\n    for x in nums:\n        if count == 0:\n            cand = x\n        count += 1 if x == cand else -1\n    return cand",
+      "explanation": "Majority Element: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_019",
+    "slug": "missing-number",
+    "title": "Missing Number",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Math"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an array `nums` containing n distinct numbers in the range [0, n], return the only number in the range that is missing from the array.",
+    "examples": [
+      {
+        "input": "nums = [3,0,1]",
+        "output": "2",
+        "explanation": "n = 3, so the range is [0,3]; 2 is missing."
+      }
+    ],
+    "constraints": [
+      "1 ≤ n ≤ 10⁴"
+    ],
+    "functionName": "missingNumber",
+    "pythonName": "missing_number",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Missing Number\n * @param {number[]} nums\n * @return {number}\n */\nfunction missingNumber(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def missing_number(nums):\n    \"\"\"\n    Missing Number\n    Args:\n        nums (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int missingNumber(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int missingNumber(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function missingNumber(a) {\n  const n = a.length;\n  return (n * (n + 1)) / 2 - a.reduce((s, x) => s + x, 0);\n}\n",
+      "python": "def missing_number(nums):\n    n = len(nums)\n    return n * (n + 1) // 2 - sum(nums)",
+      "explanation": "Missing Number: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_020",
+    "slug": "first-unique-character",
+    "title": "First Unique Character in a String",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Hash Table"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Given a string `s`, find the first non-repeating character and return its index. If it does not exist, return -1.",
+    "examples": [
+      {
+        "input": "s = \"leetcode\"",
+        "output": "0",
+        "explanation": "\"l\" is the first unique character."
+      }
+    ],
+    "constraints": [
+      "1 ≤ s.length ≤ 10⁵"
+    ],
+    "functionName": "firstUniqChar",
+    "pythonName": "first_uniq_char",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * First Unique Character in a String\n * @param {string} s\n * @return {number}\n */\nfunction firstUniqChar(s) {\n  // Write your code here\n\n}\n",
+      "python": "def first_uniq_char(s):\n    \"\"\"\n    First Unique Character in a String\n    Args:\n        s (string): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int firstUniqChar(String s) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int firstUniqChar(string s) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function firstUniqChar(s) {\n  const c = {\n  };\n  for (const ch of s) c[ch] = (c[ch] || 0) + 1;\n  for (let i = 0; i < s.length; i++) if (c[s[i]] === 1) return i;\n  return -1;\n}\n",
+      "python": "def first_uniq_char(s):\n    from collections import Counter\n    c = Counter(s)\n    for i, ch in enumerate(s):\n        if c[ch] == 1:\n            return i\n    return -1",
+      "explanation": "First Unique Character in a String: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_021",
+    "slug": "roman-to-integer",
+    "title": "Roman to Integer",
+    "difficulty": "Easy",
+    "topics": [
+      "String",
+      "Math"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Convert a Roman numeral string `s` to an integer. Symbols: I=1, V=5, X=10, L=50, C=100, D=500, M=1000. A smaller value before a larger value is subtracted (e.g. IV = 4).",
+    "examples": [
+      {
+        "input": "s = \"MCMXCIV\"",
+        "output": "1994",
+        "explanation": "M=1000, CM=900, XC=90, IV=4."
+      }
+    ],
+    "constraints": [
+      "1 ≤ s.length ≤ 15",
+      "s is a valid Roman numeral in range [1, 3999]"
+    ],
+    "functionName": "romanToInt",
+    "pythonName": "roman_to_int",
+    "params": [
+      {
+        "name": "s",
+        "type": "string"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Roman to Integer\n * @param {string} s\n * @return {number}\n */\nfunction romanToInt(s) {\n  // Write your code here\n\n}\n",
+      "python": "def roman_to_int(s):\n    \"\"\"\n    Roman to Integer\n    Args:\n        s (string): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int romanToInt(String s) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int romanToInt(string s) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function romanToInt(s) {\n  const v = {\n    I:1,V:5,X:10,L:50,C:100,D:500,M:1000\n  };\n  let t = 0;\n  for (let i = 0; i < s.length; i++) {\n    const a = v[s[i]], b = v[s[i+1]] || 0;\n    t += a < b ? -a : a;\n  }\n  return t;\n}\n",
+      "python": "def roman_to_int(s):\n    v = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    total = 0\n    for i, ch in enumerate(s):\n        nxt = v[s[i + 1]] if i + 1 < len(s) else 0\n        total += -v[ch] if v[ch] < nxt else v[ch]\n    return total",
+      "explanation": "Roman to Integer: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_022",
+    "slug": "longest-common-prefix",
+    "title": "Longest Common Prefix",
+    "difficulty": "Easy",
+    "topics": [
+      "String"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Write a function to find the longest common prefix string amongst an array of strings. If there is no common prefix, return an empty string.",
+    "examples": [
+      {
+        "input": "strs = [\"flower\",\"flow\",\"flight\"]",
+        "output": "\"fl\"",
+        "explanation": "Common prefix is \"fl\"."
+      }
+    ],
+    "constraints": [
+      "1 ≤ strs.length ≤ 200"
+    ],
+    "functionName": "longestCommonPrefix",
+    "pythonName": "longest_common_prefix",
+    "params": [
+      {
+        "name": "strs",
+        "type": "string[]"
+      }
+    ],
+    "returnType": "string",
+    "starterCode": {
+      "javascript": "/**\n * Longest Common Prefix\n * @param {string[]} strs\n * @return {string}\n */\nfunction longestCommonPrefix(strs) {\n  // Write your code here\n\n}\n",
+      "python": "def longest_common_prefix(strs):\n    \"\"\"\n    Longest Common Prefix\n    Args:\n        strs (string[]): input\n    Returns:\n        string: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public String longestCommonPrefix(String[] strs) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    string longestCommonPrefix(vector<string>& strs) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function longestCommonPrefix(strs) {\n  let p = strs[0];\n  for (const s of strs) while (!s.startsWith(p)) p = p.slice(0, -1);\n  return p;\n}\n",
+      "python": "def longest_common_prefix(strs):\n    p = strs[0]\n    for s in strs:\n        while not s.startswith(p):\n            p = p[:-1]\n    return p",
+      "explanation": "Longest Common Prefix: optimal approach runs in O(S) time and O(1) space.",
+      "timeComplexity": "O(S)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_023",
+    "slug": "count-primes",
+    "title": "Count Primes",
+    "difficulty": "Medium",
+    "topics": [
+      "Math",
+      "Sieve"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer `n`, return the number of prime numbers that are strictly less than `n`.",
+    "examples": [
+      {
+        "input": "n = 10",
+        "output": "4",
+        "explanation": "Primes below 10: 2, 3, 5, 7."
+      }
+    ],
+    "constraints": [
+      "0 ≤ n ≤ 5·10⁶"
+    ],
+    "functionName": "countPrimes",
+    "pythonName": "count_primes",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Count Primes\n * @param {number} n\n * @return {number}\n */\nfunction countPrimes(n) {\n  // Write your code here\n\n}\n",
+      "python": "def count_primes(n):\n    \"\"\"\n    Count Primes\n    Args:\n        n (number): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int countPrimes(int n) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int countPrimes(int n) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function countPrimes(n) {\n  if (n < 3) return 0;\n  const s = new Uint8Array(n);\n  let c = 0;\n  for (let i = 2; i < n; i++) {\n    if (!s[i]) {\n      c++;\n      for (let j = i * i; j < n; j += i) s[j] = 1;\n    }\n  }\n  return c;\n}\n",
+      "python": "def count_primes(n):\n    if n < 3:\n        return 0\n    sieve = [True] * n\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(n ** 0.5) + 1):\n        if sieve[i]:\n            sieve[i * i:n:i] = [False] * len(range(i * i, n, i))\n    return sum(sieve)",
+      "explanation": "Count Primes: optimal approach runs in O(n log log n) time and O(n) space.",
+      "timeComplexity": "O(n log log n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_024",
+    "slug": "house-robber",
+    "title": "House Robber",
+    "difficulty": "Medium",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "You are a robber planning to rob houses along a street. Each house has some money; adjacent houses have linked alarms. Return the maximum amount you can rob without robbing two adjacent houses.",
+    "examples": [
+      {
+        "input": "nums = [2,7,9,3,1]",
+        "output": "12",
+        "explanation": "Rob houses 1, 3 and 5: 2 + 9 + 1 = 12."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 100",
+      "0 ≤ nums[i] ≤ 400"
+    ],
+    "functionName": "rob",
+    "pythonName": "rob",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * House Robber\n * @param {number[]} nums\n * @return {number}\n */\nfunction rob(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def rob(nums):\n    \"\"\"\n    House Robber\n    Args:\n        nums (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int rob(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int rob(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function rob(a) {\n  let p = 0, c = 0;\n  for (const x of a) [p, c] = [c, Math.max(c, p + x)];\n  return c;\n}\n",
+      "python": "def rob(nums):\n    prev = cur = 0\n    for x in nums:\n        prev, cur = cur, max(cur, prev + x)\n    return cur",
+      "explanation": "House Robber: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_025",
+    "slug": "coin-change",
+    "title": "Coin Change",
+    "difficulty": "Medium",
+    "topics": [
+      "Dynamic Programming"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an array `coins` of coin denominations and an integer `amount`, return the fewest number of coins needed to make up that amount. If it cannot be made, return -1. You have an infinite supply of each coin.",
+    "examples": [
+      {
+        "input": "coins = [1,2,5], amount = 11",
+        "output": "3",
+        "explanation": "11 = 5 + 5 + 1."
+      }
+    ],
+    "constraints": [
+      "1 ≤ coins.length ≤ 12",
+      "0 ≤ amount ≤ 10⁴"
+    ],
+    "functionName": "coinChange",
+    "pythonName": "coin_change",
+    "params": [
+      {
+        "name": "coins",
+        "type": "int[]"
+      },
+      {
+        "name": "amount",
+        "type": "int"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Coin Change\n * @param {number[]} coins\n * @param {number} amount\n * @return {number}\n */\nfunction coinChange(coins, amount) {\n  // Write your code here\n\n}\n",
+      "python": "def coin_change(coins, amount):\n    \"\"\"\n    Coin Change\n    Args:\n        coins (number[]): input\n        amount (number): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int coinChange(int[] coins, int amount) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int coinChange(vector<int>& coins, int amount) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function coinChange(coins, amount) {\n  const dp = new Array(amount + 1).fill(Infinity);\n  dp[0] = 0;\n  for (let a = 1; a <= amount; a++) for (const c of coins) if (c <= a) dp[a] = Math.min(dp[a], dp[a - c] + 1);\n  return dp[amount] === Infinity ? -1 : dp[amount];\n}\n",
+      "python": "def coin_change(coins, amount):\n    dp = [float('inf')] * (amount + 1)\n    dp[0] = 0\n    for a in range(1, amount + 1):\n        for c in coins:\n            if c <= a:\n                dp[a] = min(dp[a], dp[a - c] + 1)\n    return -1 if dp[amount] == float('inf') else dp[amount]",
+      "explanation": "Coin Change: optimal approach runs in O(amount × coins) time and O(amount) space.",
+      "timeComplexity": "O(amount × coins)",
+      "spaceComplexity": "O(amount)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_026",
+    "slug": "number-of-islands",
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "topics": [
+      "Graph",
+      "DFS",
+      "Matrix"
+    ],
+    "roles": [
+      "Software Engineer"
+    ],
+    "description": "Given an m × n 2D binary grid where 1 represents land and 0 represents water, return the number of islands. An island is surrounded by water and formed by connecting adjacent lands horizontally or vertically.",
+    "examples": [
+      {
+        "input": "grid = [[1,1,0],[0,1,0],[0,0,1]]",
+        "output": "2",
+        "explanation": "Two separate land masses."
+      }
+    ],
+    "constraints": [
+      "1 ≤ m, n ≤ 300"
+    ],
+    "functionName": "numIslands",
+    "pythonName": "num_islands",
+    "params": [
+      {
+        "name": "grid",
+        "type": "int[][]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Number of Islands\n * @param {number[][]} grid\n * @return {number}\n */\nfunction numIslands(grid) {\n  // Write your code here\n\n}\n",
+      "python": "def num_islands(grid):\n    \"\"\"\n    Number of Islands\n    Args:\n        grid (number[][]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int numIslands(int[][] grid) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int numIslands(vector<vector<int>>& grid) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function numIslands(g) {\n  const grid = g.map(r => [...r]);\n  let c = 0;\n  const dfs = (i, j) => {\n    if (i < 0 || j < 0 || i >= grid.length || j >= grid[0].length || grid[i][j] !== 1) return;\n    grid[i][j] = 0;\n    dfs(i+1,j);\n    dfs(i-1,j);\n    dfs(i,j+1);\n    dfs(i,j-1);\n  };\n  for (let i = 0; i < grid.length; i++) for (let j = 0; j < grid[0].length; j++) if (grid[i][j] === 1) {\n    c++;\n    dfs(i, j);\n  }\n  return c;\n}\n",
+      "python": "def num_islands(grid):\n    grid = [row[:] for row in grid]\n    def dfs(i, j):\n        if i < 0 or j < 0 or i >= len(grid) or j >= len(grid[0]) or grid[i][j] != 1:\n            return\n        grid[i][j] = 0\n        dfs(i + 1, j); dfs(i - 1, j); dfs(i, j + 1); dfs(i, j - 1)\n    count = 0\n    for i in range(len(grid)):\n        for j in range(len(grid[0])):\n            if grid[i][j] == 1:\n                count += 1\n                dfs(i, j)\n    return count",
+      "explanation": "Number of Islands: optimal approach runs in O(m·n) time and O(m·n) space.",
+      "timeComplexity": "O(m·n)",
+      "spaceComplexity": "O(m·n)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_027",
+    "slug": "top-k-frequent",
+    "title": "Top K Frequent Elements",
+    "difficulty": "Medium",
+    "topics": [
+      "Hash Table",
+      "Heap",
+      "Sorting"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer"
+    ],
+    "description": "Given an integer array `nums` and an integer `k`, return the `k` most frequent elements. Order the result by frequency (highest first); break ties by smaller value first.",
+    "examples": [
+      {
+        "input": "nums = [1,1,1,2,2,3], k = 2",
+        "output": "[1,2]",
+        "explanation": "1 appears 3 times and 2 appears twice."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 10⁵",
+      "k is in [1, number of unique elements]"
+    ],
+    "functionName": "topKFrequent",
+    "pythonName": "top_k_frequent",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      },
+      {
+        "name": "k",
+        "type": "int"
+      }
+    ],
+    "returnType": "int[]",
+    "starterCode": {
+      "javascript": "/**\n * Top K Frequent Elements\n * @param {number[]} nums\n * @param {number} k\n * @return {number[]}\n */\nfunction topKFrequent(nums, k) {\n  // Write your code here\n\n}\n",
+      "python": "def top_k_frequent(nums, k):\n    \"\"\"\n    Top K Frequent Elements\n    Args:\n        nums (number[]): input\n        k (number): input\n    Returns:\n        number[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[] topKFrequent(int[] nums, int k) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> topKFrequent(vector<int>& nums, int k) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function topKFrequent(nums, k) {\n  const m = new Map();\n  for (const x of nums) m.set(x, (m.get(x) || 0) + 1);\n  return [...m.entries()].sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, k).map(e => e[0]);\n}\n",
+      "python": "def top_k_frequent(nums, k):\n    from collections import Counter\n    c = Counter(nums)\n    return [v for v, _ in sorted(c.items(), key=lambda x: (-x[1], x[0]))[:k]]",
+      "explanation": "Top K Frequent Elements: optimal approach runs in O(n log n) time and O(n) space.",
+      "timeComplexity": "O(n log n)",
+      "spaceComplexity": "O(n)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_028",
+    "slug": "merge-sorted-arrays",
+    "title": "Merge Two Sorted Arrays",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Two Pointers"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given two sorted integer arrays `a` and `b`, return a single sorted array containing all elements of both.",
+    "examples": [
+      {
+        "input": "a = [1,3,5], b = [2,4,6]",
+        "output": "[1,2,3,4,5,6]",
+        "explanation": "Interleave in sorted order."
+      }
+    ],
+    "constraints": [
+      "0 ≤ a.length, b.length ≤ 10⁴"
+    ],
+    "functionName": "mergeSortedArrays",
+    "pythonName": "merge_sorted_arrays",
+    "params": [
+      {
+        "name": "a",
+        "type": "int[]"
+      },
+      {
+        "name": "b",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int[]",
+    "starterCode": {
+      "javascript": "/**\n * Merge Two Sorted Arrays\n * @param {number[]} a\n * @param {number[]} b\n * @return {number[]}\n */\nfunction mergeSortedArrays(a, b) {\n  // Write your code here\n\n}\n",
+      "python": "def merge_sorted_arrays(a, b):\n    \"\"\"\n    Merge Two Sorted Arrays\n    Args:\n        a (number[]): input\n        b (number[]): input\n    Returns:\n        number[]: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int[] mergeSortedArrays(int[] a, int[] b) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    vector<int> mergeSortedArrays(vector<int>& a, vector<int>& b) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function mergeSortedArrays(a, b) {\n  const r = [];\n  let i = 0, j = 0;\n  while (i < a.length && j < b.length) r.push(a[i] <= b[j] ? a[i++] : b[j++]);\n  return r.concat(a.slice(i), b.slice(j));\n}\n",
+      "python": "def merge_sorted_arrays(a, b):\n    i = j = 0\n    out = []\n    while i < len(a) and j < len(b):\n        if a[i] <= b[j]:\n            out.append(a[i]); i += 1\n        else:\n            out.append(b[j]); j += 1\n    return out + a[i:] + b[j:]",
+      "explanation": "Merge Two Sorted Arrays: optimal approach runs in O(n + m) time and O(n + m) space.",
+      "timeComplexity": "O(n + m)",
+      "spaceComplexity": "O(n + m)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_029",
+    "slug": "single-number",
+    "title": "Single Number",
+    "difficulty": "Easy",
+    "topics": [
+      "Bit Manipulation"
+    ],
+    "roles": [
+      "Software Engineer"
+    ],
+    "description": "Given a non-empty array of integers `nums`, every element appears twice except for one. Find that single one. Your solution should use constant extra space.",
+    "examples": [
+      {
+        "input": "nums = [4,1,2,1,2]",
+        "output": "4",
+        "explanation": "4 appears once."
+      }
+    ],
+    "constraints": [
+      "1 ≤ nums.length ≤ 3·10⁴"
+    ],
+    "functionName": "singleNumber",
+    "pythonName": "single_number",
+    "params": [
+      {
+        "name": "nums",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Single Number\n * @param {number[]} nums\n * @return {number}\n */\nfunction singleNumber(nums) {\n  // Write your code here\n\n}\n",
+      "python": "def single_number(nums):\n    \"\"\"\n    Single Number\n    Args:\n        nums (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int singleNumber(int[] nums) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int singleNumber(vector<int>& nums) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function singleNumber(a) {\n  return a.reduce((x, y) => x ^ y, 0);\n}\n",
+      "python": "def single_number(nums):\n    r = 0\n    for n in nums:\n        r ^= n\n    return r",
+      "explanation": "Single Number: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_030",
+    "slug": "power-of-two",
+    "title": "Power of Two",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "Bit Manipulation"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "Given an integer `n`, return `true` if it is a power of two. Otherwise return `false`.",
+    "examples": [
+      {
+        "input": "n = 16",
+        "output": "true",
+        "explanation": "2⁴ = 16."
+      }
+    ],
+    "constraints": [
+      "−2³¹ ≤ n ≤ 2³¹ − 1"
+    ],
+    "functionName": "isPowerOfTwo",
+    "pythonName": "is_power_of_two",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returnType": "boolean",
+    "starterCode": {
+      "javascript": "/**\n * Power of Two\n * @param {number} n\n * @return {boolean}\n */\nfunction isPowerOfTwo(n) {\n  // Write your code here\n\n}\n",
+      "python": "def is_power_of_two(n):\n    \"\"\"\n    Power of Two\n    Args:\n        n (number): input\n    Returns:\n        boolean: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public boolean isPowerOfTwo(int n) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    bool isPowerOfTwo(int n) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function isPowerOfTwo(n) {\n  return n > 0 && (n & (n - 1)) === 0;\n}\n",
+      "python": "def is_power_of_two(n):\n    return n > 0 and (n & (n - 1)) == 0",
+      "explanation": "Power of Two: optimal approach runs in O(1) time and O(1) space.",
+      "timeComplexity": "O(1)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_031",
+    "slug": "nth-fibonacci",
+    "title": "Nth Fibonacci Number",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "Dynamic Programming"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "The Fibonacci sequence starts F(0)=0, F(1)=1 and F(n)=F(n−1)+F(n−2). Given `n`, return F(n).",
+    "examples": [
+      {
+        "input": "n = 6",
+        "output": "8",
+        "explanation": "0,1,1,2,3,5,8."
+      }
+    ],
+    "constraints": [
+      "0 ≤ n ≤ 40"
+    ],
+    "functionName": "fib",
+    "pythonName": "fib",
+    "params": [
+      {
+        "name": "n",
+        "type": "int"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Nth Fibonacci Number\n * @param {number} n\n * @return {number}\n */\nfunction fib(n) {\n  // Write your code here\n\n}\n",
+      "python": "def fib(n):\n    \"\"\"\n    Nth Fibonacci Number\n    Args:\n        n (number): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int fib(int n) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int fib(int n) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function fib(n) {\n  let a = 0, b = 1;\n  for (let i = 0; i < n; i++) [a, b] = [b, a + b];\n  return a;\n}\n",
+      "python": "def fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+      "explanation": "Nth Fibonacci Number: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 15,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  },
+  {
+    "id": "cp_032",
+    "slug": "container-with-most-water",
+    "title": "Container With Most Water",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Two Pointers",
+      "Greedy"
+    ],
+    "roles": [
+      "Software Engineer",
+      "Backend Developer",
+      "Full Stack Developer",
+      "Frontend Developer",
+      "Data Analyst",
+      "Data Scientist"
+    ],
+    "description": "You are given an integer array `height` of length n representing vertical lines. Find two lines that together with the x-axis form a container holding the most water, and return that maximum area.",
+    "examples": [
+      {
+        "input": "height = [1,8,6,2,5,4,8,3,7]",
+        "output": "49",
+        "explanation": "Lines at index 1 and 8 give area 7 × 7 = 49."
+      }
+    ],
+    "constraints": [
+      "2 ≤ n ≤ 10⁵"
+    ],
+    "functionName": "maxArea",
+    "pythonName": "max_area",
+    "params": [
+      {
+        "name": "height",
+        "type": "int[]"
+      }
+    ],
+    "returnType": "int",
+    "starterCode": {
+      "javascript": "/**\n * Container With Most Water\n * @param {number[]} height\n * @return {number}\n */\nfunction maxArea(height) {\n  // Write your code here\n\n}\n",
+      "python": "def max_area(height):\n    \"\"\"\n    Container With Most Water\n    Args:\n        height (number[]): input\n    Returns:\n        number: result\n    \"\"\"\n    # Write your code here\n    pass\n",
+      "java": "import java.util.*;\n\nclass Solution {\n    public int maxArea(int[] height) {\n        // Write your code here\n\n    }\n}\n",
+      "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nclass Solution {\npublic:\n    int maxArea(vector<int>& height) {\n        // Write your code here\n\n    }\n};\n"
+    },
+    "solution": {
+      "javascript": "function maxArea(h) {\n  let l = 0, r = h.length - 1, best = 0;\n  while (l < r) {\n    best = Math.max(best, Math.min(h[l], h[r]) * (r - l));\n    if (h[l] < h[r]) l++;\n    else r--;\n  }\n  return best;\n}\n",
+      "python": "def max_area(height):\n    l, r, best = 0, len(height) - 1, 0\n    while l < r:\n        best = max(best, min(height[l], height[r]) * (r - l))\n        if height[l] < height[r]:\n            l += 1\n        else:\n            r -= 1\n    return best",
+      "explanation": "Container With Most Water: optimal approach runs in O(n) time and O(1) space.",
+      "timeComplexity": "O(n)",
+      "spaceComplexity": "O(1)"
+    },
+    "timeLimitMin": 25,
+    "hints": [
+      "Start with a brute-force approach, then look for repeated work you can avoid.",
+      "Think about which data structure gives O(1) lookups for this problem."
+    ]
+  }
+]

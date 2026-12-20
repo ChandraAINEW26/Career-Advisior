@@ -1,0 +1,1988 @@
+[
+  {
+    "id": "iq_001",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "hard",
+    "question": "Tell me about yourself.",
+    "keywords": [
+      "background",
+      "education",
+      "projects",
+      "skills",
+      "goal",
+      "passionate"
+    ],
+    "sampleAnswer": "I'm a final-year B.Tech CSE student who enjoys turning ideas into working software. I built CampusConnect, a React and Node.js event portal used by 1,200 students, and interned at Quest Global where I cut a dashboard's load time by 35%. I'm now looking for a software engineering role where I can keep learning and ship real impact.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_002",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "hard",
+    "question": "What are your key strengths?",
+    "keywords": [
+      "strength",
+      "problem solving",
+      "learn",
+      "example",
+      "team",
+      "consistent"
+    ],
+    "sampleAnswer": "My strongest trait is structured problem solving: I break a problem into small parts and test each. For example, during my internship I traced a slow page to redundant API calls and fixed it. I also learn quickly and communicate clearly with teammates.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_003",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is your biggest weakness?",
+    "keywords": [
+      "weakness",
+      "improving",
+      "feedback",
+      "steps",
+      "aware",
+      "progress"
+    ],
+    "sampleAnswer": "I used to over-polish before sharing work, which slowed feedback. I now share early drafts, set time-boxes for tasks and ask for review sooner, which has made me faster and my work better.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_004",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Why are you interested in this role?",
+    "keywords": [
+      "interest",
+      "skills match",
+      "growth",
+      "company",
+      "learn",
+      "contribute"
+    ],
+    "sampleAnswer": "The role matches my skills in building web applications and lets me work on real products at scale. I want a team where I can learn from senior engineers while contributing from day one.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_005",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Where do you see yourself in three years?",
+    "keywords": [
+      "growth",
+      "goal",
+      "skills",
+      "responsibility",
+      "contribute",
+      "mentor"
+    ],
+    "sampleAnswer": "In three years I see myself as a confident engineer owning features end-to-end, mentoring newer joiners and having deepened my expertise in system design and cloud technologies.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_006",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "hard",
+    "question": "Describe a challenge you faced and how you handled it.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result",
+      "learned",
+      "challenge"
+    ],
+    "sampleAnswer": "In my final-year project our face-recognition accuracy was only 70%. I researched better preprocessing, collected more varied data and tuned the model, raising accuracy to 94%. I learned to measure first and iterate systematically.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_007",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you handle tight deadlines?",
+    "keywords": [
+      "prioritise",
+      "plan",
+      "communicate",
+      "focus",
+      "scope",
+      "deadline"
+    ],
+    "sampleAnswer": "I prioritise by impact, break the work into milestones, communicate early if scope needs trimming and avoid multitasking. This helped me deliver our college hackathon prototype in 36 hours.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_008",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Tell me about a time you worked in a team.",
+    "keywords": [
+      "team",
+      "role",
+      "collaboration",
+      "communication",
+      "result",
+      "conflict"
+    ],
+    "sampleAnswer": "In a four-member project team I owned the backend. We held short daily syncs, split tasks on a board and reviewed each other's code, delivering the project a week early.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_009",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you handle disagreement with a teammate?",
+    "keywords": [
+      "listen",
+      "respect",
+      "data",
+      "compromise",
+      "goal",
+      "communicate"
+    ],
+    "sampleAnswer": "I listen first to understand their reasoning, then share mine with data or examples. If we still differ I suggest a small experiment or ask a mentor, keeping the team goal central.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_010",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Why should we hire you?",
+    "keywords": [
+      "skills",
+      "value",
+      "eager",
+      "fit",
+      "contribute",
+      "learn"
+    ],
+    "sampleAnswer": "I combine solid fundamentals, hands-on project and internship experience, and a strong drive to learn. I will ramp up quickly, take ownership and bring a positive team attitude.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_011",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What motivates you at work?",
+    "keywords": [
+      "motivation",
+      "impact",
+      "learning",
+      "users",
+      "challenge",
+      "growth"
+    ],
+    "sampleAnswer": "I am motivated by building things people actually use, solving challenging problems and continuously learning. Seeing students use CampusConnect every day kept me going.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_012",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Tell me about a failure and what you learned.",
+    "keywords": [
+      "failure",
+      "ownership",
+      "learned",
+      "improved",
+      "action",
+      "reflection"
+    ],
+    "sampleAnswer": "I once missed a project milestone because I underestimated integration work. I took ownership, informed the team, and since then I add buffers and integrate early. We have not missed a deadline since.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_013",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Describe a time you showed leadership.",
+    "keywords": [
+      "leadership",
+      "initiative",
+      "guide",
+      "decision",
+      "team",
+      "outcome"
+    ],
+    "sampleAnswer": "I led our hackathon team by dividing the work by strengths, setting checkpoints and unblocking teammates. We finished in the top 5 of 120 teams.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_014",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you respond to criticism?",
+    "keywords": [
+      "feedback",
+      "listen",
+      "improve",
+      "professional",
+      "action",
+      "growth"
+    ],
+    "sampleAnswer": "I treat feedback as a free lesson. I listen without defending, clarify specifics and act on them. After a code review pointed out weak naming, I adopted a naming checklist.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_015",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Why do you want to work for our company?",
+    "keywords": [
+      "research",
+      "values",
+      "product",
+      "culture",
+      "growth",
+      "contribute"
+    ],
+    "sampleAnswer": "I admire your products and engineering culture, especially your focus on quality and learning. I researched your recent launches and believe my skills can contribute while I grow.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_016",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What are your salary expectations?",
+    "keywords": [
+      "research",
+      "range",
+      "flexible",
+      "market",
+      "value",
+      "growth"
+    ],
+    "sampleAnswer": "Based on my research of market rates for freshers with my skills, I expect a range aligned with the role, but I am flexible and more interested in learning and growth opportunities.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_017",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Are you willing to relocate?",
+    "keywords": [
+      "flexible",
+      "relocate",
+      "open",
+      "commitment",
+      "logistics"
+    ],
+    "sampleAnswer": "Yes, I am open to relocation. I am excited to move to where the work and learning opportunities are, and can start as per the company timeline.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_018",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you learn new technologies quickly?",
+    "keywords": [
+      "learning",
+      "documentation",
+      "practice",
+      "project",
+      "mentor",
+      "approach"
+    ],
+    "sampleAnswer": "I start with official documentation, build a small project to apply it and ask for feedback. I picked up React in three weeks by building a portfolio app.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_019",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you prioritise multiple tasks?",
+    "keywords": [
+      "prioritise",
+      "urgent",
+      "important",
+      "plan",
+      "communicate",
+      "tools"
+    ],
+    "sampleAnswer": "I list tasks, rank them by urgency and impact, estimate effort, and communicate trade-offs to stakeholders. I use a simple Kanban board to stay organised.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_020",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you work under pressure?",
+    "keywords": [
+      "calm",
+      "plan",
+      "focus",
+      "breaks",
+      "prioritise",
+      "support"
+    ],
+    "sampleAnswer": "I stay calm, focus on what is in my control, break the problem down and ask for help early. Pressure tends to sharpen my focus when I have a clear plan.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_021",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is your proudest achievement?",
+    "keywords": [
+      "achievement",
+      "impact",
+      "effort",
+      "result",
+      "metric",
+      "pride"
+    ],
+    "sampleAnswer": "Building CampusConnect from scratch and seeing 1,200 students use it. I handled design, development and deployment, and the event attendance rose by 40%.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_022",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Describe a conflict with a team member and how you resolved it.",
+    "keywords": [
+      "conflict",
+      "resolve",
+      "communicate",
+      "empathy",
+      "outcome",
+      "learned"
+    ],
+    "sampleAnswer": "A teammate and I disagreed on the database schema. We listed the trade-offs, tested both approaches on sample data, and picked the one that scaled better.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_023",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Do you have any questions for us?",
+    "keywords": [
+      "questions",
+      "team",
+      "growth",
+      "culture",
+      "expectations",
+      "onboarding"
+    ],
+    "sampleAnswer": "Yes — what does success look like in the first 90 days, how does the team approach mentoring new joiners, and what are the biggest challenges the team is solving this year?",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_024",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Describe your ideal work environment.",
+    "keywords": [
+      "collaborative",
+      "learning",
+      "feedback",
+      "respect",
+      "flexible",
+      "impact"
+    ],
+    "sampleAnswer": "A collaborative, supportive team that values learning, gives regular feedback and gives engineers ownership of meaningful problems.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_025",
+    "category": "hr",
+    "role": "General",
+    "topic": "Behavioural",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you stay updated with industry trends?",
+    "keywords": [
+      "blogs",
+      "communities",
+      "courses",
+      "projects",
+      "newsletters",
+      "practice"
+    ],
+    "sampleAnswer": "I follow engineering blogs and newsletters, take online courses, participate in developer communities and build small side projects to try new ideas.",
+    "tips": "Use the STAR method: Situation, Task, Action, Result. Keep it to 60–90 seconds.",
+    "expectedDurationSec": 90
+  },
+  {
+    "id": "iq_026",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is the difference between an array and a linked list?",
+    "keywords": [
+      "contiguous",
+      "index",
+      "insertion",
+      "deletion",
+      "memory",
+      "O(1)",
+      "O(n)"
+    ],
+    "sampleAnswer": "Arrays store elements contiguously and allow O(1) indexed access but costly insertions/deletions; linked lists use nodes with pointers, giving O(1) insertion at a known node but O(n) access.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_027",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain the difference between a stack and a queue.",
+    "keywords": [
+      "LIFO",
+      "FIFO",
+      "push",
+      "pop",
+      "enqueue",
+      "dequeue"
+    ],
+    "sampleAnswer": "A stack is LIFO — push and pop at one end; a queue is FIFO — enqueue at the rear and dequeue from the front. Stacks suit undo and recursion; queues suit scheduling and BFS.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_028",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How does a hash map work internally?",
+    "keywords": [
+      "hash function",
+      "bucket",
+      "collision",
+      "chaining",
+      "load factor",
+      "O(1)"
+    ],
+    "sampleAnswer": "A hash function maps a key to a bucket index. Collisions are resolved by chaining or open addressing; resizing based on load factor keeps average operations O(1).",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_029",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is a binary search tree and what is its time complexity?",
+    "keywords": [
+      "left",
+      "right",
+      "ordered",
+      "O(log n)",
+      "balanced",
+      "traversal"
+    ],
+    "sampleAnswer": "A BST keeps smaller keys in the left subtree and larger in the right. Search, insert and delete are O(log n) when balanced but O(n) in the worst case.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_030",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Explain Big-O notation with examples.",
+    "keywords": [
+      "upper bound",
+      "growth",
+      "O(1)",
+      "O(n)",
+      "O(n log n)",
+      "worst case"
+    ],
+    "sampleAnswer": "Big-O describes how runtime or space grows with input size. Index access is O(1), linear scan O(n), merge sort O(n log n), nested loops O(n²).",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_031",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Compare quicksort and mergesort.",
+    "keywords": [
+      "pivot",
+      "divide",
+      "O(n log n)",
+      "stable",
+      "in-place",
+      "worst case"
+    ],
+    "sampleAnswer": "Both are divide and conquer with O(n log n) average. Quicksort is in-place but O(n²) worst case and unstable; mergesort is stable with guaranteed O(n log n) but needs O(n) extra space.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_032",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "When would you use recursion instead of iteration?",
+    "keywords": [
+      "base case",
+      "stack",
+      "tree",
+      "divide",
+      "readability",
+      "overhead"
+    ],
+    "sampleAnswer": "Recursion fits naturally for trees, graphs and divide-and-conquer problems. It needs a base case and uses call stack space, so deep recursion may need an iterative or memoised version.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_033",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is dynamic programming?",
+    "keywords": [
+      "overlapping subproblems",
+      "optimal substructure",
+      "memoization",
+      "tabulation"
+    ],
+    "sampleAnswer": "Dynamic programming solves problems with overlapping subproblems and optimal substructure by storing sub-results using memoisation or tabulation, e.g. Fibonacci, knapsack.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_034",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain BFS and DFS and when to use each.",
+    "keywords": [
+      "queue",
+      "stack",
+      "shortest path",
+      "level",
+      "graph",
+      "traversal"
+    ],
+    "sampleAnswer": "BFS uses a queue and explores level by level, ideal for shortest paths in unweighted graphs; DFS uses a stack/recursion, going deep first, useful for cycle detection and topological sort.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_035",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is a heap and where is it used?",
+    "keywords": [
+      "priority queue",
+      "min-heap",
+      "max-heap",
+      "O(log n)",
+      "complete tree"
+    ],
+    "sampleAnswer": "A heap is a complete binary tree satisfying the heap property. It backs priority queues, enabling O(log n) insert and extract-min/max, used in scheduling and Top-K problems.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_036",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Operating Systems",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the difference between a process and a thread?",
+    "keywords": [
+      "memory",
+      "address space",
+      "lightweight",
+      "context switch",
+      "shared"
+    ],
+    "sampleAnswer": "A process has its own address space; threads share a process's memory and are lighter to create and switch, but need synchronisation to avoid races.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_037",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Operating Systems",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is a deadlock and how can it be prevented?",
+    "keywords": [
+      "mutual exclusion",
+      "hold and wait",
+      "no preemption",
+      "circular wait"
+    ],
+    "sampleAnswer": "Deadlock occurs when processes wait on each other forever. It needs mutual exclusion, hold-and-wait, no preemption and circular wait; breaking any one — e.g. ordering resource acquisition — prevents it.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_038",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Operating Systems",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain virtual memory and paging.",
+    "keywords": [
+      "page table",
+      "frame",
+      "page fault",
+      "swap",
+      "address translation"
+    ],
+    "sampleAnswer": "Virtual memory lets processes use more memory than physically available by mapping virtual pages to frames via page tables; page faults load pages from disk on demand.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_039",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Operating Systems",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is the difference between a mutex and a semaphore?",
+    "keywords": [
+      "ownership",
+      "binary",
+      "counting",
+      "lock",
+      "signal",
+      "synchronisation"
+    ],
+    "sampleAnswer": "A mutex is a lock owned by the thread that acquired it; a semaphore is a counter that controls access to multiple resources and can be signalled by any thread.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_040",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Operating Systems",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Describe common CPU scheduling algorithms.",
+    "keywords": [
+      "FCFS",
+      "round robin",
+      "priority",
+      "SJF",
+      "preemptive",
+      "starvation"
+    ],
+    "sampleAnswer": "FCFS is simple but causes convoy effects; SJF minimises average wait; round robin gives fair time slices; priority scheduling risks starvation, mitigated by ageing.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_041",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DBMS",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What are ACID properties?",
+    "keywords": [
+      "atomicity",
+      "consistency",
+      "isolation",
+      "durability",
+      "transaction"
+    ],
+    "sampleAnswer": "Atomicity: all-or-nothing; Consistency: valid state to valid state; Isolation: concurrent transactions do not interfere; Durability: committed data survives failures.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_042",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DBMS",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is normalisation and why is it used?",
+    "keywords": [
+      "1NF",
+      "2NF",
+      "3NF",
+      "redundancy",
+      "anomaly",
+      "dependency"
+    ],
+    "sampleAnswer": "Normalisation organises tables to reduce redundancy and update anomalies through normal forms (1NF, 2NF, 3NF, BCNF), at the cost of more joins.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_043",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DBMS",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Explain indexes and their trade-offs.",
+    "keywords": [
+      "B-tree",
+      "lookup",
+      "write overhead",
+      "selectivity",
+      "query speed"
+    ],
+    "sampleAnswer": "Indexes (usually B-trees) speed up lookups and sorts but slow writes and use storage. Index selective columns used in WHERE and JOIN clauses.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_044",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DBMS",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain different types of SQL joins.",
+    "keywords": [
+      "inner",
+      "left",
+      "right",
+      "full",
+      "cross",
+      "matching"
+    ],
+    "sampleAnswer": "INNER returns matching rows; LEFT returns all left rows plus matches; RIGHT the reverse; FULL returns all rows from both; CROSS gives the Cartesian product.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_045",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DBMS",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "SQL vs NoSQL: how do you choose?",
+    "keywords": [
+      "schema",
+      "scalability",
+      "transactions",
+      "joins",
+      "document",
+      "flexibility"
+    ],
+    "sampleAnswer": "SQL suits structured data and strong consistency with joins; NoSQL offers flexible schemas and horizontal scaling. Choose based on access patterns and consistency needs.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_046",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DBMS",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What are transaction isolation levels?",
+    "keywords": [
+      "read uncommitted",
+      "read committed",
+      "repeatable read",
+      "serializable",
+      "dirty read"
+    ],
+    "sampleAnswer": "They trade consistency vs concurrency: read uncommitted allows dirty reads; read committed prevents them; repeatable read prevents non-repeatable reads; serializable prevents phantoms.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_047",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Computer Networks",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is the difference between TCP and UDP?",
+    "keywords": [
+      "connection",
+      "reliable",
+      "handshake",
+      "ordering",
+      "speed",
+      "streaming"
+    ],
+    "sampleAnswer": "TCP is connection-oriented, reliable and ordered with congestion control; UDP is connectionless and faster with no guarantees, used for streaming and gaming.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_048",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Computer Networks",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What happens when you type a URL into a browser?",
+    "keywords": [
+      "DNS",
+      "TCP",
+      "TLS",
+      "HTTP",
+      "render",
+      "server"
+    ],
+    "sampleAnswer": "The browser resolves DNS, opens a TCP connection (and TLS handshake for HTTPS), sends an HTTP request, receives the response, then parses HTML/CSS/JS and renders the page.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_049",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Computer Networks",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the difference between HTTP and HTTPS?",
+    "keywords": [
+      "TLS",
+      "encryption",
+      "certificate",
+      "integrity",
+      "port 443"
+    ],
+    "sampleAnswer": "HTTPS is HTTP over TLS: it encrypts traffic, authenticates the server via certificates and protects integrity, using port 443.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_050",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Computer Networks",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is REST and what makes an API RESTful?",
+    "keywords": [
+      "stateless",
+      "resources",
+      "HTTP verbs",
+      "uniform interface",
+      "JSON"
+    ],
+    "sampleAnswer": "REST models resources with URLs and uses HTTP verbs (GET/POST/PUT/DELETE), statelessness, a uniform interface and standard status codes, typically exchanging JSON.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_051",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "OOP",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain the four pillars of OOP.",
+    "keywords": [
+      "encapsulation",
+      "abstraction",
+      "inheritance",
+      "polymorphism"
+    ],
+    "sampleAnswer": "Encapsulation bundles data and methods; abstraction hides complexity; inheritance reuses behaviour; polymorphism lets one interface have many implementations.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_052",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "OOP",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the difference between abstract class and interface?",
+    "keywords": [
+      "implementation",
+      "multiple inheritance",
+      "contract",
+      "state",
+      "default methods"
+    ],
+    "sampleAnswer": "An abstract class can hold state and partial implementation for related classes; an interface defines a contract a class can combine with many others.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_053",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "OOP",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Explain method overloading vs overriding.",
+    "keywords": [
+      "compile time",
+      "runtime",
+      "signature",
+      "polymorphism",
+      "subclass"
+    ],
+    "sampleAnswer": "Overloading: same name, different parameters resolved at compile time. Overriding: a subclass redefines a parent method, resolved at runtime.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_054",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "OOP",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What are the SOLID principles?",
+    "keywords": [
+      "single responsibility",
+      "open closed",
+      "liskov",
+      "interface segregation",
+      "dependency inversion"
+    ],
+    "sampleAnswer": "SRP, Open/Closed, Liskov Substitution, Interface Segregation and Dependency Inversion — guidelines that make object-oriented code maintainable and testable.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_055",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "OOP",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is the difference between composition and inheritance?",
+    "keywords": [
+      "has-a",
+      "is-a",
+      "coupling",
+      "flexibility",
+      "reuse"
+    ],
+    "sampleAnswer": "Inheritance models \"is-a\" and couples classes tightly; composition models \"has-a\" and is more flexible. Prefer composition unless there is a true is-a relationship.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_056",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is a closure in JavaScript?",
+    "keywords": [
+      "lexical scope",
+      "function",
+      "private",
+      "variable",
+      "outer"
+    ],
+    "sampleAnswer": "A closure is a function that remembers variables from its lexical scope even after the outer function has returned — useful for data privacy and callbacks.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_057",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain the JavaScript event loop.",
+    "keywords": [
+      "call stack",
+      "queue",
+      "microtask",
+      "async",
+      "single thread"
+    ],
+    "sampleAnswer": "JavaScript is single threaded; the event loop moves callbacks from the task and microtask queues onto the call stack when it is empty, enabling async behaviour.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_058",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is the virtual DOM in React?",
+    "keywords": [
+      "diff",
+      "reconciliation",
+      "render",
+      "performance",
+      "update"
+    ],
+    "sampleAnswer": "React keeps an in-memory representation of the UI, diffs it against the previous version and applies minimal real-DOM updates, improving performance and developer experience.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_059",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the difference between state and props?",
+    "keywords": [
+      "immutable",
+      "component",
+      "local",
+      "parent",
+      "re-render"
+    ],
+    "sampleAnswer": "Props are read-only inputs passed from a parent; state is internal, mutable data owned by a component whose change triggers a re-render.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_060",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is CORS and why does it exist?",
+    "keywords": [
+      "origin",
+      "browser",
+      "headers",
+      "same-origin",
+      "preflight"
+    ],
+    "sampleAnswer": "CORS is a browser mechanism that restricts cross-origin requests unless the server allows them through headers such as Access-Control-Allow-Origin.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_061",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How does authentication with JWT work?",
+    "keywords": [
+      "token",
+      "signature",
+      "claims",
+      "stateless",
+      "expiry",
+      "header"
+    ],
+    "sampleAnswer": "After login the server issues a signed token containing claims; the client sends it with each request and the server verifies the signature and expiry without server-side session storage.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_062",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "System Design",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How would you design a URL shortener?",
+    "keywords": [
+      "hash",
+      "database",
+      "redirect",
+      "cache",
+      "scale",
+      "collision"
+    ],
+    "sampleAnswer": "Generate a unique short key (base62 of an ID/counter), store key→URL in a database, serve redirects via cache for hot keys, handle collisions and scale with sharding and CDNs.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_063",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "System Design",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is caching and where would you use it?",
+    "keywords": [
+      "latency",
+      "TTL",
+      "invalidation",
+      "Redis",
+      "hit rate",
+      "CDN"
+    ],
+    "sampleAnswer": "Caching stores frequently used data closer to the consumer to cut latency and load — browser, CDN, application (Redis) and DB-level — with TTLs and invalidation strategies.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_064",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "System Design",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is load balancing?",
+    "keywords": [
+      "distribute",
+      "round robin",
+      "health check",
+      "availability",
+      "scale"
+    ],
+    "sampleAnswer": "A load balancer distributes requests across servers using strategies like round robin or least connections, improving availability and scalability with health checks.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_065",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "System Design",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain the CAP theorem.",
+    "keywords": [
+      "consistency",
+      "availability",
+      "partition tolerance",
+      "trade-off"
+    ],
+    "sampleAnswer": "In a distributed system facing network partitions you must choose between consistency and availability; you cannot guarantee all three of CAP simultaneously.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_066",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Git",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Merge vs rebase in Git — what is the difference?",
+    "keywords": [
+      "history",
+      "linear",
+      "conflict",
+      "commit",
+      "branch"
+    ],
+    "sampleAnswer": "Merge joins branches with a merge commit preserving history; rebase replays commits onto another base for a linear history but rewrites commits, so avoid on shared branches.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_067",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Testing",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Unit tests vs integration tests?",
+    "keywords": [
+      "isolation",
+      "mock",
+      "components",
+      "speed",
+      "coverage"
+    ],
+    "sampleAnswer": "Unit tests verify a small piece in isolation with mocks and are fast; integration tests verify components working together, catching wiring issues but running slower.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_068",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Cloud",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is Docker and how is it different from a virtual machine?",
+    "keywords": [
+      "container",
+      "image",
+      "kernel",
+      "lightweight",
+      "isolation"
+    ],
+    "sampleAnswer": "Docker packages apps into containers sharing the host kernel — lighter and faster to start than VMs, which include a full guest OS.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_069",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Web",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "What is the difference between processes synchronous and asynchronous programming?",
+    "keywords": [
+      "blocking",
+      "non-blocking",
+      "callback",
+      "promise",
+      "concurrency"
+    ],
+    "sampleAnswer": "Synchronous code blocks until each task finishes; asynchronous code starts a task and continues, handling the result later via callbacks, promises or async/await.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_070",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Security",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you secure a web application?",
+    "keywords": [
+      "validation",
+      "authentication",
+      "HTTPS",
+      "XSS",
+      "SQL injection",
+      "least privilege"
+    ],
+    "sampleAnswer": "Validate and sanitise input, use parameterised queries, hash passwords, enforce HTTPS and authentication/authorisation, set security headers and follow least privilege.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_071",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "DSA",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the time complexity of searching in a sorted array?",
+    "keywords": [
+      "binary search",
+      "O(log n)",
+      "mid",
+      "divide"
+    ],
+    "sampleAnswer": "Binary search takes O(log n) by repeatedly halving the search range using the middle element of the sorted array.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_072",
+    "category": "technical",
+    "role": "Software Engineer",
+    "topic": "Core CS",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "Explain garbage collection.",
+    "keywords": [
+      "heap",
+      "reachability",
+      "mark and sweep",
+      "memory leak",
+      "automatic"
+    ],
+    "sampleAnswer": "Garbage collection automatically reclaims memory of objects that are no longer reachable, e.g. via mark-and-sweep or generational collectors, reducing leaks and manual memory management.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_073",
+    "category": "role",
+    "role": "Software Engineer",
+    "topic": "Software Engineer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Walk me through a project where you identified a problem and came up with a solution.",
+    "keywords": [
+      "problem",
+      "design",
+      "implementation",
+      "impact",
+      "tech stack",
+      "learned"
+    ],
+    "sampleAnswer": "In CampusConnect, event registrations were slow at peak. I profiled the API, added indexing and caching, and reduced response time from 1.8s to 300ms.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_074",
+    "category": "role",
+    "role": "Software Engineer",
+    "topic": "Software Engineer",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you approach debugging a production issue?",
+    "keywords": [
+      "logs",
+      "reproduce",
+      "hypothesis",
+      "rollback",
+      "root cause",
+      "monitoring"
+    ],
+    "sampleAnswer": "I check logs and metrics, reproduce the issue, form hypotheses, isolate the root cause, ship a minimal fix or rollback and add tests or alerts to prevent recurrence.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_075",
+    "category": "role",
+    "role": "Software Engineer",
+    "topic": "Software Engineer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you ensure code quality in your projects?",
+    "keywords": [
+      "reviews",
+      "tests",
+      "linting",
+      "CI",
+      "readability",
+      "refactoring"
+    ],
+    "sampleAnswer": "I follow code reviews, write unit tests, use linters and CI checks and keep functions small and readable.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_076",
+    "category": "role",
+    "role": "Software Engineer",
+    "topic": "Software Engineer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How would you design a REST API for a to-do application?",
+    "keywords": [
+      "resources",
+      "endpoints",
+      "HTTP verbs",
+      "status codes",
+      "auth",
+      "validation"
+    ],
+    "sampleAnswer": "Resources: /todos with GET, POST, PUT/PATCH and DELETE, proper status codes, validation, authentication and pagination.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_077",
+    "category": "role",
+    "role": "Software Engineer",
+    "topic": "Software Engineer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Describe a time you optimised the performance of an application.",
+    "keywords": [
+      "profiling",
+      "bottleneck",
+      "metrics",
+      "caching",
+      "improvement",
+      "result"
+    ],
+    "sampleAnswer": "I profiled a slow dashboard, removed redundant API calls and memoised heavy computations, cutting load time by 35%.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_078",
+    "category": "role",
+    "role": "Software Engineer",
+    "topic": "Software Engineer",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you decide between SQL and NoSQL for a new feature?",
+    "keywords": [
+      "data model",
+      "consistency",
+      "scale",
+      "queries",
+      "trade-offs"
+    ],
+    "sampleAnswer": "I look at the data shape, consistency needs, query patterns and scale: relational for structured, transactional data; NoSQL for flexible or massive write-heavy workloads.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_079",
+    "category": "role",
+    "role": "Product Manager",
+    "topic": "Product Manager",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How would you prioritise features for a new product?",
+    "keywords": [
+      "impact",
+      "effort",
+      "RICE",
+      "user needs",
+      "data",
+      "stakeholders"
+    ],
+    "sampleAnswer": "I would use a framework like RICE, balancing user impact, reach, confidence and effort, validated with user research and stakeholder input.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_080",
+    "category": "role",
+    "role": "Product Manager",
+    "topic": "Product Manager",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Tell me about a product you love and how you would improve it.",
+    "keywords": [
+      "user",
+      "pain point",
+      "metric",
+      "solution",
+      "trade-offs"
+    ],
+    "sampleAnswer": "I would pick a product, identify a user segment and pain point, propose a focused improvement and define the success metric.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_081",
+    "category": "role",
+    "role": "Product Manager",
+    "topic": "Product Manager",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you measure the success of a feature?",
+    "keywords": [
+      "metrics",
+      "adoption",
+      "retention",
+      "north star",
+      "A/B test",
+      "goal"
+    ],
+    "sampleAnswer": "I define goals up front, track adoption, engagement and retention metrics, and use A/B tests to attribute impact.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_082",
+    "category": "role",
+    "role": "Product Manager",
+    "topic": "Product Manager",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How would you handle conflicting stakeholder priorities?",
+    "keywords": [
+      "align",
+      "data",
+      "trade-offs",
+      "communicate",
+      "goals"
+    ],
+    "sampleAnswer": "I align everyone on shared goals, present trade-offs with data, and make a transparent decision documenting the rationale.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_083",
+    "category": "role",
+    "role": "Product Manager",
+    "topic": "Product Manager",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Describe how you would run user research for a new idea.",
+    "keywords": [
+      "interviews",
+      "survey",
+      "hypothesis",
+      "insights",
+      "validate"
+    ],
+    "sampleAnswer": "Form hypotheses, run user interviews and surveys, synthesise insights and validate with prototypes before building.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_084",
+    "category": "role",
+    "role": "Product Manager",
+    "topic": "Product Manager",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How would you write a product requirements document?",
+    "keywords": [
+      "problem",
+      "goals",
+      "user stories",
+      "scope",
+      "metrics",
+      "acceptance"
+    ],
+    "sampleAnswer": "State the problem, goals and non-goals, user stories, scope, acceptance criteria and success metrics, keeping it concise and collaborative.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_085",
+    "category": "role",
+    "role": "UI/UX Designer",
+    "topic": "UI/UX Designer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Walk me through your design process.",
+    "keywords": [
+      "research",
+      "define",
+      "ideate",
+      "prototype",
+      "test",
+      "iterate"
+    ],
+    "sampleAnswer": "Research users, define the problem, ideate, prototype in Figma, test with users and iterate on feedback.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_086",
+    "category": "role",
+    "role": "UI/UX Designer",
+    "topic": "UI/UX Designer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you incorporate user feedback into your designs?",
+    "keywords": [
+      "usability testing",
+      "feedback",
+      "iterate",
+      "prioritise",
+      "data"
+    ],
+    "sampleAnswer": "I run usability tests, cluster feedback into themes, prioritise by severity and impact, and iterate on prototypes.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_087",
+    "category": "role",
+    "role": "UI/UX Designer",
+    "topic": "UI/UX Designer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you ensure accessibility in your designs?",
+    "keywords": [
+      "contrast",
+      "WCAG",
+      "keyboard",
+      "labels",
+      "screen reader"
+    ],
+    "sampleAnswer": "I follow WCAG: sufficient colour contrast, keyboard navigation, clear labels, focus states and alt text, testing with assistive tools.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_088",
+    "category": "role",
+    "role": "UI/UX Designer",
+    "topic": "UI/UX Designer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Describe a time you resolved a design disagreement.",
+    "keywords": [
+      "stakeholders",
+      "data",
+      "prototype",
+      "compromise",
+      "user-centred"
+    ],
+    "sampleAnswer": "I used a quick prototype and user testing to compare options so the decision was driven by evidence.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_089",
+    "category": "role",
+    "role": "UI/UX Designer",
+    "topic": "UI/UX Designer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the difference between UX and UI design?",
+    "keywords": [
+      "experience",
+      "interface",
+      "flow",
+      "visual",
+      "usability"
+    ],
+    "sampleAnswer": "UX focuses on the overall experience and flows; UI focuses on the visual and interactive elements — both work together for usable products.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_090",
+    "category": "role",
+    "role": "UI/UX Designer",
+    "topic": "UI/UX Designer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you build and maintain a design system?",
+    "keywords": [
+      "components",
+      "tokens",
+      "consistency",
+      "documentation",
+      "scale"
+    ],
+    "sampleAnswer": "Create reusable components and design tokens, document usage, version changes and align with developers for consistency at scale.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_091",
+    "category": "role",
+    "role": "Data Analyst",
+    "topic": "Data Analyst",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you clean a messy dataset?",
+    "keywords": [
+      "missing values",
+      "duplicates",
+      "outliers",
+      "validation",
+      "consistency"
+    ],
+    "sampleAnswer": "Profile the data, handle missing values and duplicates, fix types, treat outliers and validate against business rules.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_092",
+    "category": "role",
+    "role": "Data Analyst",
+    "topic": "Data Analyst",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Explain how you would find the top 5 products by revenue using SQL.",
+    "keywords": [
+      "GROUP BY",
+      "SUM",
+      "ORDER BY",
+      "LIMIT",
+      "JOIN"
+    ],
+    "sampleAnswer": "SELECT product, SUM(revenue) FROM sales GROUP BY product ORDER BY SUM(revenue) DESC LIMIT 5.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_093",
+    "category": "role",
+    "role": "Data Analyst",
+    "topic": "Data Analyst",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you choose the right chart for a dataset?",
+    "keywords": [
+      "comparison",
+      "trend",
+      "distribution",
+      "audience",
+      "clarity"
+    ],
+    "sampleAnswer": "Match the chart to the question: lines for trends, bars for comparisons, histograms for distributions, keeping it simple for the audience.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_094",
+    "category": "role",
+    "role": "Data Analyst",
+    "topic": "Data Analyst",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is the difference between correlation and causation?",
+    "keywords": [
+      "relationship",
+      "confounding",
+      "experiment",
+      "inference"
+    ],
+    "sampleAnswer": "Correlation shows variables move together; causation means one causes the other, which needs experiments or causal analysis to establish.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_095",
+    "category": "role",
+    "role": "Data Analyst",
+    "topic": "Data Analyst",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Describe a time your analysis influenced a decision.",
+    "keywords": [
+      "insight",
+      "recommendation",
+      "impact",
+      "stakeholders",
+      "data"
+    ],
+    "sampleAnswer": "I analysed event attendance data and recommended weekend slots, which increased attendance by 25%.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_096",
+    "category": "role",
+    "role": "Data Analyst",
+    "topic": "Data Analyst",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What is A/B testing and how do you interpret results?",
+    "keywords": [
+      "control",
+      "variant",
+      "significance",
+      "sample size",
+      "p-value"
+    ],
+    "sampleAnswer": "Randomly split users into control and variant, measure a metric and use statistical significance with an adequate sample size to decide.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_097",
+    "category": "role",
+    "role": "Frontend Developer",
+    "topic": "Frontend Developer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you optimise the performance of a React application?",
+    "keywords": [
+      "memoisation",
+      "code splitting",
+      "lazy loading",
+      "virtualisation",
+      "profiling"
+    ],
+    "sampleAnswer": "Use React.memo/useMemo, code splitting and lazy loading, list virtualisation and profiling to find bottlenecks.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_098",
+    "category": "role",
+    "role": "Frontend Developer",
+    "topic": "Frontend Developer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "Explain the CSS box model and flexbox vs grid.",
+    "keywords": [
+      "margin",
+      "border",
+      "padding",
+      "content",
+      "one-dimensional",
+      "two-dimensional"
+    ],
+    "sampleAnswer": "The box model is content, padding, border and margin. Flexbox lays out in one dimension; Grid handles two-dimensional layouts.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_099",
+    "category": "role",
+    "role": "Frontend Developer",
+    "topic": "Frontend Developer",
+    "level": "fresher",
+    "difficulty": "medium",
+    "question": "How do you manage state in a large React application?",
+    "keywords": [
+      "context",
+      "redux",
+      "zustand",
+      "server state",
+      "colocation"
+    ],
+    "sampleAnswer": "Keep state local where possible, lift when shared, use Context or a store like Redux/Zustand for global state and a data-fetching library for server state.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_100",
+    "category": "role",
+    "role": "Frontend Developer",
+    "topic": "Frontend Developer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you make a website responsive?",
+    "keywords": [
+      "media queries",
+      "flexible layout",
+      "mobile first",
+      "breakpoints",
+      "images"
+    ],
+    "sampleAnswer": "Use a mobile-first approach with fluid layouts, flexbox/grid, media queries and responsive images.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_101",
+    "category": "role",
+    "role": "Frontend Developer",
+    "topic": "Frontend Developer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "What are Web Vitals and why do they matter?",
+    "keywords": [
+      "LCP",
+      "CLS",
+      "INP",
+      "user experience",
+      "SEO"
+    ],
+    "sampleAnswer": "Core Web Vitals (LCP, INP, CLS) measure loading, interactivity and visual stability, affecting user experience and SEO.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  },
+  {
+    "id": "iq_102",
+    "category": "role",
+    "role": "Frontend Developer",
+    "topic": "Frontend Developer",
+    "level": "fresher",
+    "difficulty": "easy",
+    "question": "How do you test a frontend component?",
+    "keywords": [
+      "unit",
+      "testing library",
+      "user behaviour",
+      "mock",
+      "accessibility"
+    ],
+    "sampleAnswer": "Use React Testing Library to test behaviour as users see it, mock network calls and check accessibility.",
+    "tips": "Define the concept, give a short example, and mention trade-offs or complexity.",
+    "expectedDurationSec": 120
+  }
+]

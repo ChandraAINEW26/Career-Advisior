@@ -1,0 +1,58 @@
+[
+  {
+    "id": "mr_001",
+    "requesterUserId": "u_002",
+    "requesterName": "Divya S.",
+    "requesterHeadline": "Frontend Developer · Fresher",
+    "recipientUserId": "u_001",
+    "mentorId": null,
+    "message": "Hi Arjun, could you guide me on frontend interviews?",
+    "status": "pending",
+    "createdAt": "2026-12-19T03:30:00.000Z"
+  },
+  {
+    "id": "mr_002",
+    "requesterUserId": "u_003",
+    "requesterName": "Rahul M.",
+    "requesterHeadline": "UI/UX Designer · 0–1 Year",
+    "recipientUserId": "u_001",
+    "mentorId": null,
+    "message": "I would love some portfolio feedback.",
+    "status": "pending",
+    "createdAt": "2026-12-19T08:30:00.000Z"
+  },
+  {
+    "id": "mr_003",
+    "requesterUserId": "u_004",
+    "requesterName": "Neha P.",
+    "requesterHeadline": "Software Engineer · Fresher",
+    "recipientUserId": "u_001",
+    "mentorId": null,
+    "message": "Can you help me prepare for DSA rounds?",
+    "status": "pending",
+    "createdAt": "2026-12-18T05:30:00.000Z"
+  },
+  {
+    "id": "mr_004",
+    "requesterUserId": "u_001",
+    "requesterName": "Arjun Reddy",
+    "requesterHeadline": "B.Tech (CSE) · Fresher",
+    "recipientUserId": null,
+    "mentorId": "m_001",
+    "message": "Hi Sneha, I am preparing for frontend/full-stack roles and would appreciate your guidance.",
+    "status": "accepted",
+    "createdAt": "2026-12-10T04:30:00.000Z",
+    "respondedAt": "2026-12-11T04:30:00.000Z"
+  },
+  {
+    "id": "mr_005",
+    "requesterUserId": "u_005",
+    "requesterName": "Vishal Kumar",
+    "requesterHeadline": "Software Engineer · Fresher",
+    "recipientUserId": null,
+    "mentorId": "m_003",
+    "message": "Looking for guidance on Angular roles.",
+    "status": "pending",
+    "createdAt": "2026-12-17T04:30:00.000Z"
+  }
+]

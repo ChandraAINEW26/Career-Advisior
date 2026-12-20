@@ -1,0 +1,164 @@
+[
+  {
+    "id": "ct_001",
+    "userId": "u_001",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_001",
+      "cp_002"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-12-19T09:45:00.000Z",
+    "completedAt": "2026-12-19T10:45:00.000Z",
+    "reportId": "cr_001",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_002",
+    "userId": "u_001",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_006",
+      "cp_011",
+      "cp_012"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-12-11T09:45:00.000Z",
+    "completedAt": "2026-12-11T10:45:00.000Z",
+    "reportId": "cr_002",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_003",
+    "userId": "u_001",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_008",
+      "cp_013"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-12-05T09:45:00.000Z",
+    "completedAt": "2026-12-05T10:45:00.000Z",
+    "reportId": "cr_003",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_004",
+    "userId": "u_001",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_003",
+      "cp_004",
+      "cp_005"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-11-28T09:45:00.000Z",
+    "completedAt": "2026-11-28T10:45:00.000Z",
+    "reportId": "cr_004",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_005",
+    "userId": "u_002",
+    "role": "Product Designer (UX)",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_012",
+      "cp_005"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-12-13T09:45:00.000Z",
+    "completedAt": "2026-12-13T10:45:00.000Z",
+    "reportId": "cr_005",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_006",
+    "userId": "u_003",
+    "role": "Frontend Developer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_006",
+      "cp_016"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-11-20T09:45:00.000Z",
+    "completedAt": "2026-11-20T10:45:00.000Z",
+    "reportId": "cr_006",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_007",
+    "userId": "u_004",
+    "role": "UI/UX Designer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_016",
+      "cp_005"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-12-14T09:45:00.000Z",
+    "completedAt": "2026-12-14T10:45:00.000Z",
+    "reportId": "cr_007",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_008",
+    "userId": "u_005",
+    "role": "Software Engineer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_017",
+      "cp_020"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-11-22T09:45:00.000Z",
+    "completedAt": "2026-11-22T10:45:00.000Z",
+    "reportId": "cr_008",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_009",
+    "userId": "u_006",
+    "role": "Data Analyst",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_010",
+      "cp_026"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-11-26T09:45:00.000Z",
+    "completedAt": "2026-11-26T10:45:00.000Z",
+    "reportId": "cr_009",
+    "source": "simulated"
+  },
+  {
+    "id": "ct_010",
+    "userId": "u_007",
+    "role": "Backend Developer",
+    "experience": "0 – 1 Year",
+    "problemIds": [
+      "cp_019",
+      "cp_030"
+    ],
+    "status": "completed",
+    "durationLimitMin": 60,
+    "startedAt": "2026-12-04T09:45:00.000Z",
+    "completedAt": "2026-12-04T10:45:00.000Z",
+    "reportId": "cr_010",
+    "source": "simulated"
+  }
+]

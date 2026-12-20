@@ -1,0 +1,352 @@
+[
+  {
+    "id": "st_001",
+    "userId": "u_001",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": false,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": true,
+        "lastSync": "2026-12-20T02:30:00.000Z",
+        "account": "arjun.reddy@outlook.com"
+      },
+      "gmail": {
+        "connected": true,
+        "lastSync": "2026-12-20T02:30:00.000Z",
+        "account": "arjun.reddy@gmail.com"
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_002",
+    "userId": "u_002",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_003",
+    "userId": "u_003",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_004",
+    "userId": "u_004",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_005",
+    "userId": "u_005",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_006",
+    "userId": "u_006",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_007",
+    "userId": "u_007",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_008",
+    "userId": "u_008",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_009",
+    "userId": "u_009",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  },
+  {
+    "id": "st_010",
+    "userId": "u_010",
+    "theme": "light",
+    "language": "English",
+    "timezone": "Asia/Kolkata",
+    "notifications": {
+      "email": true,
+      "push": true,
+      "interviewReminders": true,
+      "jobAlerts": true,
+      "mentorRequests": true,
+      "communityActivity": true,
+      "weeklyDigest": true
+    },
+    "privacy": {
+      "profileVisibility": "mentors",
+      "showInCommunity": true
+    },
+    "calendarSync": {
+      "outlook": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      },
+      "gmail": {
+        "connected": false,
+        "lastSync": null,
+        "account": ""
+      }
+    },
+    "ai": {
+      "mode": "auto"
+    }
+  }
+]

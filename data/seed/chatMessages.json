@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cm_001",
+    "sessionId": "cs_001",
+    "role": "user",
+    "content": "Tailor my resume for a Software Engineer role at a product company.",
+    "attachments": [],
+    "createdAt": "2026-12-20T04:54:00.000Z",
+    "meta": null
+  },
+  {
+    "id": "cm_002",
+    "sessionId": "cs_001",
+    "role": "assistant",
+    "content": "Here's how I'd tailor your resume for a Software Engineer role:\n\n1. **Lead with impact** – open your summary with CampusConnect (1,200+ users) and the 35% performance gain at Quest Global.\n2. **Add missing keywords** – Docker, System Design and CI/CD appear in most product-company postings.\n3. **Quantify bullets** – e.g. \"Reduced API latency from 1.8s to 300ms using caching\".\n\nWant me to rewrite your summary or run a job-description comparison?",
+    "attachments": [],
+    "createdAt": "2026-12-20T04:55:00.000Z",
+    "meta": {
+      "source": "mock"
+    }
+  },
+  {
+    "id": "cm_003",
+    "sessionId": "cs_002",
+    "role": "user",
+    "content": "Give me interview questions for backend roles.",
+    "attachments": [],
+    "createdAt": "2026-12-20T03:47:00.000Z",
+    "meta": null
+  },
+  {
+    "id": "cm_004",
+    "sessionId": "cs_002",
+    "role": "assistant",
+    "content": "Here are common backend interview questions:\n\n- Explain ACID properties and isolation levels.\n- How would you design a URL shortener?\n- REST vs GraphQL – when would you choose each?\n- How do you secure a REST API with JWT?\n\nStart a **Technical mock interview** from the AI Mock Interview page to practise answering them with feedback.",
+    "attachments": [],
+    "createdAt": "2026-12-20T03:48:00.000Z",
+    "meta": {
+      "source": "mock"
+    }
+  },
+  {
+    "id": "cm_005",
+    "sessionId": "cs_004",
+    "role": "user",
+    "content": "Make a skill plan for the next 6 months.",
+    "attachments": [],
+    "createdAt": "2026-12-19T05:30:00.000Z",
+    "meta": null
+  },
+  {
+    "id": "cm_006",
+    "sessionId": "cs_004",
+    "role": "assistant",
+    "content": "Based on your profile, your biggest gaps for Software Engineer roles are **System Design, Docker, AWS and TypeScript**.\n\n- **Month 1–2:** Docker + Git workflows, 40 DSA problems\n- **Month 3–4:** System design fundamentals, build a containerised REST API\n- **Month 5–6:** AWS Cloud Practitioner, 10 mock interviews\n\nI can add these to your preparation plan.",
+    "attachments": [],
+    "createdAt": "2026-12-19T05:31:00.000Z",
+    "meta": {
+      "source": "mock"
+    }
+  }
+]

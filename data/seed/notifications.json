@@ -1,0 +1,322 @@
+[
+  {
+    "id": "nt_001",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview scheduled",
+    "message": "Technical Interview with Delta Capita is scheduled for tomorrow at 9:00 AM.",
+    "link": "/calendar",
+    "read": false,
+    "createdAt": "2026-12-20T12:30:00.000Z"
+  },
+  {
+    "id": "nt_002",
+    "userId": "u_001",
+    "type": "application",
+    "title": "Application viewed",
+    "message": "Revolut viewed your application for Software Engineer.",
+    "link": "/applications",
+    "read": false,
+    "createdAt": "2026-12-20T11:30:00.000Z"
+  },
+  {
+    "id": "nt_003",
+    "userId": "u_001",
+    "type": "job",
+    "title": "New job matches",
+    "message": "12 new high-match jobs were found for your profile.",
+    "link": "/jobs",
+    "read": false,
+    "createdAt": "2026-12-20T10:30:00.000Z"
+  },
+  {
+    "id": "nt_004",
+    "userId": "u_001",
+    "type": "mentor",
+    "title": "Mentor request",
+    "message": "Divya S. sent you a mentorship request.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-19T09:30:00.000Z"
+  },
+  {
+    "id": "nt_005",
+    "userId": "u_001",
+    "type": "resume",
+    "title": "Resume score updated",
+    "message": "Your ATS resume score is now 82/100.",
+    "link": "/resume-builder",
+    "read": false,
+    "createdAt": "2026-12-19T08:30:00.000Z"
+  },
+  {
+    "id": "nt_006",
+    "userId": "u_001",
+    "type": "assessment",
+    "title": "Assessment sent",
+    "message": "Complete the online assessment for Senior Product Designer by Friday.",
+    "link": "/applications",
+    "read": true,
+    "createdAt": "2026-12-19T07:30:00.000Z"
+  },
+  {
+    "id": "nt_007",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview reminder",
+    "message": "HR Interview with Revolut starts in 30 minutes.",
+    "link": "/calendar",
+    "read": true,
+    "createdAt": "2026-12-18T06:30:00.000Z"
+  },
+  {
+    "id": "nt_008",
+    "userId": "u_001",
+    "type": "community",
+    "title": "Post liked",
+    "message": "Sneha Reddy and 12 others liked your post.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-18T05:30:00.000Z"
+  },
+  {
+    "id": "nt_009",
+    "userId": "u_001",
+    "type": "system",
+    "title": "Weekly application limit",
+    "message": "You have used 20 of 20 applications this week.",
+    "link": "/applications",
+    "read": false,
+    "createdAt": "2026-12-18T04:30:00.000Z"
+  },
+  {
+    "id": "nt_010",
+    "userId": "u_001",
+    "type": "mentor",
+    "title": "Request accepted",
+    "message": "Sneha Reddy accepted your mentorship request.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-17T12:30:00.000Z"
+  },
+  {
+    "id": "nt_011",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview scheduled",
+    "message": "Technical Interview with Delta Capita is scheduled for tomorrow at 9:00 AM.",
+    "link": "/calendar",
+    "read": true,
+    "createdAt": "2026-12-17T11:30:00.000Z"
+  },
+  {
+    "id": "nt_012",
+    "userId": "u_001",
+    "type": "application",
+    "title": "Application viewed",
+    "message": "Revolut viewed your application for Software Engineer.",
+    "link": "/applications",
+    "read": true,
+    "createdAt": "2026-12-17T10:30:00.000Z"
+  },
+  {
+    "id": "nt_013",
+    "userId": "u_001",
+    "type": "job",
+    "title": "New job matches",
+    "message": "12 new high-match jobs were found for your profile.",
+    "link": "/jobs",
+    "read": false,
+    "createdAt": "2026-12-16T09:30:00.000Z"
+  },
+  {
+    "id": "nt_014",
+    "userId": "u_001",
+    "type": "mentor",
+    "title": "Mentor request",
+    "message": "Divya S. sent you a mentorship request.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-16T08:30:00.000Z"
+  },
+  {
+    "id": "nt_015",
+    "userId": "u_001",
+    "type": "resume",
+    "title": "Resume score updated",
+    "message": "Your ATS resume score is now 82/100.",
+    "link": "/resume-builder",
+    "read": true,
+    "createdAt": "2026-12-16T07:30:00.000Z"
+  },
+  {
+    "id": "nt_016",
+    "userId": "u_001",
+    "type": "assessment",
+    "title": "Assessment sent",
+    "message": "Complete the online assessment for Senior Product Designer by Friday.",
+    "link": "/applications",
+    "read": true,
+    "createdAt": "2026-12-15T06:30:00.000Z"
+  },
+  {
+    "id": "nt_017",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview reminder",
+    "message": "HR Interview with Revolut starts in 30 minutes.",
+    "link": "/calendar",
+    "read": false,
+    "createdAt": "2026-12-15T05:30:00.000Z"
+  },
+  {
+    "id": "nt_018",
+    "userId": "u_001",
+    "type": "community",
+    "title": "Post liked",
+    "message": "Sneha Reddy and 12 others liked your post.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "nt_019",
+    "userId": "u_001",
+    "type": "system",
+    "title": "Weekly application limit",
+    "message": "You have used 20 of 20 applications this week.",
+    "link": "/applications",
+    "read": true,
+    "createdAt": "2026-12-14T12:30:00.000Z"
+  },
+  {
+    "id": "nt_020",
+    "userId": "u_001",
+    "type": "mentor",
+    "title": "Request accepted",
+    "message": "Sneha Reddy accepted your mentorship request.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-14T11:30:00.000Z"
+  },
+  {
+    "id": "nt_021",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview scheduled",
+    "message": "Technical Interview with Delta Capita is scheduled for tomorrow at 9:00 AM.",
+    "link": "/calendar",
+    "read": false,
+    "createdAt": "2026-12-14T10:30:00.000Z"
+  },
+  {
+    "id": "nt_022",
+    "userId": "u_001",
+    "type": "application",
+    "title": "Application viewed",
+    "message": "Revolut viewed your application for Software Engineer.",
+    "link": "/applications",
+    "read": true,
+    "createdAt": "2026-12-13T09:30:00.000Z"
+  },
+  {
+    "id": "nt_023",
+    "userId": "u_001",
+    "type": "job",
+    "title": "New job matches",
+    "message": "12 new high-match jobs were found for your profile.",
+    "link": "/jobs",
+    "read": true,
+    "createdAt": "2026-12-13T08:30:00.000Z"
+  },
+  {
+    "id": "nt_024",
+    "userId": "u_001",
+    "type": "mentor",
+    "title": "Mentor request",
+    "message": "Divya S. sent you a mentorship request.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-13T07:30:00.000Z"
+  },
+  {
+    "id": "nt_025",
+    "userId": "u_001",
+    "type": "resume",
+    "title": "Resume score updated",
+    "message": "Your ATS resume score is now 82/100.",
+    "link": "/resume-builder",
+    "read": false,
+    "createdAt": "2026-12-12T06:30:00.000Z"
+  },
+  {
+    "id": "nt_026",
+    "userId": "u_001",
+    "type": "assessment",
+    "title": "Assessment sent",
+    "message": "Complete the online assessment for Senior Product Designer by Friday.",
+    "link": "/applications",
+    "read": true,
+    "createdAt": "2026-12-12T05:30:00.000Z"
+  },
+  {
+    "id": "nt_027",
+    "userId": "u_001",
+    "type": "interview",
+    "title": "Interview reminder",
+    "message": "HR Interview with Revolut starts in 30 minutes.",
+    "link": "/calendar",
+    "read": true,
+    "createdAt": "2026-12-12T04:30:00.000Z"
+  },
+  {
+    "id": "nt_028",
+    "userId": "u_001",
+    "type": "community",
+    "title": "Post liked",
+    "message": "Sneha Reddy and 12 others liked your post.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-11T12:30:00.000Z"
+  },
+  {
+    "id": "nt_029",
+    "userId": "u_001",
+    "type": "system",
+    "title": "Weekly application limit",
+    "message": "You have used 20 of 20 applications this week.",
+    "link": "/applications",
+    "read": false,
+    "createdAt": "2026-12-11T11:30:00.000Z"
+  },
+  {
+    "id": "nt_030",
+    "userId": "u_001",
+    "type": "mentor",
+    "title": "Request accepted",
+    "message": "Sneha Reddy accepted your mentorship request.",
+    "link": "/community",
+    "read": true,
+    "createdAt": "2026-12-11T10:30:00.000Z"
+  },
+  {
+    "id": "nt_34b8b76bd6",
+    "userId": "u_c64ac3176f",
+    "type": "system",
+    "title": "Welcome to AI Career Accelerator",
+    "message": "Complete your profile and upload a resume to get personalised job matches.",
+    "link": "/profile",
+    "read": false,
+    "createdAt": "2026-12-20T14:21:32.144Z"
+  },
+  {
+    "id": "nt_5a3274392c",
+    "userId": "u_3f36715b3b",
+    "type": "system",
+    "title": "Welcome to AI Career Accelerator",
+    "message": "Complete your profile and upload a resume to get personalised job matches.",
+    "link": "/profile",
+    "read": false,
+    "createdAt": "2026-12-20T14:21:32.210Z"
+  }
+]

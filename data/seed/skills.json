@@ -1,0 +1,665 @@
+[
+  {
+    "id": "sk_001",
+    "name": "Python",
+    "category": "Language",
+    "aliases": [],
+    "demand": 63
+  },
+  {
+    "id": "sk_002",
+    "name": "Java",
+    "category": "Language",
+    "aliases": [],
+    "demand": 80
+  },
+  {
+    "id": "sk_003",
+    "name": "JavaScript",
+    "category": "Language",
+    "aliases": [
+      "JS",
+      "ECMAScript"
+    ],
+    "demand": 91
+  },
+  {
+    "id": "sk_004",
+    "name": "TypeScript",
+    "category": "Language",
+    "aliases": [],
+    "demand": 99
+  },
+  {
+    "id": "sk_005",
+    "name": "C++",
+    "category": "Language",
+    "aliases": [],
+    "demand": 87
+  },
+  {
+    "id": "sk_006",
+    "name": "C",
+    "category": "Language",
+    "aliases": [],
+    "demand": 56
+  },
+  {
+    "id": "sk_007",
+    "name": "Go",
+    "category": "Language",
+    "aliases": [],
+    "demand": 69
+  },
+  {
+    "id": "sk_008",
+    "name": "SQL",
+    "category": "Language",
+    "aliases": [],
+    "demand": 67
+  },
+  {
+    "id": "sk_009",
+    "name": "Kotlin",
+    "category": "Language",
+    "aliases": [],
+    "demand": 54
+  },
+  {
+    "id": "sk_010",
+    "name": "Swift",
+    "category": "Language",
+    "aliases": [],
+    "demand": 62
+  },
+  {
+    "id": "sk_011",
+    "name": "R",
+    "category": "Language",
+    "aliases": [],
+    "demand": 60
+  },
+  {
+    "id": "sk_012",
+    "name": "React",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 92
+  },
+  {
+    "id": "sk_013",
+    "name": "Angular",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 50
+  },
+  {
+    "id": "sk_014",
+    "name": "Vue.js",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 63
+  },
+  {
+    "id": "sk_015",
+    "name": "HTML",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 90
+  },
+  {
+    "id": "sk_016",
+    "name": "CSS",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 55
+  },
+  {
+    "id": "sk_017",
+    "name": "Tailwind CSS",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 67
+  },
+  {
+    "id": "sk_018",
+    "name": "Redux",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 66
+  },
+  {
+    "id": "sk_019",
+    "name": "Next.js",
+    "category": "Frontend",
+    "aliases": [],
+    "demand": 93
+  },
+  {
+    "id": "sk_020",
+    "name": "Node.js",
+    "category": "Backend",
+    "aliases": [
+      "NodeJS",
+      "Node"
+    ],
+    "demand": 59
+  },
+  {
+    "id": "sk_021",
+    "name": "Express",
+    "category": "Backend",
+    "aliases": [],
+    "demand": 96
+  },
+  {
+    "id": "sk_022",
+    "name": "Spring Boot",
+    "category": "Backend",
+    "aliases": [],
+    "demand": 70
+  },
+  {
+    "id": "sk_023",
+    "name": "Django",
+    "category": "Backend",
+    "aliases": [],
+    "demand": 88
+  },
+  {
+    "id": "sk_024",
+    "name": "Flask",
+    "category": "Backend",
+    "aliases": [],
+    "demand": 98
+  },
+  {
+    "id": "sk_025",
+    "name": "REST APIs",
+    "category": "Backend",
+    "aliases": [
+      "REST",
+      "RESTful"
+    ],
+    "demand": 52
+  },
+  {
+    "id": "sk_026",
+    "name": "GraphQL",
+    "category": "Backend",
+    "aliases": [],
+    "demand": 81
+  },
+  {
+    "id": "sk_027",
+    "name": "Microservices",
+    "category": "Backend",
+    "aliases": [],
+    "demand": 90
+  },
+  {
+    "id": "sk_028",
+    "name": "MongoDB",
+    "category": "Data",
+    "aliases": [],
+    "demand": 67
+  },
+  {
+    "id": "sk_029",
+    "name": "PostgreSQL",
+    "category": "Data",
+    "aliases": [
+      "Postgres"
+    ],
+    "demand": 97
+  },
+  {
+    "id": "sk_030",
+    "name": "MySQL",
+    "category": "Data",
+    "aliases": [],
+    "demand": 68
+  },
+  {
+    "id": "sk_031",
+    "name": "Redis",
+    "category": "Data",
+    "aliases": [],
+    "demand": 61
+  },
+  {
+    "id": "sk_032",
+    "name": "Pandas",
+    "category": "Data",
+    "aliases": [],
+    "demand": 60
+  },
+  {
+    "id": "sk_033",
+    "name": "NumPy",
+    "category": "Data",
+    "aliases": [],
+    "demand": 66
+  },
+  {
+    "id": "sk_034",
+    "name": "Machine Learning",
+    "category": "Data",
+    "aliases": [
+      "ML"
+    ],
+    "demand": 95
+  },
+  {
+    "id": "sk_035",
+    "name": "Deep Learning",
+    "category": "Data",
+    "aliases": [],
+    "demand": 60
+  },
+  {
+    "id": "sk_036",
+    "name": "TensorFlow",
+    "category": "Data",
+    "aliases": [],
+    "demand": 63
+  },
+  {
+    "id": "sk_037",
+    "name": "PyTorch",
+    "category": "Data",
+    "aliases": [],
+    "demand": 69
+  },
+  {
+    "id": "sk_038",
+    "name": "Data Visualization",
+    "category": "Data",
+    "aliases": [],
+    "demand": 78
+  },
+  {
+    "id": "sk_039",
+    "name": "Tableau",
+    "category": "Data",
+    "aliases": [],
+    "demand": 56
+  },
+  {
+    "id": "sk_040",
+    "name": "Power BI",
+    "category": "Data",
+    "aliases": [],
+    "demand": 50
+  },
+  {
+    "id": "sk_041",
+    "name": "Excel",
+    "category": "Data",
+    "aliases": [],
+    "demand": 68
+  },
+  {
+    "id": "sk_042",
+    "name": "Statistics",
+    "category": "Data",
+    "aliases": [],
+    "demand": 90
+  },
+  {
+    "id": "sk_043",
+    "name": "NLP",
+    "category": "Data",
+    "aliases": [],
+    "demand": 68
+  },
+  {
+    "id": "sk_044",
+    "name": "AWS",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 63
+  },
+  {
+    "id": "sk_045",
+    "name": "Azure",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 56
+  },
+  {
+    "id": "sk_046",
+    "name": "GCP",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 58
+  },
+  {
+    "id": "sk_047",
+    "name": "Docker",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 86
+  },
+  {
+    "id": "sk_048",
+    "name": "Kubernetes",
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "K8s"
+    ],
+    "demand": 53
+  },
+  {
+    "id": "sk_049",
+    "name": "CI/CD",
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "CICD"
+    ],
+    "demand": 77
+  },
+  {
+    "id": "sk_050",
+    "name": "Git",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 96
+  },
+  {
+    "id": "sk_051",
+    "name": "Linux",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 56
+  },
+  {
+    "id": "sk_052",
+    "name": "Terraform",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 66
+  },
+  {
+    "id": "sk_053",
+    "name": "Jenkins",
+    "category": "Cloud & DevOps",
+    "aliases": [],
+    "demand": 60
+  },
+  {
+    "id": "sk_054",
+    "name": "Data Structures",
+    "category": "Core CS",
+    "aliases": [
+      "DSA"
+    ],
+    "demand": 60
+  },
+  {
+    "id": "sk_055",
+    "name": "Algorithms",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 54
+  },
+  {
+    "id": "sk_056",
+    "name": "Operating Systems",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 62
+  },
+  {
+    "id": "sk_057",
+    "name": "DBMS",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 91
+  },
+  {
+    "id": "sk_058",
+    "name": "Computer Networks",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 57
+  },
+  {
+    "id": "sk_059",
+    "name": "OOP",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 62
+  },
+  {
+    "id": "sk_060",
+    "name": "System Design",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 54
+  },
+  {
+    "id": "sk_061",
+    "name": "Problem Solving",
+    "category": "Core CS",
+    "aliases": [],
+    "demand": 96
+  },
+  {
+    "id": "sk_062",
+    "name": "Figma",
+    "category": "Design",
+    "aliases": [],
+    "demand": 73
+  },
+  {
+    "id": "sk_063",
+    "name": "User Research",
+    "category": "Design",
+    "aliases": [],
+    "demand": 72
+  },
+  {
+    "id": "sk_064",
+    "name": "Wireframing",
+    "category": "Design",
+    "aliases": [],
+    "demand": 50
+  },
+  {
+    "id": "sk_065",
+    "name": "Prototyping",
+    "category": "Design",
+    "aliases": [],
+    "demand": 56
+  },
+  {
+    "id": "sk_066",
+    "name": "Adobe XD",
+    "category": "Design",
+    "aliases": [],
+    "demand": 94
+  },
+  {
+    "id": "sk_067",
+    "name": "Design Thinking",
+    "category": "Design",
+    "aliases": [],
+    "demand": 89
+  },
+  {
+    "id": "sk_068",
+    "name": "Interaction Design",
+    "category": "Design",
+    "aliases": [],
+    "demand": 91
+  },
+  {
+    "id": "sk_069",
+    "name": "UX Writing",
+    "category": "Design",
+    "aliases": [],
+    "demand": 79
+  },
+  {
+    "id": "sk_070",
+    "name": "Product Management",
+    "category": "Product",
+    "aliases": [],
+    "demand": 100
+  },
+  {
+    "id": "sk_071",
+    "name": "Product Analytics",
+    "category": "Product",
+    "aliases": [],
+    "demand": 80
+  },
+  {
+    "id": "sk_072",
+    "name": "Agile",
+    "category": "Product",
+    "aliases": [],
+    "demand": 72
+  },
+  {
+    "id": "sk_073",
+    "name": "Scrum",
+    "category": "Product",
+    "aliases": [],
+    "demand": 71
+  },
+  {
+    "id": "sk_074",
+    "name": "Roadmapping",
+    "category": "Product",
+    "aliases": [],
+    "demand": 68
+  },
+  {
+    "id": "sk_075",
+    "name": "Stakeholder Management",
+    "category": "Product",
+    "aliases": [],
+    "demand": 94
+  },
+  {
+    "id": "sk_076",
+    "name": "A/B Testing",
+    "category": "Product",
+    "aliases": [],
+    "demand": 83
+  },
+  {
+    "id": "sk_077",
+    "name": "Growth Strategy",
+    "category": "Product",
+    "aliases": [],
+    "demand": 68
+  },
+  {
+    "id": "sk_078",
+    "name": "Jira",
+    "category": "Product",
+    "aliases": [],
+    "demand": 96
+  },
+  {
+    "id": "sk_079",
+    "name": "Go-to-Market",
+    "category": "Product",
+    "aliases": [],
+    "demand": 50
+  },
+  {
+    "id": "sk_080",
+    "name": "Testing",
+    "category": "Testing",
+    "aliases": [],
+    "demand": 58
+  },
+  {
+    "id": "sk_081",
+    "name": "Selenium",
+    "category": "Testing",
+    "aliases": [],
+    "demand": 86
+  },
+  {
+    "id": "sk_082",
+    "name": "JUnit",
+    "category": "Testing",
+    "aliases": [],
+    "demand": 68
+  },
+  {
+    "id": "sk_083",
+    "name": "Cypress",
+    "category": "Testing",
+    "aliases": [],
+    "demand": 79
+  },
+  {
+    "id": "sk_084",
+    "name": "Test Automation",
+    "category": "Testing",
+    "aliases": [],
+    "demand": 75
+  },
+  {
+    "id": "sk_085",
+    "name": "Android",
+    "category": "Mobile",
+    "aliases": [],
+    "demand": 95
+  },
+  {
+    "id": "sk_086",
+    "name": "Flutter",
+    "category": "Mobile",
+    "aliases": [],
+    "demand": 93
+  },
+  {
+    "id": "sk_087",
+    "name": "React Native",
+    "category": "Mobile",
+    "aliases": [],
+    "demand": 85
+  },
+  {
+    "id": "sk_088",
+    "name": "Cybersecurity",
+    "category": "Security",
+    "aliases": [],
+    "demand": 63
+  },
+  {
+    "id": "sk_089",
+    "name": "Network Security",
+    "category": "Security",
+    "aliases": [],
+    "demand": 58
+  },
+  {
+    "id": "sk_090",
+    "name": "Communication",
+    "category": "Soft Skills",
+    "aliases": [],
+    "demand": 55
+  },
+  {
+    "id": "sk_091",
+    "name": "Leadership",
+    "category": "Soft Skills",
+    "aliases": [],
+    "demand": 100
+  },
+  {
+    "id": "sk_092",
+    "name": "Teamwork",
+    "category": "Soft Skills",
+    "aliases": [],
+    "demand": 78
+  }
+]

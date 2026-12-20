@@ -1,0 +1,682 @@
+[
+  {
+    "id": "cmt_001",
+    "postId": "post_001",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-17T08:30:00.000Z"
+  },
+  {
+    "id": "cmt_002",
+    "postId": "post_001",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-20T02:30:00.000Z"
+  },
+  {
+    "id": "cmt_003",
+    "postId": "post_001",
+    "userId": "u_009",
+    "authorName": "Siddharth Rao",
+    "authorColor": "#0F766E",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-18T03:30:00.000Z"
+  },
+  {
+    "id": "cmt_004",
+    "postId": "post_002",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-18T05:30:00.000Z"
+  },
+  {
+    "id": "cmt_005",
+    "postId": "post_002",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-18T05:30:00.000Z"
+  },
+  {
+    "id": "cmt_006",
+    "postId": "post_002",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-16T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_007",
+    "postId": "post_002",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-17T02:30:00.000Z"
+  },
+  {
+    "id": "cmt_008",
+    "postId": "post_003",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-16T10:30:00.000Z"
+  },
+  {
+    "id": "cmt_009",
+    "postId": "post_003",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T03:30:00.000Z"
+  },
+  {
+    "id": "cmt_010",
+    "postId": "post_003",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-15T11:30:00.000Z"
+  },
+  {
+    "id": "cmt_011",
+    "postId": "post_004",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T14:30:00.000Z"
+  },
+  {
+    "id": "cmt_012",
+    "postId": "post_004",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-16T09:30:00.000Z"
+  },
+  {
+    "id": "cmt_013",
+    "postId": "post_004",
+    "userId": "u_004",
+    "authorName": "Neha Patel",
+    "authorColor": "#059669",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-15T15:30:00.000Z"
+  },
+  {
+    "id": "cmt_014",
+    "postId": "post_004",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_015",
+    "postId": "post_005",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-16T15:30:00.000Z"
+  },
+  {
+    "id": "cmt_016",
+    "postId": "post_005",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T03:30:00.000Z"
+  },
+  {
+    "id": "cmt_017",
+    "postId": "post_005",
+    "userId": "u_009",
+    "authorName": "Siddharth Rao",
+    "authorColor": "#0F766E",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-20T08:30:00.000Z"
+  },
+  {
+    "id": "cmt_018",
+    "postId": "post_005",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-18T03:30:00.000Z"
+  },
+  {
+    "id": "cmt_019",
+    "postId": "post_006",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-17T09:30:00.000Z"
+  },
+  {
+    "id": "cmt_020",
+    "postId": "post_006",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-16T15:30:00.000Z"
+  },
+  {
+    "id": "cmt_021",
+    "postId": "post_006",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-15T14:30:00.000Z"
+  },
+  {
+    "id": "cmt_022",
+    "postId": "post_007",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-20T06:30:00.000Z"
+  },
+  {
+    "id": "cmt_023",
+    "postId": "post_007",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_024",
+    "postId": "post_007",
+    "userId": "u_004",
+    "authorName": "Neha Patel",
+    "authorColor": "#059669",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-19T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_025",
+    "postId": "post_008",
+    "userId": "u_008",
+    "authorName": "Priya Singh",
+    "authorColor": "#DB2777",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-20T05:30:00.000Z"
+  },
+  {
+    "id": "cmt_026",
+    "postId": "post_009",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-16T16:30:00.000Z"
+  },
+  {
+    "id": "cmt_027",
+    "postId": "post_010",
+    "userId": "u_009",
+    "authorName": "Siddharth Rao",
+    "authorColor": "#0F766E",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-16T09:30:00.000Z"
+  },
+  {
+    "id": "cmt_028",
+    "postId": "post_010",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T16:30:00.000Z"
+  },
+  {
+    "id": "cmt_029",
+    "postId": "post_010",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cmt_030",
+    "postId": "post_011",
+    "userId": "u_004",
+    "authorName": "Neha Patel",
+    "authorColor": "#059669",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-16T15:30:00.000Z"
+  },
+  {
+    "id": "cmt_031",
+    "postId": "post_011",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-19T09:30:00.000Z"
+  },
+  {
+    "id": "cmt_032",
+    "postId": "post_012",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-19T14:30:00.000Z"
+  },
+  {
+    "id": "cmt_033",
+    "postId": "post_012",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-15T05:30:00.000Z"
+  },
+  {
+    "id": "cmt_034",
+    "postId": "post_012",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-16T10:30:00.000Z"
+  },
+  {
+    "id": "cmt_035",
+    "postId": "post_013",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-15T02:30:00.000Z"
+  },
+  {
+    "id": "cmt_036",
+    "postId": "post_013",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-16T15:30:00.000Z"
+  },
+  {
+    "id": "cmt_037",
+    "postId": "post_013",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-15T05:30:00.000Z"
+  },
+  {
+    "id": "cmt_038",
+    "postId": "post_014",
+    "userId": "u_008",
+    "authorName": "Priya Singh",
+    "authorColor": "#DB2777",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-18T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_039",
+    "postId": "post_014",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-18T11:30:00.000Z"
+  },
+  {
+    "id": "cmt_040",
+    "postId": "post_014",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-18T02:30:00.000Z"
+  },
+  {
+    "id": "cmt_041",
+    "postId": "post_015",
+    "userId": "u_008",
+    "authorName": "Priya Singh",
+    "authorColor": "#DB2777",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-16T12:30:00.000Z"
+  },
+  {
+    "id": "cmt_042",
+    "postId": "post_016",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-16T10:30:00.000Z"
+  },
+  {
+    "id": "cmt_043",
+    "postId": "post_017",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-18T13:30:00.000Z"
+  },
+  {
+    "id": "cmt_044",
+    "postId": "post_017",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-19T08:30:00.000Z"
+  },
+  {
+    "id": "cmt_045",
+    "postId": "post_017",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-15T08:30:00.000Z"
+  },
+  {
+    "id": "cmt_046",
+    "postId": "post_018",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-20T03:30:00.000Z"
+  },
+  {
+    "id": "cmt_047",
+    "postId": "post_019",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-15T15:30:00.000Z"
+  },
+  {
+    "id": "cmt_048",
+    "postId": "post_019",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-17T04:30:00.000Z"
+  },
+  {
+    "id": "cmt_049",
+    "postId": "post_019",
+    "userId": "u_004",
+    "authorName": "Neha Patel",
+    "authorColor": "#059669",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-20T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_050",
+    "postId": "post_020",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-16T08:30:00.000Z"
+  },
+  {
+    "id": "cmt_051",
+    "postId": "post_021",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-15T13:30:00.000Z"
+  },
+  {
+    "id": "cmt_052",
+    "postId": "post_022",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-16T11:30:00.000Z"
+  },
+  {
+    "id": "cmt_053",
+    "postId": "post_022",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Could you share the resources you used for DSA?",
+    "parentId": null,
+    "createdAt": "2026-12-20T11:30:00.000Z"
+  },
+  {
+    "id": "cmt_054",
+    "postId": "post_022",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "How long did the whole process take?",
+    "parentId": null,
+    "createdAt": "2026-12-20T14:30:00.000Z"
+  },
+  {
+    "id": "cmt_055",
+    "postId": "post_023",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Great tips — the STAR method really works.",
+    "parentId": null,
+    "createdAt": "2026-12-17T16:30:00.000Z"
+  },
+  {
+    "id": "cmt_056",
+    "postId": "post_024",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-18T09:30:00.000Z"
+  },
+  {
+    "id": "cmt_057",
+    "postId": "post_024",
+    "userId": "u_006",
+    "authorName": "Ananya Iyer",
+    "authorColor": "#0EA5E9",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-15T03:30:00.000Z"
+  },
+  {
+    "id": "cmt_058",
+    "postId": "post_025",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Very helpful, thank you for sharing!",
+    "parentId": null,
+    "createdAt": "2026-12-20T16:30:00.000Z"
+  },
+  {
+    "id": "cmt_059",
+    "postId": "post_026",
+    "userId": "u_010",
+    "authorName": "Meera Joshi",
+    "authorColor": "#4338CA",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-17T08:30:00.000Z"
+  },
+  {
+    "id": "cmt_060",
+    "postId": "post_026",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-17T07:30:00.000Z"
+  },
+  {
+    "id": "cmt_061",
+    "postId": "post_027",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-17T10:30:00.000Z"
+  },
+  {
+    "id": "cmt_062",
+    "postId": "post_028",
+    "userId": "u_002",
+    "authorName": "Divya Sharma",
+    "authorColor": "#0A66C2",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-20T13:30:00.000Z"
+  },
+  {
+    "id": "cmt_063",
+    "postId": "post_029",
+    "userId": "u_003",
+    "authorName": "Rahul Mehta",
+    "authorColor": "#E11D48",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-17T06:30:00.000Z"
+  },
+  {
+    "id": "cmt_064",
+    "postId": "post_029",
+    "userId": "u_008",
+    "authorName": "Priya Singh",
+    "authorColor": "#DB2777",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-15T04:30:00.000Z"
+  },
+  {
+    "id": "cmt_065",
+    "postId": "post_030",
+    "userId": "u_009",
+    "authorName": "Siddharth Rao",
+    "authorColor": "#0F766E",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-20T13:30:00.000Z"
+  },
+  {
+    "id": "cmt_066",
+    "postId": "post_030",
+    "userId": "u_005",
+    "authorName": "Vishal Kumar",
+    "authorColor": "#D97706",
+    "content": "Bookmarked. Will try this plan from tomorrow.",
+    "parentId": null,
+    "createdAt": "2026-12-17T10:30:00.000Z"
+  },
+  {
+    "id": "cmt_067",
+    "postId": "post_031",
+    "userId": "u_007",
+    "authorName": "Karthik Nair",
+    "authorColor": "#7C3AED",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-20T16:30:00.000Z"
+  },
+  {
+    "id": "cmt_068",
+    "postId": "post_031",
+    "userId": "u_009",
+    "authorName": "Siddharth Rao",
+    "authorColor": "#0F766E",
+    "content": "Congratulations! This is inspiring.",
+    "parentId": null,
+    "createdAt": "2026-12-17T16:30:00.000Z"
+  }
+]

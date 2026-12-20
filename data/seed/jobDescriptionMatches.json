@@ -1,0 +1,63 @@
+[
+  {
+    "id": "jdm_001",
+    "userId": "u_001",
+    "resumeId": "res_001",
+    "jobId": "job_003",
+    "jdTitle": "Backend Developer",
+    "matchScore": 86,
+    "breakdown": {
+      "skills": 90,
+      "experience": 78,
+      "responsibilities": 84,
+      "education": 100,
+      "keywords": 82
+    },
+    "matched": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "REST APIs"
+    ],
+    "missing": [
+      "Docker",
+      "Redis"
+    ],
+    "suggestions": [
+      "Add the keyword \"Docker\" to Skills",
+      "Quantify the impact of the Expense Tracker API"
+    ],
+    "createdAt": "2026-12-16T04:30:00.000Z",
+    "source": "mock"
+  },
+  {
+    "id": "jdm_002",
+    "userId": "u_001",
+    "resumeId": "res_001",
+    "jobId": "job_001",
+    "jdTitle": "Software Developer",
+    "matchScore": 79,
+    "breakdown": {
+      "skills": 82,
+      "experience": 70,
+      "responsibilities": 78,
+      "education": 100,
+      "keywords": 75
+    },
+    "matched": [
+      "Python",
+      "Data Structures",
+      "Git"
+    ],
+    "missing": [
+      "Microservices",
+      "System Design"
+    ],
+    "suggestions": [
+      "Mention testing practices",
+      "Highlight system design exposure"
+    ],
+    "createdAt": "2026-12-12T04:30:00.000Z",
+    "source": "mock"
+  }
+]

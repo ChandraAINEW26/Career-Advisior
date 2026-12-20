@@ -1,0 +1,59 @@
+[
+  {
+    "id": "ma_001",
+    "userId": "u_006",
+    "currentRole": "Software Engineer",
+    "company": "Infosys",
+    "yearsExperience": "1 – 2",
+    "domain": "Software",
+    "crackedInterview": true,
+    "outcome": "Placed",
+    "willingToSupport": true,
+    "commitHours": true,
+    "areas": [
+      "Technical Skills",
+      "Interview Preparation"
+    ],
+    "days": [
+      "Sat",
+      "Sun"
+    ],
+    "time": "Evening (6–9 PM)",
+    "eligibility": {
+      "eligible": true,
+      "reasons": [
+        "Placed via platform",
+        "Committed to mentoring availability"
+      ]
+    },
+    "status": "approved",
+    "createdAt": "2026-11-20T04:30:00.000Z"
+  },
+  {
+    "id": "ma_002",
+    "userId": "u_008",
+    "currentRole": "Data Analyst",
+    "company": "Deloitte",
+    "yearsExperience": "0 – 1",
+    "domain": "Data",
+    "crackedInterview": true,
+    "outcome": "Placed",
+    "willingToSupport": true,
+    "commitHours": false,
+    "areas": [
+      "Career Guidance"
+    ],
+    "days": [
+      "Sun"
+    ],
+    "time": "Morning (8–11 AM)",
+    "eligibility": {
+      "eligible": false,
+      "reasons": [
+        "Cannot commit at least 1–2 hours per week"
+      ]
+    },
+    "status": "rejected",
+    "createdAt": "2026-11-30T04:30:00.000Z"
+  }
+]
