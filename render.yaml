@@ -1,0 +1,20 @@
+# Render Blueprint – one web service serving the API and the built SPA.
+services:
+  - type: web
+    name: career-advisior
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generateValue: true
+      - key: AI_MODE
+        value: mock
+      # Free plans have an ephemeral disk: data resets to the seed on each deploy/restart.
+      # For persistence, upgrade the plan, attach a disk at /var/data and set DATA_DIR=/var/data.

@@ -77,3 +77,7 @@ tests/     test index (suites live beside the code)
 ```
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/API.md](docs/API.md), [docs/SCREEN_MAPPING.md](docs/SCREEN_MAPPING.md), [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) and [docs/COMPLETION_REPORT.md](docs/COMPLETION_REPORT.md).
+
+## Deploy to Render
+
+`render.yaml` is a Render Blueprint. In Render choose **New → Blueprint**, select this repository and apply it (or open `https://render.com/deploy?repo=https://github.com/ChandraAINEW26/Career-Advisior`). The free plan has an ephemeral disk, so demo data resets to the seed on every restart; attach a persistent disk and set `DATA_DIR` for durable data.
