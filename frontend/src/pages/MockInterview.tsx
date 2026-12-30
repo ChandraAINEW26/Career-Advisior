@@ -27,7 +27,7 @@ function Setup() {
   const [f, setF] = useState<any>(null);
   if (opts.error) return <ErrorState message={opts.error} onRetry={opts.reload} />;
   if (!opts.data) return <PageLoader />;
-  const v = f || { type: 'technical', role: opts.data.detected.role, experience: opts.data.detected.experience, mode: 'voice' };
+  const v = f || { type: 'technical', role: opts.data.detected.role, experience: opts.data.detected.experience, mode: 'voice', questionCount: '8' };
   const set = (k: string, val: string) => setF({ ...v, [k]: val });
   return (
     <div className="grid gap-5 lg:grid-cols-[1fr_340px]">
@@ -38,8 +38,9 @@ function Setup() {
           <Field label="Role"><Select value={v.role} onChange={(e) => set('role', e.target.value)} options={opts.data.roles} /></Field>
           <Field label="Experience level"><Select value={v.experience} onChange={(e) => set('experience', e.target.value)} options={opts.data.experience} /></Field>
           <Field label="Interview mode"><Select value={v.mode} onChange={(e) => set('mode', e.target.value)} options={[{ value: 'voice', label: 'Audio (voice)' }, { value: 'video', label: 'Video' }, { value: 'text', label: 'Text only' }]} /></Field>
+          <Field label="Number of questions"><Select value={v.questionCount} onChange={(e) => set('questionCount', e.target.value)} options={['5', '8', '12']} /></Field>
         </div>
-        <div className="mt-6 flex items-center gap-3"><Button size="lg" onClick={() => nav('/mock-interview/start', { state: v })}>{v.mode === 'video' ? <Video className="h-4 w-4" /> : <Mic className="h-4 w-4" />}Continue</Button><span className="text-xs text-ink-500">12 questions · about 25 minutes · 3 min per answer</span></div>
+        <div className="mt-6 flex items-center gap-3"><Button size="lg" onClick={() => nav('/mock-interview/start', { state: v })}>{v.mode === 'video' ? <Video className="h-4 w-4" /> : <Mic className="h-4 w-4" />}Continue</Button><span className="text-xs text-ink-500">{v.questionCount} questions · about {Number(v.questionCount) * 2} minutes · up to 3 min per answer</span></div>
       </Card>
       <Card className="p-5"><h3 className="mb-3 font-bold">Previous interviews</h3>
         {!reports.data?.items.length ? <p className="text-sm text-ink-500">No interviews yet. Your reports will appear here.</p> : <ul className="space-y-2">{reports.data.items.map((r: any) => <li key={r.id}><Link to={r.link} className="flex items-center justify-between rounded-xl border border-[#ECE8FB] p-3 hover:bg-brand-50"><div><div className="text-sm font-semibold">{r.role}</div><div className="text-xs text-ink-500">{r.kind} · {fmtDate(r.createdAt)}</div></div><Badge tone={r.score >= 85 ? 'green' : 'blue'}>{r.score}%</Badge></Link></li>)}</ul>}

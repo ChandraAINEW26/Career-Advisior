@@ -19,3 +19,5 @@ export function sanitizeBody(req: Request, _res: Response, next: NextFunction) {
 }
 export const apiLimiter = rateLimit({ windowMs: config.rateLimit.windowMs, limit: config.rateLimit.max, standardHeaders: true, legacyHeaders: false, message: { error: { code: 'RATE_LIMITED', message: 'Too many requests. Please slow down.' } } });
 export const authLimiter = rateLimit({ windowMs: config.rateLimit.windowMs, limit: config.rateLimit.authMax, standardHeaders: true, legacyHeaders: false, message: { error: { code: 'RATE_LIMITED', message: 'Too many attempts. Try again shortly.' } } });
+/** Public job search: keeps one visitor from using up the site's daily Adzuna allowance. */
+export const liveJobsLimiter = rateLimit({ windowMs: config.rateLimit.windowMs, limit: Math.min(20, config.rateLimit.max), standardHeaders: true, legacyHeaders: false, message: { error: { code: 'RATE_LIMITED', message: 'Too many searches. Try again in a minute.' } } });

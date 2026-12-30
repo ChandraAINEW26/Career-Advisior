@@ -55,6 +55,7 @@ export default function Jobs({ saved = false }: { saved?: boolean }) {
           <Card className="flex items-center gap-3 px-4 py-2.5"><Zap className={cn('h-5 w-5', prefs.data?.autoApply?.enabled ? 'text-emerald-500' : 'text-ink-300')} /><div className="text-xs"><div className="font-bold">Auto Apply: {prefs.data?.autoApply?.enabled ? 'On' : 'Off'}</div><div className="text-ink-500">Using your saved preferences</div></div><Switch checked={!!prefs.data?.autoApply?.enabled} onChange={toggleAuto} label="Toggle auto apply" /></Card>
           <Button variant="outline" onClick={() => nav('/preferences')}><SlidersHorizontal className="h-4 w-4" />Preferences</Button>
         </div>)} />
+      {!saved && <div className="mb-4 flex flex-wrap items-center gap-3 rounded-xl bg-amber-50 p-3 text-sm text-amber-900 ring-1 ring-amber-200"><span className="flex-1 basis-72"><b>These are sample jobs</b> for practising. The companies are not hiring through this site, and nothing is sent to them.</span><Button size="sm" onClick={() => nav('/live-jobs')}>See real jobs</Button></div>}
       {!saved && <Tabs tabs={tabs} value={tab} onChange={setTab} className="mb-4" />}
 
       <Card className="mb-4 p-3">
@@ -79,7 +80,7 @@ export default function Jobs({ saved = false }: { saved?: boolean }) {
 
       {error && <ErrorState message={error} onRetry={reload} />}
       {loading && !data && <div className="space-y-3">{Array.from({ length: 4 }).map((_, i) => <Skeleton key={i} className="h-28" />)}</div>}
-      {data && items.length === 0 && <Card><EmptyState title={saved ? 'No saved jobs yet' : 'No jobs match your filters'} text={saved ? 'Tap the bookmark icon on any job to save it for later.' : 'Try removing some filters or searching with different keywords.'} action={<Button onClick={() => nav('/jobs')}>Browse all jobs</Button>} /></Card>}
+      {data && items.length === 0 && <Card>{tab === 'foryou' && !dq && !chips.length ? <EmptyState title="No strong matches yet" text="This tab shows jobs that match you 70% or more, based on your target role, preferences, and the skills in your profile and primary resume. Add more skills to see jobs here." action={<div className="flex flex-wrap justify-center gap-2"><Button onClick={() => nav('/profile?import=1')}>Import from LinkedIn or Naukri</Button><Button variant="outline" onClick={() => setTab('india')}>Browse all sample jobs</Button></div>} /> : <EmptyState title={saved ? 'No saved jobs yet' : 'No jobs match your filters'} text={saved ? 'Tap the bookmark icon on any job to save it for later.' : 'Try removing some filters or searching with different keywords.'} action={<Button onClick={() => nav('/jobs')}>Browse all jobs</Button>} />}</Card>}
       <ul className="space-y-3">
         {items.map((j) => (
           <li key={j.id}>
@@ -89,7 +90,7 @@ export default function Jobs({ saved = false }: { saved?: boolean }) {
                 <CompanyLogo company={j.company} size={52} />
                 <div className="min-w-[240px] flex-1 basis-72">
                   <button onClick={() => { const n = new URLSearchParams(sp); n.set('job', j.id); setSp(n); }} className="text-left text-lg font-bold text-ink-900 hover:text-brand-700">{j.title}</button>
-                  <div className="text-sm font-medium text-ink-700">{j.company.name}</div>
+                  <div className="flex items-center gap-2 text-sm font-medium text-ink-700">{j.company.name}<Badge tone="gray">Sample</Badge></div>
                   <div className="flex items-center gap-1 text-xs text-ink-500"><Star className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />{j.company.rating} ({j.company.reviews.toLocaleString()} Reviews)</div>
                   <p className="mt-1.5 line-clamp-2 text-sm text-ink-500">{j.summary}</p>
                   <div className="mt-2 flex flex-wrap gap-1.5">{j.skills.slice(0, 5).map((s: string) => <span key={s} className="chip">{s}</span>)}{j.skills.length > 5 && <span className="chip">+{j.skills.length - 5} more</span>}</div>

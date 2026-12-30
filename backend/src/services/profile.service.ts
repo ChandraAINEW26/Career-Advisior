@@ -4,7 +4,8 @@ import { badRequest } from '../errors.js';
 import { repo } from '../repositories/index.js';
 import type { Obj, Rec } from '../types.js';
 import { avg, newId, nowIso, round } from '../utils.js';
-import { getPrefs, getProfile, primaryResume, weekStart, weeklyUsage } from './context.js';
+import { extractDocument } from '../ai/extract.js';
+import { getPrefs, getProfile, matchingProfile, primaryResume, weekStart, weeklyUsage } from './context.js';
 import { scoreJob } from './job.service.js';
 import { logActivity, notify } from './notification.service.js';
 
@@ -33,6 +34,23 @@ export async function updateProfile(userId: string, patch: Rec) {
   const saved = await repo('studentProfiles').update(p.id, merged);
   if (patch.fullName) await repo('users').update(userId, { name: patch.fullName });
   return saved!;
+}
+/** Reads a LinkedIn profile PDF, Naukri resume or any other resume into profile fields. Nothing is saved until the student confirms. */
+export async function readProfileFile(f: { buffer: Buffer; ext: string }) {
+  const doc = await extractDocument(f.buffer, f.ext);
+  if (doc.text.replace(/\s/g, '').length < 10) throw badRequest('No text could be read from this file. Upload the original PDF or DOCX rather than a scan or photo.');
+  const { data: d, meta } = await aiService.readResume(doc.text, doc.linkedin);
+  const year = (s: string) => Number(String(s).match(/(?:19|20)\d{2}/)?.[0]) || '';
+  return {
+    source: doc.linkedin ? 'LinkedIn' : 'resume', meta, sections: d,
+    profile: {
+      basics: Object.fromEntries(Object.entries({ headline: d.personal.headline, phone: d.personal.phone, location: d.personal.location, linkedin: d.personal.linkedin, github: d.personal.github, portfolio: d.personal.portfolio, about: d.summary.slice(0, 1000) }).filter(([, v]) => v)),
+      skills: d.skills.slice(0, 40).map((name) => ({ name: name.slice(0, 60), level: 3 })),
+      education: d.education.map((e: any) => ({ id: e.id, degree: e.degree, institution: e.institution, startYear: year(e.start), endYear: year(e.end), grade: e.grade })),
+      internships: d.experience.map((e: any) => ({ id: e.id, role: e.title, company: e.company, startDate: e.start, endDate: e.current ? 'Present' : e.end, description: e.bullets.join(' ').slice(0, 1000) })),
+      projects: d.projects, certifications: d.certifications.map((c: any) => ({ ...c, year: year(c.year) })), languages: d.languages,
+    },
+  };
 }
 export async function updateJobResult(userId: string, r: { company: string; role: string; outcome: string }) {
   const p = await getProfile(userId);
@@ -89,7 +107,8 @@ export async function dashboard(userId: string) {
   const ats = resume ? (await aiService.analyzeResume(resume.sections, resume.targetRole || profile.targetRole)).data : null;
   const now = Date.now();
   const upcoming = events.filter((e) => new Date(e.start).getTime() >= now && e.type === 'interview').sort((a, b) => a.start.localeCompare(b.start));
-  const scored: Rec[] = jobs.filter((j) => j.status === 'open').map((j): Rec => ({ ...j, company: cmap.get(j.companyId), matchScore: scoreJob(profile, prefs, j), application: appMap.get(j.id) ? { status: appMap.get(j.id)!.status } : null }));
+  const match = await matchingProfile(userId);
+  const scored: Rec[] = jobs.filter((j) => j.status === 'open').map((j): Rec => ({ ...j, company: cmap.get(j.companyId), matchScore: scoreJob(match, prefs, j), application: appMap.get(j.id) ? { status: appMap.get(j.id)!.status } : null }));
   const recommended = scored.sort((a, b) => b.matchScore - a.matchScore);
   const highUnapplied = recommended.filter((j) => j.matchScore >= 85 && !j.application);
   const completion = await profileCompletion(userId, profile);

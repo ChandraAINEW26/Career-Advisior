@@ -7,6 +7,13 @@ export async function getProfile(userId: string): Promise<Rec> {
   if (!p) throw notFound('Student profile');
   return p;
 }
+/** The profile used for job matching: its skills plus any extra ones listed on the primary resume. */
+export async function matchingProfile(userId: string): Promise<Rec> {
+  const [p, r] = await Promise.all([getProfile(userId), primaryResume(userId)]);
+  const have = new Set(p.skills.map((s: any) => s.name.toLowerCase()));
+  const extra = [...new Set<string>(r?.sections?.skills || [])].filter((s) => !have.has(s.toLowerCase())).map((name) => ({ name, level: 3 }));
+  return extra.length ? { ...p, skills: [...p.skills, ...extra] } : p;
+}
 export async function getPrefs(userId: string): Promise<Rec> {
   const p = await repo('careerPreferences').findOne((x) => x.userId === userId);
   if (p) return p;
@@ -24,7 +31,7 @@ export const weekStart = () => {
 };
 export async function weeklyUsage(userId: string) {
   const ws = weekStart().getTime();
-  const used = await repo('jobApplications').count((a) => a.userId === userId && a.status !== 'Withdrawn' && new Date(a.appliedAt).getTime() >= ws);
+  const used = await repo('jobApplications').count((a) => a.userId === userId && a.status !== 'Withdrawn' && a.appliedVia !== 'external' && new Date(a.appliedAt).getTime() >= ws);
   const prefs = await getPrefs(userId);
   const profile = await getProfile(userId).catch(() => null);
   const limit = prefs.autoApply?.weeklyLimit || profile?.weeklyApplyLimit || 20;

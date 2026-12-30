@@ -52,12 +52,12 @@ function Applied() {
       {data?.items.length > 0 && <Card className="overflow-x-auto"><table className="w-full min-w-[820px] text-left text-sm"><thead><tr className="bg-brand-50/60"><th className="th">Job</th><th className="th">Location</th><th className="th">Applied on</th><th className="th">Match</th><th className="th">Status</th><th className="th">Next step</th><th className="th text-right">Actions</th></tr></thead>
         <tbody>{data.items.map((a: any) => <tr key={a.id} className="border-t border-[#F0ECFB] hover:bg-brand-50/30">
           <td className="td"><div className="flex items-center gap-3"><CompanyLogo company={a.company} size={38} /><div><button onClick={() => setDetail(a.id)} className="text-left font-semibold hover:text-brand-700">{a.job.title}</button><div className="text-xs text-ink-500">{a.company.name}</div></div></div></td>
-          <td className="td">{a.job.location.city}, {a.job.location.country}</td><td className="td">{fmtDate(a.appliedAt)}<div className="text-[11px] text-ink-400">{a.appliedVia === 'auto' ? 'Auto applied' : 'Manual'}</div></td><td className="td"><Badge tone={a.matchScore >= 85 ? 'green' : 'blue'}>{a.matchScore}%</Badge></td>
+          <td className="td">{[a.job.location.city, a.job.location.country].filter(Boolean).join(', ')}</td><td className="td">{fmtDate(a.appliedAt)}<div className="text-[11px] text-ink-400">{a.appliedVia === 'auto' ? 'Auto applied' : a.appliedVia === 'external' ? 'Applied on job site' : 'Manual'}</div></td><td className="td"><Badge tone={a.matchScore >= 85 ? 'green' : 'blue'}>{a.matchScore === null ? '–' : `${a.matchScore}%`}</Badge></td>
           <td className="td"><Badge tone={statusTone(a.status)}>{a.status}</Badge></td><td className="td text-xs text-ink-600">{a.nextStep}</td>
           <td className="td text-right"><Dropdown trigger={({ toggle }) => <Button size="sm" variant="outline" onClick={toggle}>Actions<ChevronRight className="h-3 w-3 rotate-90" /></Button>}>{(close) => <>
             <MenuItem onClick={() => { close(); setDetail(a.id); }}>View details & timeline</MenuItem>
             {!['Withdrawn', 'Not Selected', 'Selected'].includes(a.status) && <MenuItem icon={<CalendarClock className="h-4 w-4" />} onClick={() => { close(); setSched(a); }}>Schedule interview</MenuItem>}
-            <MenuItem onClick={() => { close(); window.location.assign(`/jobs?job=${a.jobId}`); }}>View job posting</MenuItem>
+            <MenuItem onClick={() => { close(); if (a.job.url) window.open(a.job.url, '_blank', 'noopener,noreferrer'); else window.location.assign(`/jobs?job=${a.jobId}`); }}>View job posting</MenuItem>
             <div className="my-1 border-t border-[#F0ECFB] px-3 pt-1 text-[10px] font-semibold uppercase text-ink-400">Update status</div>
             {['In Review', 'Assessment Sent', 'Selected', 'Not Selected'].filter((s) => s !== a.status).map((s) => <MenuItem key={s} onClick={() => { close(); void setStatus(a, s); }}>{s}</MenuItem>)}
             {a.status !== 'Withdrawn' && <MenuItem icon={<XCircle className="h-4 w-4" />} danger onClick={() => { close(); setConfirm({ kind: 'withdraw', app: a }); }}>Withdraw</MenuItem>}
@@ -76,7 +76,7 @@ function AppDrawer({ id, onClose }: { id: string | null; onClose: () => void }) 
     <div className="flex items-center gap-3"><CompanyLogo company={data.company} size={48} /><div><div className="font-bold">{data.job.title}</div><div className="text-sm text-ink-500">{data.company.name}</div></div><Badge tone={statusTone(data.status)}>{data.status}</Badge></div>
     <p className="rounded-lg bg-brand-50 p-3 text-sm">Next step: {data.nextStep}</p>
     <div><h4 className="mb-2 font-bold">Timeline</h4><ol className="space-y-3 border-l-2 border-brand-200 pl-4">{[...data.timeline].reverse().map((t: any, i: number) => <li key={i} className="relative"><span className="absolute -left-[21px] top-1 h-2.5 w-2.5 rounded-full bg-brand-600" /><div className="text-sm font-semibold">{t.status}</div><div className="text-xs text-ink-500">{fmtDateTime(t.at)}{t.note ? ` · ${t.note}` : ''}</div></li>)}</ol></div>
-    <Link to={`/jobs?job=${data.jobId}`} className="link text-sm">Open job posting</Link></div>}</Drawer>;
+    {data.job.url ? <a href={data.job.url} target="_blank" rel="noreferrer" className="link text-sm">Open on Adzuna</a> : <Link to={`/jobs?job=${data.jobId}`} className="link text-sm">Open job posting</Link>}</div>}</Drawer>;
 }
 
 function Reports() {

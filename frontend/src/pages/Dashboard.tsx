@@ -81,7 +81,7 @@ export default function Dashboard() {
       <div className="grid gap-5 xl:grid-cols-[1.7fr_1fr]">
         <div className="space-y-5">
           <Card className="p-5">
-            <SectionTitle icon={<Sparkles className="h-5 w-5" />} title="Recommended Jobs for You" sub="Top opportunities based on your profile, skills and preferences." action={<Link to="/jobs" className="link flex items-center gap-1 text-sm">View All<ArrowRight className="h-4 w-4" /></Link>} />
+            <SectionTitle icon={<Sparkles className="h-5 w-5" />} title="Recommended Sample Jobs" sub="Practice listings matched to your profile. Real openings are in Live Jobs." action={<Link to="/jobs" className="link flex items-center gap-1 text-sm">View All<ArrowRight className="h-4 w-4" /></Link>} />
             <Tabs value={tab} onChange={setTab} tabs={[{ id: 'foryou', label: 'For You' }, { id: 'india', label: 'India' }, { id: 'abroad', label: 'Abroad' }]} className="mb-2" />
             {jobs.length === 0 ? <EmptyState title="No jobs in this view" text="Try another tab or update your job preferences." action={<Button size="sm" onClick={() => nav('/preferences')}>Edit preferences</Button>} /> : (
               <ul className="divide-y divide-[#F0ECFB]">

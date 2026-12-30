@@ -2,7 +2,7 @@ import { badRequest, conflict, forbidden, notFound } from '../errors.js';
 import { repo } from '../repositories/index.js';
 import type { Rec } from '../types.js';
 import { clamp, newId, nowIso, paginate } from '../utils.js';
-import { getPrefs, getProfile, primaryResume, weeklyUsage } from './context.js';
+import { getPrefs, matchingProfile, primaryResume, weeklyUsage } from './context.js';
 import { logActivity, notify } from './notification.service.js';
 
 const INR = { INR: 1, GBP: 105, EUR: 90, CAD: 62, SGD: 62, AED: 23, USD: 83, AUD: 55 } as Record<string, number>;
@@ -29,7 +29,7 @@ export interface JobQuery { tab?: string; q?: string; location?: string; role?: 
 
 async function context(userId: string) {
   const [profile, prefs, companies, saved, apps] = await Promise.all([
-    getProfile(userId), getPrefs(userId), repo('companies').all(), repo('savedJobs').find((s) => s.userId === userId), repo('jobApplications').find((a) => a.userId === userId),
+    matchingProfile(userId), getPrefs(userId), repo('companies').all(), repo('savedJobs').find((s) => s.userId === userId), repo('jobApplications').find((a) => a.userId === userId),
   ]);
   const cmap = new Map(companies.map((c) => [c.id, c]));
   const savedSet = new Set(saved.map((s) => s.jobId));
@@ -105,7 +105,7 @@ export async function applyToJob(userId: string, input: { jobId: string; resumeI
   if (resumeId) { const r = await repo('resumes').get(resumeId); if (!r || r.userId !== userId) throw forbidden('Resume not found'); }
   else resumeId = (await primaryResume(userId))?.id;
   if (!resumeId) throw badRequest('Create or upload a resume before applying');
-  const [profile, prefs, company] = await Promise.all([getProfile(userId), getPrefs(userId), repo('companies').get(job.companyId)]);
+  const [profile, prefs, company] = await Promise.all([matchingProfile(userId), getPrefs(userId), repo('companies').get(job.companyId)]);
   const at = nowIso();
   const app = await repo('jobApplications').insert({
     id: newId('app'), userId, jobId: job.id, companyId: job.companyId, resumeId, coverLetterId: input.coverLetterId || null, status: 'Applied', appliedVia: input.via || 'manual', appliedAt: at, updatedAt: at,
@@ -130,13 +130,23 @@ export async function autoApply(userId: string, jobIds: string[]) {
 }
 
 // ---------- Applications ----------
+/** Applications to outside adverts carry their own job details instead of pointing at a stored job. */
+export function externalJob(a: Rec): { job: Rec; company: Rec } | undefined {
+  if (!a.external) return undefined;
+  const e = a.external;
+  return { job: { id: a.jobId, title: e.title, location: { city: e.location || 'Location not stated', country: '' }, url: e.url }, company: { id: '', name: e.company, logoText: e.company.slice(0, 1).toUpperCase(), logoColor: '#6C47EA' } };
+}
+async function jobAndCompany(a: Rec): Promise<[Rec | undefined, Rec | undefined]> {
+  const x = externalJob(a);
+  return x ? [x.job, x.company] : Promise.all([repo('jobs').get(a.jobId), repo('companies').get(a.companyId)]);
+}
 const IN_PROGRESS = ['Applied', 'In Review', 'Assessment Sent'];
 const COMPLETED = ['Selected', 'Not Selected', 'Withdrawn'];
 export async function listApplications(userId: string, q: { q?: string; status?: string; company?: string; location?: string; sort?: string; page?: number; pageSize?: number }) {
   const [apps, jobs, companies] = await Promise.all([repo('jobApplications').find((a) => a.userId === userId), repo('jobs').all(), repo('companies').all()]);
   const jm = new Map(jobs.map((j) => [j.id, j]));
   const cm = new Map(companies.map((c) => [c.id, c]));
-  const rows: Rec[] = apps.map((a): Rec => ({ ...a, job: jm.get(a.jobId), company: cm.get(a.companyId) }));
+  const rows: Rec[] = apps.map((a): Rec => ({ ...a, job: jm.get(a.jobId), company: cm.get(a.companyId), ...externalJob(a) }));
   const stats = {
     total: rows.length,
     inProgress: rows.filter((r) => IN_PROGRESS.includes(r.status)).length,
@@ -146,14 +156,14 @@ export async function listApplications(userId: string, q: { q?: string; status?:
   };
   const text = (q.q || '').toLowerCase();
   let items = rows.filter((r) => (!text || `${r.job?.title} ${r.company?.name} ${r.job?.location?.city}`.toLowerCase().includes(text)) && (!q.status || r.status === q.status) && (!q.company || r.company?.name === q.company) && (!q.location || r.job?.location?.city === q.location));
-  items = items.sort((a, b) => (q.sort === 'oldest' ? a.appliedAt.localeCompare(b.appliedAt) : q.sort === 'match' ? b.matchScore - a.matchScore : b.appliedAt.localeCompare(a.appliedAt)));
+  items = items.sort((a, b) => (q.sort === 'oldest' ? a.appliedAt.localeCompare(b.appliedAt) : q.sort === 'match' ? (b.matchScore ?? 0) - (a.matchScore ?? 0) : b.appliedAt.localeCompare(a.appliedAt)));
   const facets = { companies: [...new Set(rows.map((r) => r.company?.name))].filter(Boolean).sort(), locations: [...new Set(rows.map((r) => r.job?.location?.city))].filter(Boolean).sort() };
   return { ...paginate(items, q.page || 1, q.pageSize || 10), stats, facets };
 }
 export async function getApplication(userId: string, id: string) {
   const a = await repo('jobApplications').get(id);
   if (!a || a.userId !== userId) throw notFound('Application');
-  const [job, company, event] = await Promise.all([repo('jobs').get(a.jobId), repo('companies').get(a.companyId), a.interviewEventId ? repo('calendarEvents').get(a.interviewEventId) : undefined]);
+  const [[job, company], event] = await Promise.all([jobAndCompany(a), a.interviewEventId ? repo('calendarEvents').get(a.interviewEventId) : undefined]);
   return { ...a, job, company, event };
 }
 export const APPLICATION_STATUSES = ['Applied', 'In Review', 'Assessment Sent', 'Interview Scheduled', 'Selected', 'Not Selected', 'Withdrawn'];
@@ -161,7 +171,7 @@ export async function updateApplicationStatus(userId: string, id: string, status
   const a = await repo('jobApplications').get(id);
   if (!a || a.userId !== userId) throw notFound('Application');
   if (!APPLICATION_STATUSES.includes(status)) throw badRequest('Invalid status');
-  const [job, company] = await Promise.all([repo('jobs').get(a.jobId), repo('companies').get(a.companyId)]);
+  const [job, company] = await jobAndCompany(a);
   const nextStep: Record<string, string> = { Applied: 'Awaiting update', 'In Review': 'Shortlisting in progress', 'Assessment Sent': 'Complete the assessment', 'Interview Scheduled': a.nextStep, Selected: 'Review offer letter', 'Not Selected': '–', Withdrawn: 'Application withdrawn' };
   const at = nowIso();
   const upd = await repo('jobApplications').update(id, { status, updatedAt: at, nextStep: nextStep[status] || a.nextStep, timeline: [...a.timeline, { status, at, note }] });
@@ -182,7 +192,7 @@ export async function removeApplication(userId: string, id: string) {
 export async function scheduleInterview(userId: string, appId: string, input: { title?: string; start: string; end?: string; location?: string; link?: string; notes?: string; reminderMinutes?: number }) {
   const a = await repo('jobApplications').get(appId);
   if (!a || a.userId !== userId) throw notFound('Application');
-  const [job, company] = await Promise.all([repo('jobs').get(a.jobId), repo('companies').get(a.companyId)]);
+  const [job, company] = await jobAndCompany(a);
   const start = new Date(input.start);
   if (Number.isNaN(start.getTime())) throw badRequest('Invalid start time');
   const end = input.end ? new Date(input.end) : new Date(start.getTime() + 60 * 60000);

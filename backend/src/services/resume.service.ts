@@ -1,4 +1,5 @@
 import { aiService } from '../ai/index.js';
+import { extractDocument } from '../ai/extract.js';
 import { findSkills, resumeText } from '../ai/text.js';
 import { badRequest, forbidden, notFound } from '../errors.js';
 import { repo } from '../repositories/index.js';
@@ -78,17 +79,20 @@ export async function setPrimary(userId: string, id: string): Promise<Rec> {
   for (const r of await repo('resumes').find((x) => x.userId === userId)) await repo('resumes').update(r.id, { isPrimary: r.id === id });
   return getResume(userId, id);
 }
-/** Stores an uploaded resume. Text is extracted when readable; structured parsing is simulated using the student profile. */
+/** Reads an uploaded resume into editable sections. Only blank contact details are filled from the profile. */
 export async function createFromUpload(userId: string, f: { originalName: string; ext: string; storedName: string; buffer: Buffer }) {
   const profile = await getProfile(userId);
-  const printable = f.ext === '.txt' || f.ext === '.md' ? f.buffer.toString('utf8') : (f.buffer.toString('latin1').match(/[A-Za-z][A-Za-z0-9 ,.@+#/()-]{8,}/g) || []).join(' ').slice(0, 8000);
-  const base = await createResume(userId, { title: f.originalName.replace(/\.[^.]+$/, ''), fromProfile: true });
-  const foundSkills = await findSkills(printable);
-  const sections = { ...base.sections, skills: [...new Set([...base.sections.skills, ...foundSkills])] };
-  const ats = (await aiService.analyzeResume(sections, profile.targetRole)).data;
-  const saved = await repo('resumes').update(base.id, { type: 'uploaded', fileName: f.originalName, storedFile: f.storedName, rawText: printable.slice(0, 5000), sections, atsScore: ats.score, parsing: { mode: 'simulated', note: 'File stored. Structured fields were pre-filled from your profile and skills detected in the file text.' } });
-  await notify(userId, { type: 'resume', title: 'Resume uploaded', message: `${f.originalName} was uploaded. ATS score: ${ats.score}/100.`, link: '/resume-builder' });
-  return saved!;
+  const { text, linkedin } = await extractDocument(f.buffer, f.ext);
+  if (text.replace(/\s/g, '').length < 10) throw badRequest(f.ext === '.doc' ? 'Old Word .doc files cannot be read. Save the resume as .docx or PDF and upload it again.' : 'No text could be read from this file. If it is a scanned image, upload the original PDF or DOCX instead.');
+  const read = await aiService.readResume(text, linkedin);
+  const own = emptySections(profile).personal as Record<string, string>;
+  const personal = Object.fromEntries(Object.entries(own).map(([k, v]) => [k, read.data.personal[k] || v]));
+  const sections = { ...emptySections(profile), ...read.data, personal };
+  const found = Object.entries({ Summary: sections.summary, 'Work experience': sections.experience.length, Education: sections.education.length, Skills: sections.skills.length, Projects: sections.projects.length, Certifications: sections.certifications.length });
+  const base = await createResume(userId, { title: f.originalName.replace(/\.[^.]+$/, ''), targetRole: profile.targetRole, sections });
+  const saved = await repo('resumes').update(base.id, { type: 'uploaded', fileName: f.originalName, storedFile: f.storedName, rawText: text, parsing: { mode: read.meta.mode, found: found.filter(([, v]) => v).map(([k]) => k), missing: found.filter(([, v]) => !v).map(([k]) => k) } });
+  await notify(userId, { type: 'resume', title: 'Resume uploaded', message: `${f.originalName} was read into the Resume Builder. ATS score: ${saved!.atsScore}/100. Please check every section.`, link: '/resume-builder' });
+  return { ...saved!, meta: read.meta };
 }
 
 // ---------- ATS / tailoring / comparison ----------
@@ -130,17 +134,25 @@ export async function tailor(userId: string, id: string, input: { jobId?: string
   const sections = structuredClone(r.sections);
   const add = (input.keywords ?? before.data.missing).filter((k) => before.data.missing.includes(k));
   sections.skills = [...new Set([...(sections.skills || []), ...add])];
-  let meta = before.meta;
+  const reworded = await aiService.tailorText(sections, jd.text);
+  sections.experience = (sections.experience || []).map((e: any, i: number) => ({ ...e, bullets: reworded.data.experience[i] }));
+  sections.projects = (sections.projects || []).map((e: any, i: number) => ({ ...e, description: reworded.data.projects[i] }));
+  let meta = reworded.meta;
   if (input.regenerateSummary !== false) { const s = await aiService.generateSummary(profile, role, sections); sections.summary = s.data; meta = s.meta; }
   const after = await aiService.compareJd(sections, jd.text, role);
   const ats = (await aiService.analyzeResume(sections, role, jd.text)).data;
   const title = (input.title || `${r.title.replace(/_Tailored.*$/, '')}_Tailored_${role.replace(/[^\w]+/g, '_')}`).slice(0, 80);
   const saved = await repo('resumes').insert({ ...r, id: newId('res'), title, fileName: `${title}.pdf`, type: 'built', isPrimary: false, targetRole: role, sections, atsScore: ats.score, tailoredFor: { jobId: jd.job?.id || null, title: jd.title }, createdAt: nowIso(), updatedAt: nowIso() });
   await logActivity(userId, { type: 'resume', title: 'Resume tailored', subtitle: `${title} (match ${before.data.matchScore}% → ${after.data.matchScore}%)`, link: '/resume-builder' });
-  return { resume: saved, before: before.data.matchScore, after: after.data.matchScore, addedKeywords: add, atsScore: ats.score, meta };
+  return { resume: saved, before: before.data.matchScore, after: after.data.matchScore, addedKeywords: add, reworded: reworded.meta.mode === 'live', atsScore: ats.score, meta };
 }
 
 // ---------- AI helpers ----------
+export async function aiReview(userId: string, id: string) {
+  const r = await own(userId, id);
+  const role = r.targetRole || (await getProfile(userId)).targetRole;
+  return aiService.reviewResume(r.sections, role, (await aiService.analyzeResume(r.sections, role)).data);
+}
 export async function aiSummary(userId: string, id: string, role?: string) {
   const r = await own(userId, id);
   const profile = await getProfile(userId);
@@ -159,12 +171,12 @@ export async function aiExtractSkills(userId: string, input: { jobId?: string; j
   if (id) { const r = await own(userId, id); const have = new Set(await findSkills(resumeText(r.sections))); missing = skills.filter((s) => !have.has(s)); }
   return { skills, missing };
 }
-export async function aiCoverLetter(userId: string, id: string, input: { jobId?: string; save?: boolean }) {
+export async function aiCoverLetter(userId: string, id: string, input: { jobId?: string; jdText?: string; save?: boolean }) {
   const r = await own(userId, id);
   const profile = await getProfile(userId);
   const job = input.jobId ? await repo('jobs').get(input.jobId) : undefined;
   const company = job ? await repo('companies').get(job.companyId) : undefined;
-  const res = await aiService.coverLetter(profile, job || { title: r.targetRole, skills: r.sections.skills }, company);
+  const res = await aiService.coverLetter(profile, job || { title: r.targetRole, skills: r.sections.skills }, company, r.sections, input.jdText);
   let saved;
   if (input.save) saved = await repo('coverLetters').insert({ id: newId('cl'), userId, resumeId: id, jobId: job?.id || null, title: `Cover Letter – ${job?.title || r.targetRole}`, content: res.data, updatedAt: nowIso() });
   return { content: res.data, meta: res.meta, saved };

@@ -13,7 +13,7 @@ import { timeAgo } from '@/utils/format';
 
 const NAV = [
   { to: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
-  { to: '/jobs', label: 'Jobs', icon: Briefcase, children: [{ to: '/jobs', label: 'Discover Jobs' }, { to: '/jobs?tab=auto', label: 'Auto Applied' }, { to: '/preferences', label: 'Job Preferences' }] },
+  { to: '/jobs', label: 'Jobs', icon: Briefcase, children: [{ to: '/live-jobs', label: 'Live Jobs' }, { to: '/jobs', label: 'Discover Jobs' }, { to: '/jobs?tab=auto', label: 'Auto Applied' }, { to: '/preferences', label: 'Job Preferences' }] },
   { to: '/calendar', label: 'Calendar', icon: CalendarDays },
   { label: 'AI Career Tools', icon: Sparkles, children: [{ to: '/resume-builder', label: 'Resume Builder', icon: FileText }, { to: '/career-coach', label: 'AI Career Coach', icon: Bot }, { to: '/mock-interview', label: 'AI Mock Interview', icon: Mic }, { to: '/interview-prep', label: 'AI Interview Preparation', icon: BookOpen }, { to: '/learning', label: 'Learning & Upskilling', icon: GraduationCap }] },
   { to: '/applications', label: 'My Applications', icon: Briefcase },

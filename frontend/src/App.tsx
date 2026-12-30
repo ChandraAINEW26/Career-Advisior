@@ -3,11 +3,12 @@ import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { PageLoader } from '@/components/ui/primitives';
 import AppLayout from '@/layouts/AppLayout';
 import AuthLayout from '@/layouts/AuthLayout';
+import PublicLayout from '@/layouts/PublicLayout';
 import { useAuth } from '@/store/auth';
 
 const L = (f: () => Promise<{ default: React.ComponentType<any> }>) => lazy(f);
 const Login = L(() => import('@/pages/Login')); const Register = L(() => import('@/pages/Register')); const Forgot = L(() => import('@/pages/ForgotPassword'));
-const Dashboard = L(() => import('@/pages/Dashboard')); const Jobs = L(() => import('@/pages/Jobs')); const Calendar = L(() => import('@/pages/Calendar'));
+const Dashboard = L(() => import('@/pages/Dashboard')); const Jobs = L(() => import('@/pages/Jobs')); const LiveJobs = L(() => import('@/pages/LiveJobs')); const Calendar = L(() => import('@/pages/Calendar'));
 const ResumeBuilder = L(() => import('@/pages/ResumeBuilder')); const Coach = L(() => import('@/pages/Coach'));
 const MockInterview = L(() => import('@/pages/MockInterview')); const StartInterview = L(() => import('@/pages/StartInterview')); const InterviewSession = L(() => import('@/pages/InterviewSession')); const InterviewComplete = L(() => import('@/pages/InterviewComplete'));
 const CodeSession = L(() => import('@/pages/CodeSession')); const CodeComplete = L(() => import('@/pages/CodeComplete'));
@@ -37,6 +38,7 @@ export default function App() {
         <Route element={<Guest><AuthLayout /></Guest>}>
           <Route path="/login" element={<Login />} /><Route path="/register" element={<Register />} /><Route path="/forgot-password" element={<Forgot />} />
         </Route>
+        <Route element={<PublicLayout />}><Route path="/live-jobs" element={<LiveJobs />} /></Route>
         <Route element={<Protected><AppLayout /></Protected>}>
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
           <Route path="/dashboard" element={<Dashboard />} />

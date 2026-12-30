@@ -114,11 +114,55 @@ export async function compareWithJd(sections: any, jdText: string, role = '') {
 
 // ---------- Resume content generation ----------
 export function generateSummary(profile: any, role: string, sections?: any): string {
-  const top = (profile?.skills || []).slice().sort((a: any, b: any) => b.level - a.level).slice(0, 4).map((s: any) => s.name);
-  const proj = (sections?.projects || profile?.projects || [])[0];
-  const intern = (sections?.experience?.[0] || profile?.internships?.[0]);
-  return `${profile?.degree || 'B.Tech'} ${profile?.branch?.split(' (')[0] || 'Computer Science'} ${profile?.graduationYear <= 2026 ? 'graduate' : 'student'} targeting ${role} roles, skilled in ${top.join(', ')}. ${proj ? `Built ${proj.name.split('–')[0].trim()}, ${proj.description.replace(/\.$/, '').toLowerCase()}. ` : ''}${intern ? `Gained industry exposure as ${intern.title || intern.role} at ${intern.company}. ` : ''}Eager to apply strong fundamentals in data structures, problem solving and teamwork to deliver measurable impact.`;
+  const listed: string[] = sections?.skills?.length ? sections.skills : (profile?.skills || []).slice().sort((a: any, b: any) => b.level - a.level).map((s: any) => s.name);
+  const top = listed.slice(0, 5);
+  const proj = (sections?.projects?.length ? sections.projects : profile?.projects || [])[0];
+  const job = sections?.experience?.[0] || profile?.internships?.[0];
+  const edu = sections?.education?.[0]?.degree || [profile?.degree || 'B.Tech', profile?.branch?.split(' (')[0]].filter(Boolean).join(' ');
+  const status = Number(profile?.graduationYear) <= new Date().getFullYear() ? 'graduate' : 'student';
+  return [
+    `${edu} ${status} targeting ${role} roles${top.length ? `, skilled in ${top.join(', ')}` : ''}.`,
+    proj?.name && `Built ${proj.name.split('–')[0].trim()}${proj.description ? `: ${proj.description.split(/(?<=\.)\s/)[0].replace(/\.$/, '')}` : ''}.`,
+    job?.company && `Gained industry experience as ${job.title || job.role || 'a team member'} at ${job.company}.`,
+    top.length || proj ? 'Looking to apply these skills to real products while learning from an experienced team.' : 'Add your skills and a project below, then generate again for a stronger summary.',
+  ].filter(Boolean).join(' ');
 }
+export function reviewResume(sections: any, role: string, ats: AtsResult) {
+  const where = (t: string) => (/summary/i.test(t) ? 'Professional summary' : /certif/i.test(t) ? 'Certifications' : /LinkedIn|GitHub/i.test(t) ? 'Personal details' : /skill/i.test(t) ? 'Key skills' : 'Work experience');
+  const bullets = bulletsOf(sections);
+  const vague = bullets.find((b) => !/\d/.test(b));
+  const fixes = [
+    ...(!bullets.length ? [{ section: 'Work experience', problem: 'There is no experience or project description to assess.', fix: 'Add at least two projects or internships, each with what you built, the tools used and the result.' }] : []),
+    ...(ats.missing.length ? [{ section: 'Key skills', problem: `Common ${role} requirements not found: ${ats.missing.slice(0, 5).join(', ')}.`, fix: 'Add the ones you have genuinely used, and show each in a project. Learn the rest from Learning & Upskilling.' }] : []),
+    ...(vague ? [{ section: 'Work experience', problem: `No measurable result: "${vague.slice(0, 90)}"`, fix: 'State the outcome: users served, time saved, accuracy or load time before and after.' }] : []),
+    ...ats.issues.filter((i) => !/^Quantify/.test(i)).map((i) => ({ section: where(i), problem: i, fix: 'Update this section, save, and check your ATS score again.' })),
+  ].slice(0, 6);
+  const strengths = [ats.found.length ? `Shows relevant skills: ${ats.found.slice(0, 5).join(', ')}` : '', ats.breakdown.completeness >= 80 ? 'All the main sections are filled in' : '', ats.breakdown.impact >= 60 ? 'Uses numbers to show results' : '', ats.breakdown.readability >= 80 ? 'Easy to read' : ''].filter(Boolean);
+  return { verdict: `Scores ${ats.score}/100 for ${role} (${ats.grade}).`, strengths, fixes };
+}
+export function skillGuide(skill: string, role: string, questions: string[]) {
+  return {
+    why: `${skill} is on the ${role} requirements list used for your readiness score.`,
+    steps: [
+      { title: 'Learn the basics', detail: `Work through one beginner course or the official ${skill} getting-started guide, and take notes in your own words.`, hours: 6 },
+      { title: 'Practise in small pieces', detail: `Do 5–10 short ${skill} exercises without copying a solution.`, hours: 6 },
+      { title: 'Use it in a project', detail: 'Add it to something you have already built, so you can explain why you chose it.', hours: 10 },
+      { title: 'Prepare to talk about it', detail: `Explain ${skill} aloud in 60 seconds, then take a technical mock interview.`, hours: 2 },
+    ],
+    project: `Extend one of your existing projects with ${skill}, publish it on GitHub, and describe what changed in the README.`,
+    questions: questions.length ? questions : [`What is ${skill} and when would you use it?`, `Describe something you built with ${skill}.`, `What are the limits or trade-offs of ${skill}?`],
+  };
+}
+const CERTS: [RegExp, [string, string, string][]][] = [
+  [/data (analyst|scientist)/i, [['Google Data Analytics Certificate', 'Google / Coursera', 'Beginner'], ['Microsoft Power BI Data Analyst (PL-300)', 'Microsoft', 'Intermediate'], ['IBM Data Science Professional Certificate', 'IBM / Coursera', 'Beginner']]],
+  [/devops|cloud/i, [['AWS Cloud Practitioner', 'Amazon Web Services', 'Beginner'], ['Terraform Associate', 'HashiCorp', 'Intermediate'], ['Certified Kubernetes Administrator', 'CNCF', 'Advanced']]],
+  [/ui|ux|design/i, [['Google UX Design Certificate', 'Google / Coursera', 'Beginner'], ['UX Certification', 'Nielsen Norman Group', 'Intermediate'], ['Interaction Design courses', 'Interaction Design Foundation', 'Beginner']]],
+  [/product manager/i, [['Professional Scrum Product Owner I', 'Scrum.org', 'Intermediate'], ['Google Project Management Certificate', 'Google / Coursera', 'Beginner'], ['Google Analytics Certification', 'Google', 'Beginner']]],
+  [/qa|test/i, [['ISTQB Certified Tester Foundation Level', 'ISTQB', 'Beginner'], ['Professional Scrum Master I', 'Scrum.org', 'Intermediate'], ['AWS Cloud Practitioner', 'Amazon Web Services', 'Beginner']]],
+  [/front/i, [['Meta Front-End Developer Certificate', 'Meta / Coursera', 'Beginner'], ['Responsive Web Design', 'freeCodeCamp', 'Beginner'], ['JavaScript Algorithms and Data Structures', 'freeCodeCamp', 'Beginner']]],
+  [/./, [['AWS Cloud Practitioner', 'Amazon Web Services', 'Beginner'], ['Oracle Certified Java Associate', 'Oracle', 'Intermediate'], ['Meta Back-End Developer Certificate', 'Meta / Coursera', 'Beginner']]],
+];
+export const certificationsFor = (role: string) => CERTS.find(([r]) => r.test(role))![1].map(([name, provider, level]) => ({ name, provider, level }));
 const WEAK = [/^worked on/i, /^responsible for/i, /^helped (to )?/i, /^involved in/i, /^was part of/i];
 const VERBS = ['Built', 'Designed', 'Implemented', 'Optimised', 'Led', 'Delivered'];
 export function rewriteBullets(bullets: string[], role: string): { original: string; improved: string }[] {
@@ -130,7 +174,7 @@ export function rewriteBullets(bullets: string[], role: string): { original: str
     const verb = VERBS[hashString(b) % VERBS.length];
     const startsStrong = /^(Built|Designed|Implemented|Optimi[sz]ed|Led|Delivered|Developed|Created|Reduced|Improved|Increased)\b/.test(t);
     let out = startsStrong ? t : `${verb} ${t.charAt(0).toLowerCase()}${t.slice(1)}`;
-    if (!/\d/.test(out)) out += ` — improving ${role.toLowerCase().includes('design') ? 'usability' : 'performance'} by an estimated 25% (replace with your actual metric)`;
+    if (!/\d/.test(out)) out += ` ${role.toLowerCase().includes('design') ? '[add a result, e.g. task time or satisfaction before and after]' : '[add a result, e.g. users served, time saved or load time before and after]'}`;
     return { original: b, improved: out + '.' };
   });
 }
@@ -159,6 +203,8 @@ export function evaluateAnswer(q: any, transcript: string, durationSec = 0) {
   const fillerRate = fillers / Math.max(wc, 1);
   const concrete = /\d/.test(t) ? 1 : 0;
   let score = 1.5 + kwRatio * 4.2 + lenScore * 1.8 + structure * 1.2 + concrete * 0.6 + (fillerRate < 0.03 ? 0.7 : fillerRate < 0.07 ? 0.3 : 0);
+  // Fluent but off-topic: none of the expected points came up, so length and structure must not earn a pass.
+  if (kws.length && !hits.length) score = Math.min(score, 2.5);
   score = clamp(Math.round(score * 10) / 10, 0, 10);
   const status = score >= 7 ? ('Correct' as const) : score >= 4 ? ('Partial' as const) : ('Wrong' as const);
   const feedback: string[] = [];
@@ -257,14 +303,14 @@ export function simulateExecution(problem: any, language: string, code: string, 
 }
 
 // ---------- Coach ----------
-export interface CoachCtx { profile: any; prefs: any; resume?: any; ats?: any; gap?: any; topJobs?: any[]; resources?: any[]; reports?: any[]; codeReports?: any[]; roleName: string }
+export interface CoachCtx { profile: any; prefs: any; resume?: any; ats?: any; gap?: any; topJobs?: any[]; resources?: any[]; reports?: any[]; codeReports?: any[]; roleName: string; attachments?: { name: string; text: string }[] }
 export function coachReply(ctx: CoachCtx, message: string): string {
   const m = message.toLowerCase();
   const name = ctx.profile?.fullName?.split(' ')[0] || 'there';
   const miss = (ctx.gap?.missing || []).slice(0, 4).map((s: any) => s.name);
   const lastI = ctx.reports?.[0];
   if (/cover letter/.test(m)) {
-    return `Here is a starting point for your cover letter, ${name}:\n\n> I am excited to apply for the ${ctx.roleName} role. My project **${ctx.profile.projects?.[0]?.name || 'capstone project'}** and internship experience taught me to ship reliable features and collaborate in agile teams…\n\nTip: keep it to 3 short paragraphs — *why this company*, *proof you can do the job*, *call to action*. I can generate a tailored letter from the **Resume Builder → Tailor Resume → Generate Cover Letter** tool.`;
+    return `Here is a starting point for your cover letter, ${name}:\n\n> I am excited to apply for the ${ctx.roleName} role. My project **${ctx.profile.projects?.[0]?.name || '[your strongest project]'}** taught me [the skill the job asks for]…\n\nTip: keep it to 3 short paragraphs — *why this company*, *proof you can do the job*, *call to action*. I can generate a tailored letter from the **Resume Builder → Tailor Resume → Generate Cover Letter** tool.`;
   }
   if (/resume|cv|ats/.test(m)) {
     const s = ctx.ats?.score;
@@ -272,7 +318,7 @@ export function coachReply(ctx: CoachCtx, message: string): string {
   }
   if (/job|apply|opening|vacanc|opportunit|hiring/.test(m)) {
     const list = (ctx.topJobs || []).slice(0, 4);
-    return `Based on your skills (${(ctx.profile.skills || []).slice(0, 4).map((s: any) => s.name).join(', ')}) and preferences, these are your best matches right now:\n\n${list.map((j: any, i: number) => `${i + 1}. **${j.title}** — ${j.company} (${j.location}) · **${j.matchScore}% match**`).join('\n')}\n\nGo to **Jobs → For You** to review, tailor your resume and apply — or enable Auto Apply for roles above ${ctx.prefs?.autoApply?.minMatchScore || 85}% match.`;
+    return `Based on your ${ctx.profile.skills?.length ? `skills (${ctx.profile.skills.slice(0, 4).map((s: any) => s.name).join(', ')})` : 'target role'} and preferences, these are your best matches right now:\n\n${list.map((j: any, i: number) => `${i + 1}. **${j.title}** — ${j.company} (${j.location}) · **${j.matchScore}% match**`).join('\n')}\n\nGo to **Jobs → For You** to review, tailor your resume and apply — or enable Auto Apply for roles above ${ctx.prefs?.autoApply?.minMatchScore || 85}% match.`;
   }
   if (/interview|mock|question/.test(m)) {
     return `Let's get you interview-ready for **${ctx.roleName}**.\n\n${lastI ? `Your last mock interview scored **${lastI.overallScore}%**. Your weakest area was **${Object.entries(lastI.insights).sort((a: any, b: any) => a[1] - b[1])[0][0]}**.\n\n` : ''}**Suggested plan:**\n1. Do one HR mock interview (20–30 min) to practise STAR answers\n2. Take a Technical mock covering DSA, OOP, DBMS and OS\n3. Finish with a Code Test on arrays and strings\n\nStart from **AI Mock Interview**. After each attempt I'll update your preparation plan.`;

@@ -45,13 +45,14 @@ export default function InterviewSession() {
       await api.post(`/interviews/sessions/${id}/answers`, { questionId: q.questionId, transcript: skipped ? '' : transcript, durationSec: LIMIT - left, skipped, currentIndex: Math.min(idx + 1, s.questions.length - 1), elapsedSec: total });
       if (blob && id) void saveClip(`${id}:${q.questionId}`, blob);
       if (last) { setDone(true); await api.post(`/interviews/sessions/${id}/complete`, { elapsedSec: total }); nav(`/mock-interview/completed/${id}`); } else setIdx(idx + 1);
-    } catch (e) { toast.error(errMsg(e)); setPhase('answering'); }
+    } catch (e) { toast.error(errMsg(e)); setDone(false); setPhase('answering'); }
   }, [q, phase, typed, textMode, rec, idx, s, id, left, total, nav]);
   useEffect(() => { if (left <= 0 && phase === 'answering' && !paused) void next(false); }, [left, phase, paused, next]);
   const endNow = async () => { try { stopSpeaking(); if (rec.recording) await rec.stop(); setDone(true); await api.post(`/interviews/sessions/${id}/complete`, { elapsedSec: total }); nav(`/mock-interview/completed/${id}`); } catch (e) { toast.error(errMsg(e)); setConfirmEnd(false); setDone(false); } };
   const togglePause = async () => { if (!paused) { stopSpeaking(); if (rec.recording) await rec.stop(); await api.patch(`/interviews/sessions/${id}/progress`, { status: 'paused', currentIndex: idx, elapsedSec: total }).catch(() => undefined); setPaused(true); } else { setPaused(false); if (!textMode) void rec.start(typed || rec.transcript); await api.patch(`/interviews/sessions/${id}/progress`, { status: 'in_progress' }).catch(() => undefined); } };
   if (error) return <ErrorState message={error} onRetry={reload} />;
   if (!s || !q) return <PageLoader />;
+  if (done) return <Card className="mx-auto max-w-xl p-10 text-center" ><div role="status"><Robot size={120} className="mx-auto" glow /><h2 className="mt-3 text-xl font-bold">Evaluating your answers…</h2><p className="mt-1 text-sm text-ink-500">Your report opens as soon as it is ready. This can take up to a minute.</p></div></Card>;
   const answerText = textMode ? typed : rec.transcript || typed;
   return (
     <div className="grid gap-5 lg:grid-cols-[1fr_320px]">

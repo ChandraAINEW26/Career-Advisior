@@ -1,6 +1,7 @@
-import { Plus, Trash2 } from 'lucide-react';
+import { Plus, Trash2, Upload } from 'lucide-react';
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
+import ImportProfile from '@/features/profile/ImportProfile';
 import { Avatar, Button, Card, ErrorState, Field, Input, PageHeader, PageLoader, Progress, SectionTitle, Select, Tabs, Textarea } from '@/components/ui/primitives';
 import { useApi } from '@/hooks/useApi';
 import { api, errMsg } from '@/services/api';
@@ -13,6 +14,7 @@ export default function Profile() {
   const user = useAuth((s) => s.user);
   const [p, setP] = useState<any>(null);
   const [tab, setTab] = useState('basic');
+  const [sp, setSp] = useSearchParams(); const importing = sp.get('import') === '1';
   const [busy, setBusy] = useState(false);
   const [errs, setErrs] = useState<Record<string, string>>({});
   const [newSkill, setNewSkill] = useState({ name: '', level: 3 });
@@ -37,7 +39,8 @@ export default function Profile() {
   const tx = (k: string, label: string, props: any = {}) => <Field label={label} error={errs[k]}><Input value={p[k] ?? ''} invalid={!!errs[k]} onChange={(e) => set(k, e.target.value)} {...props} /></Field>;
   return (
     <div>
-      <PageHeader title="My Profile" sub="Keep your profile complete – it powers job matching, resumes and mentor visibility." actions={<Button loading={busy} onClick={save}>Save profile</Button>} />
+      <PageHeader title="My Profile" sub="Keep your profile complete – it powers job matching, resumes and mentor visibility." actions={<div className="flex gap-2"><Button variant="outline" onClick={() => setSp({ import: '1' })}><Upload className="h-4 w-4" />Import from LinkedIn / Naukri</Button><Button loading={busy} onClick={save}>Save profile</Button></div>} />
+      <ImportProfile profile={p} open={importing} onClose={() => setSp({})} onSaved={(patch) => setP((x: any) => ({ ...x, ...patch }))} />
       <div className="grid gap-5 lg:grid-cols-[300px_1fr]">
         <Card className="h-fit p-5 text-center"><Avatar name={p.fullName} color={user?.avatarColor} size={80} className="mx-auto" /><h2 className="mt-3 text-lg font-bold">{p.fullName}</h2><p className="text-sm text-ink-500">{p.headline}</p><p className="mt-1 text-xs text-ink-400">{p.location} · {p.email}</p>
           <div className="mt-4 text-left"><div className="mb-1 flex justify-between text-xs font-semibold"><span>Profile completion</span><span>{p.profileCompletion}%</span></div><Progress value={p.profileCompletion} /></div>

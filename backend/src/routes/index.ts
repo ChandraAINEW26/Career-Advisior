@@ -1,18 +1,18 @@
 import { Router } from 'express';
 import jwt from 'jsonwebtoken';
-import fs from 'node:fs';
 import path from 'node:path';
 import { aiService } from '../ai/index.js';
 import { badRequest, forbidden, notFound } from '../errors.js';
 import { authenticate, requireRole } from '../middleware/auth.js';
 import { h, validate } from '../middleware/validate.js';
-import { authLimiter } from '../middleware/security.js';
-import { storeUpload, upload } from '../middleware/upload.js';
-import { repo, uploadsDir } from '../repositories/index.js';
+import { authLimiter, liveJobsLimiter } from '../middleware/security.js';
+import { checkUpload, storeUpload, upload } from '../middleware/upload.js';
+import { readFile, repo, storageKind } from '../repositories/index.js';
 import { config } from '../config.js';
 import * as V from '../validators/schemas.js';
 import * as auth from '../services/auth.service.js';
 import * as jobSvc from '../services/job.service.js';
+import * as liveSvc from '../services/live-jobs.service.js';
 import * as profileSvc from '../services/profile.service.js';
 import * as resumeSvc from '../services/resume.service.js';
 import * as coachSvc from '../services/coach.service.js';
@@ -32,7 +32,7 @@ export function buildRouter() {
   const r = Router();
 
   // ---------- Public ----------
-  r.get('/health', (_req, res) => ok(res, { status: 'ok', time: new Date().toISOString(), ai: aiService.status().effectiveMode }));
+  r.get('/health', (_req, res) => ok(res, { status: 'ok', time: new Date().toISOString(), storage: storageKind, ai: aiService.status().effectiveMode }));
   const a = Router();
   a.use(authLimiter);
   a.post('/login', validate(V.auth.login), h(async (req, res) => ok(res, await auth.login(req.body.email, req.body.password, !!req.body.remember, req.headers['user-agent']))));
@@ -40,12 +40,14 @@ export function buildRouter() {
   a.post('/forgot-password', validate(V.auth.forgot), h(async (req, res) => ok(res, await auth.forgotPassword(req.body.email))));
   a.post('/reset-password', validate(V.auth.reset), h(async (req, res) => { await auth.resetPassword(req.body.token, req.body.password); ok(res, { message: 'Password updated. Please sign in.' }); }));
   r.use('/auth', a);
+  // Real adverts from Adzuna. Must stay public: showing them behind a login needs a commercial licence.
+  r.get('/live-jobs', liveJobsLimiter, validate(V.jobs.live, 'query'), h(async (req, res) => ok(res, await liveSvc.searchLiveJobs(req.query as any))));
   // Resource files are fetched via links/new tabs, so they accept ?access_token=
   r.get('/prep/resources/file/:name', authenticate, h(async (req, res) => {
     const name = path.basename(String(req.params.name));
-    const f = path.join(uploadsDir(), name);
-    if (!fs.existsSync(f)) throw notFound('File');
-    res.sendFile(f);
+    const content = await readFile(name);
+    if (!content) throw notFound('File');
+    res.type(path.extname(name)).send(content);
   }));
 
   // ---------- Authenticated ----------
@@ -72,6 +74,7 @@ export function buildRouter() {
 
   // Profile / preferences / settings
   s.get('/profile', h(async (req, res) => ok(res, await profileSvc.getFullProfile(uid(req)))));
+  s.post('/profile/import', upload.single('file'), h(async (req, res) => { const f = checkUpload(req.file, ['.pdf', '.docx', '.txt']); ok(res, await profileSvc.readProfileFile(f)); }));
   s.put('/profile', validate(V.profile.update), h(async (req, res) => ok(res, await profileSvc.updateProfile(uid(req), req.body))));
   s.post('/profile/job-result', validate(V.profile.jobResult), h(async (req, res) => ok(res, await profileSvc.updateJobResult(uid(req), req.body))));
   s.post('/profile/career-assessment', validate(V.profile.assessment), h(async (req, res) => ok(res, await profileSvc.submitCareerAssessment(uid(req), req.body))));
@@ -84,6 +87,8 @@ export function buildRouter() {
   // Jobs & applications
   s.get('/jobs', validate(V.jobs.query, 'query'), h(async (req, res) => ok(res, await jobSvc.listJobs(uid(req), req.query as any))));
   s.get('/jobs/saved', h(async (req, res) => ok(res, await jobSvc.listJobs(uid(req), { ...(req.query as any), tab: 'saved', pageSize: 50 }))));
+  s.get('/live-jobs/me', h(async (req, res) => ok(res, await liveSvc.liveJobContext(uid(req)))));
+  s.post('/live-jobs/track', validate(V.jobs.track), h(async (req, res) => ok(res, await liveSvc.trackLiveJob(uid(req), req.body), 201)));
   s.get('/jobs/:id', h(async (req, res) => ok(res, await jobSvc.getJob(uid(req), String(req.params.id)))));
   s.post('/jobs/:id/save', h(async (req, res) => ok(res, await jobSvc.toggleSave(uid(req), String(req.params.id), true))));
   s.delete('/jobs/:id/save', h(async (req, res) => ok(res, await jobSvc.toggleSave(uid(req), String(req.params.id), false))));
@@ -99,7 +104,7 @@ export function buildRouter() {
   // Resumes
   s.get('/resumes', h(async (req, res) => ok(res, await resumeSvc.listResumes(uid(req)))));
   s.post('/resumes', validate(V.resumes.create), h(async (req, res) => ok(res, await resumeSvc.createResume(uid(req), req.body), 201)));
-  s.post('/resumes/upload', upload.single('file'), h(async (req, res) => { const f = storeUpload(req.file, ['.pdf', '.docx', '.doc', '.txt']); ok(res, await resumeSvc.createFromUpload(uid(req), f), 201); }));
+  s.post('/resumes/upload', upload.single('file'), h(async (req, res) => { const f = await storeUpload(req.file, ['.pdf', '.docx', '.doc', '.txt']); ok(res, await resumeSvc.createFromUpload(uid(req), f), 201); }));
   s.post('/resumes/extract-skills', validate(V.resumes.jd), h(async (req, res) => ok(res, await resumeSvc.aiExtractSkills(uid(req), req.body))));
   s.get('/cover-letters', h(async (req, res) => ok(res, await resumeSvc.listCoverLetters(uid(req)))));
   s.post('/cover-letters', validate(V.resumes.coverSave), h(async (req, res) => ok(res, await resumeSvc.saveCoverLetter(uid(req), req.body), 201)));
@@ -112,6 +117,7 @@ export function buildRouter() {
   s.post('/resumes/:id/analyze', validate(V.resumes.jd), h(async (req, res) => ok(res, await resumeSvc.analyze(uid(req), String(req.params.id), req.body))));
   s.post('/resumes/:id/compare', validate(V.resumes.jd), h(async (req, res) => ok(res, await resumeSvc.compare(uid(req), String(req.params.id), req.body))));
   s.post('/resumes/:id/tailor', validate(V.resumes.tailor), h(async (req, res) => ok(res, await resumeSvc.tailor(uid(req), String(req.params.id), req.body), 201)));
+  s.post('/resumes/:id/ai/review', h(async (req, res) => ok(res, await resumeSvc.aiReview(uid(req), String(req.params.id)))));
   s.post('/resumes/:id/ai/summary', validate(V.resumes.summary), h(async (req, res) => ok(res, await resumeSvc.aiSummary(uid(req), String(req.params.id), req.body.role))));
   s.post('/resumes/:id/ai/bullets', validate(V.resumes.bullets), h(async (req, res) => ok(res, await resumeSvc.aiBullets(uid(req), String(req.params.id), req.body.bullets))));
   s.post('/resumes/:id/ai/skills', validate(V.resumes.jd), h(async (req, res) => ok(res, await resumeSvc.aiExtractSkills(uid(req), req.body, String(req.params.id)))));
@@ -132,7 +138,7 @@ export function buildRouter() {
   s.patch('/coach/sessions/:id', validate(V.coach.patch), h(async (req, res) => ok(res, await coachSvc.renameSession(uid(req), String(req.params.id), req.body))));
   s.delete('/coach/sessions/:id', h(async (req, res) => { await coachSvc.deleteSession(uid(req), String(req.params.id)); ok(res, { ok: true }); }));
   s.get('/coach/sessions/:id/messages', h(async (req, res) => ok(res, await coachSvc.listMessages(uid(req), String(req.params.id)))));
-  s.post('/coach/attachments', upload.single('file'), h(async (req, res) => { const f = storeUpload(req.file); ok(res, await coachSvc.addAttachment(uid(req), f), 201); }));
+  s.post('/coach/attachments', upload.single('file'), h(async (req, res) => { const f = await storeUpload(req.file); ok(res, await coachSvc.addAttachment(uid(req), f), 201); }));
   s.post('/coach/messages', validate(V.coach.send), h(async (req, res) => ok(res, await coachSvc.sendMessage(uid(req), req.body.sessionId, req.body.content, req.body.attachmentIds), 201)));
 
   // Mock interview
@@ -169,12 +175,15 @@ export function buildRouter() {
   s.get('/prep/resources', validate(V.prep.resources, 'query'), h(async (req, res) => ok(res, await prepSvc.listResources(uid(req), req.query as any))));
   s.post('/prep/resources', upload.single('file'), h(async (req, res) => {
     const body = V.prep.add.parse(req.body);
-    const f = req.file ? storeUpload(req.file, ['.pdf', '.docx', '.doc']) : undefined;
+    const f = req.file ? await storeUpload(req.file, ['.pdf', '.docx', '.doc']) : undefined;
     ok(res, await prepSvc.addResource(uid(req), body, f), 201);
   }));
   s.delete('/prep/resources/:id', h(async (req, res) => { await prepSvc.deleteResource(uid(req), String(req.params.id)); ok(res, { ok: true }); }));
   s.put('/prep/resources/:id/progress', validate(V.prep.progress), h(async (req, res) => ok(res, await prepSvc.setProgress(uid(req), String(req.params.id), req.body.status))));
   s.get('/learning', h(async (req, res) => ok(res, await prepSvc.learning(uid(req), req.query.role as string | undefined))));
+
+  s.post('/learning/guide', validate(V.prep.guide), h(async (req, res) => ok(res, await prepSvc.skillGuide(uid(req), req.body.skill, req.body.role))));
+  s.post('/learning/skills', validate(V.prep.skill), h(async (req, res) => ok(res, await prepSvc.addSkill(uid(req), req.body.skill, req.body.level))));
 
   // Community & mentors
   s.get('/community/categories', (_req, res) => ok(res, comSvc.CATEGORIES));

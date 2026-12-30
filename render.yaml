@@ -1,4 +1,13 @@
-# Render Blueprint – one web service serving the API and the built SPA.
+# Render Blueprint – one web service (API + built SPA) and one PostgreSQL database.
+databases:
+  - name: career-accelerator-db
+    databaseName: career_accelerator
+    user: career_app
+    # Free databases expire 30 days after creation and have no backups; use a paid plan for real data.
+    plan: free
+    # Private network only. Add your IP in the dashboard to connect from your own computer.
+    ipAllowList: []
+
 services:
   - type: web
     name: career-advice-accelerator
@@ -15,6 +24,17 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: AI_MODE
-        value: mock
-      # Free plans have an ephemeral disk: data resets to the seed on each deploy/restart.
-      # For persistence, upgrade the plan, attach a disk at /var/data and set DATA_DIR=/var/data.
+        value: auto
+      # Asked for when the Blueprint is first applied; on an existing service, add it under Environment.
+      # Without it the AI tools stay in simulated mode.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      # Real job listings on /live-jobs (developer.adzuna.com).
+      - key: ADZUNA_APP_ID
+        sync: false
+      - key: ADZUNA_APP_KEY
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase:
+          name: career-accelerator-db
+          property: connectionString

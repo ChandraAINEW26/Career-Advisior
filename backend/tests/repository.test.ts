@@ -1,16 +1,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { repo } from '../src/repositories/index.js';
+import { readFile, repo, saveFile } from '../src/repositories/index.js';
 import { api, login } from './helpers.js';
 
-describe('JSON repository', () => {
+describe('repository', () => {
   it('seeds runtime data from data/seed on first use and keeps seed files untouched', async () => {
     const users = await repo('users').all();
     expect(users.length).toBeGreaterThanOrEqual(10);
     expect((await repo('jobs').all()).length).toBeGreaterThanOrEqual(150);
   });
-  it('persists CRUD to disk atomically', async () => {
+  it.skipIf(process.env.TEST_DATABASE_URL)('persists CRUD to disk atomically', async () => {
     const r = repo('notifications');
     const rec = await r.insert({ id: 'nt_test_1', userId: 'u_001', type: 'job', title: 'T', message: 'M', link: '/', read: false, createdAt: new Date().toISOString() });
     expect(rec.id).toBe('nt_test_1');
@@ -21,6 +21,24 @@ describe('JSON repository', () => {
     expect(fs.readdirSync(process.env.DATA_DIR!).some((f) => f.endsWith('.tmp'))).toBe(false);
     await r.remove('nt_test_1');
     expect(await r.get('nt_test_1')).toBeUndefined();
+  });
+  it('merges patches, upserts, removes and keeps insertion order', async () => {
+    const r = repo('passwordResets');
+    await r.insert({ id: 'a', z: 1, b: 2 }); await r.insert({ id: 'b', z: 1 });
+    await Promise.all([r.update('a', { x: 1 }), r.update('a', { y: 2 })]);
+    expect(await r.get('a')).toEqual({ id: 'a', z: 1, b: 2, x: 1, y: 2 });
+    expect(Object.keys((await r.get('a'))!).slice(0, 3)).toEqual(['id', 'z', 'b']);
+    await r.replace({ id: 'a', n: 1 }); await r.replace({ id: 'c' });
+    expect((await r.all()).map((x) => x.id)).toEqual(['a', 'b', 'c']);
+    expect(await r.get('a')).toEqual({ id: 'a', n: 1 });
+    expect(await r.update('nope', { x: 1 })).toBeUndefined();
+    expect(await r.remove('b')).toBe(true); expect(await r.remove('b')).toBe(false);
+    expect(await r.removeWhere(() => true)).toBe(2); expect(await r.count()).toBe(0);
+  });
+  it('stores and returns uploaded files', async () => {
+    await saveFile('t.pdf', Buffer.from('%PDF-1'));
+    expect((await readFile('t.pdf'))!.toString()).toBe('%PDF-1');
+    expect(await readFile('missing.pdf')).toBeUndefined();
   });
   it('meets minimum seed volumes', async () => {
     const min: Record<string, number> = { studentProfiles: 10, companies: 30, jobs: 150, jobApplications: 25, resumes: 10, interviewQuestions: 100, interviewReports: 20, codingProblems: 30, learningResources: 50, mentors: 30, communityPosts: 30, calendarEvents: 20, notifications: 30 };

@@ -16,6 +16,8 @@ export const auth = {
 };
 export const jobs = {
   query: z.object({ tab: z.enum(['foryou', 'india', 'abroad', 'saved', 'auto', 'all']).optional(), q: str().optional(), location: str().optional(), role: str().optional(), type: str().optional(), experience: str().optional(), workMode: str().optional(), skill: str().optional(), sort: z.enum(['match', 'recent', 'salary']).optional(), salaryMin: z.coerce.number().min(0).optional(), salaryMax: z.coerce.number().min(0).optional(), minMatch: z.coerce.number().min(0).max(100).optional(), ...page }),
+  live: z.object({ what: str(80).optional(), where: str(60).optional(), level: z.enum(['entry', 'any']).optional(), page: z.coerce.number().int().min(1).max(10).optional() }),
+  track: z.object({ id: z.string().regex(/^\w{1,40}$/), title: req(160), company: req(120), location: str(120).optional(), url: z.string().max(2000), matchScore: z.number().int().min(0).max(100).optional() }),
   apply: z.object({ jobId: req(), resumeId: str().optional(), coverLetterId: str().optional(), tailored: bool.optional() }),
   auto: z.object({ jobIds: z.array(req()).min(1, 'Select at least one job').max(50) }),
   appQuery: z.object({ q: str().optional(), status: str().optional(), company: str().optional(), location: str().optional(), sort: z.enum(['latest', 'oldest', 'match']).optional(), ...page }),
@@ -36,8 +38,8 @@ export const resumes = {
   jd: z.object({ jobId: str().optional(), jdText: z.string().max(12000).optional() }),
   tailor: z.object({ jobId: str().optional(), jdText: z.string().max(12000).optional(), keywords: z.array(str(60)).optional(), regenerateSummary: bool.optional(), title: str(80).optional() }),
   summary: z.object({ role: str(80).optional() }),
-  bullets: z.object({ bullets: z.array(z.string().min(3).max(300)).max(12).optional() }),
-  cover: z.object({ jobId: str().optional(), save: bool.optional() }),
+  bullets: z.object({ bullets: z.array(z.string().min(3).max(1000)).max(12).optional() }),
+  cover: z.object({ jobId: str().optional(), jdText: z.string().max(12000).optional(), save: bool.optional() }),
   coverSave: z.object({ id: str().optional(), title: str(120).optional(), content: z.string().max(6000).optional(), resumeId: str().optional(), jobId: str().optional() }),
 };
 export const coach = {
@@ -62,6 +64,8 @@ export const prep = {
   resources: z.object({ q: str().optional(), topic: str().optional(), technology: str().optional(), level: str().optional(), contributor: str().optional(), type: str().optional(), sort: z.enum(['latest', 'oldest', 'title']).optional(), recommendedOnly: bool.optional(), ...page }),
   add: z.object({ title: req(140), topicArea: req(60), technology: req(60), level: z.enum(['Beginner', 'Mid-level', 'Expert', 'All Levels']), type: z.enum(['YouTube', 'PDF', 'Website', 'Word (DOCX)']).default('Website'), url: z.string().trim().url('Enter a valid URL').max(400).optional(), description: str(400).optional() }),
   plan: z.object({ role: str(80).optional() }),
+  guide: z.object({ skill: req(60), role: str(80).optional() }),
+  skill: z.object({ skill: req(60), level: z.coerce.number().int().min(1).max(5).default(3) }),
   progress: z.object({ status: z.enum(['none', 'in_progress', 'completed']) }),
 };
 export const community = {

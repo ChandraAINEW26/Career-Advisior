@@ -28,5 +28,5 @@ Browser (React SPA) ──/api (JWT)──► Express 5 API ──► services �
 `pages/` route components · `layouts/` shells · `components/ui/` design-system primitives (Button, Card, Tabs, Modal, Drawer, Dropdown, Progress, ScoreRing, …) · `features/` cross-page units (job drawer/apply, resume preview, code runner) · `hooks/` (`useApi`, speech/recorder) · `services/api.ts` (typed fetch client, token store, 401 handling) · `store/` (zustand: auth, UI/toasts) · `utils/`.
 Routes are lazy-loaded; Monaco and its workers load only on the code-test screen.
 
-## Swapping JSON for PostgreSQL
-Implement `Repository<T>` (`all, get, find, findOne, insert, update, replace, remove`) with a SQL client and return it from `repo(name)`; services are unchanged. Collections map 1:1 to tables.
+## Storage: JSON or PostgreSQL
+`repo(name)` returns a `PostgresRepository` when `DATABASE_URL` is set, otherwise a `JsonRepository`; services are unchanged. Each collection is a table (`jobApplications` → `job_applications`) with `id`, `seq` (insertion order) and `data` (json). `app_files` holds uploads and `app_seeded_collections` records which seed files were loaded, so each loads once.
